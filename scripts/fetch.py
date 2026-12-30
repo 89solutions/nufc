@@ -2,7 +2,9 @@
 
 Usage: python scripts/fetch.py [--force]
 """
-import concurrent.futures as cf, datetime as dt, hashlib, json, pathlib, sys, urllib.request
+import concurrent.futures as cf, datetime as dt, hashlib, json, pathlib, sys, time, urllib.request
+
+from slow_sources import JOBS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "raw"
@@ -27,7 +29,9 @@ FILES = {
     "tm/player_profiles.csv": f"{GH}/salimt/football-datasets/main/datalake/transfermarkt/player_profiles/player_profiles.csv",
     **{f"fd/{y % 100:02d}{(y + 1) % 100:02d}.csv": f"{RG}/season-{y % 100:02d}{(y + 1) % 100:02d}.csv"
        for y in range(1993, 2026)},
-    "of/2026-27.txt": f"{OF}/england/HEAD/2026-27/1-premierleague.txt",
+    "fd/2627.csv": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+    "tm/transfermarkt-datasets.zip":
+        "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/transfermarkt-datasets.zip",
     "of/2024-25-eflcup.txt": f"{OF}/england/HEAD/2024-25/eflcup.txt",
     "of/2024-25-facup.txt": f"{OF}/england/HEAD/2024-25/facup.txt",
     "of/2025-26-cl.txt": f"{OF}/champions-league/HEAD/2025-26/cl.txt",
@@ -49,9 +53,21 @@ def get(item):
     return name, {"url": url, "bytes": len(body), "sha256": hashlib.sha256(body).hexdigest()}
 
 
+def one_at_a_time():
+    for name, (url, fetch) in JOBS.items():
+        path = RAW / name
+        if not path.exists() or "--force" in sys.argv:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(fetch())
+            time.sleep(0.5)
+        body = path.read_bytes()
+        yield name, {"url": url, "bytes": len(body), "sha256": hashlib.sha256(body).hexdigest()}
+
+
 if __name__ == "__main__":
     with cf.ThreadPoolExecutor(8) as ex:
         got = dict(ex.map(get, FILES.items()))
+    got.update(one_at_a_time())
     out = {"fetched": dt.date.today().isoformat(), "files": dict(sorted(got.items()))}
     (ROOT / "reference" / "raw_manifest.json").write_text(json.dumps(out, indent=1) + "\n")
     print(f"{len(got)} files, {sum(f['bytes'] for f in got.values()) / 1e6:.0f} MB")

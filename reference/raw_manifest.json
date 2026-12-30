@@ -1,6 +1,51 @@
 {
  "fetched": "2026-12-30",
  "files": {
+  "11v11/1969.html": {
+   "url": "https://www.11v11.com/teams/newcastle-united/tab/matches/season/1969/",
+   "bytes": 56466,
+   "sha256": "59894d5fe03b780694f278d0877a5db6e947a48643c77ceff1bdd43eb6acd6a4"
+  },
+  "11v11/1970.html": {
+   "url": "https://www.11v11.com/teams/newcastle-united/tab/matches/season/1970/",
+   "bytes": 54182,
+   "sha256": "a935fd2cdd8cb1c65dbb75ba920e6a9d1112e46b61099e6e428ce5d4377dccb5"
+  },
+  "11v11/1971.html": {
+   "url": "https://www.11v11.com/teams/newcastle-united/tab/matches/season/1971/",
+   "bytes": 53191,
+   "sha256": "fb6a27cea46129c21dd2a9a86ec1a4af75cc90852514f87781a4aa7194468087"
+  },
+  "11v11/1978.html": {
+   "url": "https://www.11v11.com/teams/newcastle-united/tab/matches/season/1978/",
+   "bytes": 53829,
+   "sha256": "413734bfa22fdeb28cb4659a739141c1167236d76f3946ae589f08a237322193"
+  },
+  "11v11/1999.html": {
+   "url": "https://www.11v11.com/teams/newcastle-united/tab/matches/season/1999/",
+   "bytes": 52999,
+   "sha256": "2c85ce4877e4c40958938703d4e6e49efe2ca95dedad02ab9e8f41225dbccb81"
+  },
+  "11v11/2002.html": {
+   "url": "https://www.11v11.com/teams/newcastle-united/tab/matches/season/2002/",
+   "bytes": 54138,
+   "sha256": "953b1464839217d3d38592d5ec79e8ba50aadc4e901f79f0ce796ae867fe75b1"
+  },
+  "11v11/2006.html": {
+   "url": "https://www.11v11.com/teams/newcastle-united/tab/matches/season/2006/",
+   "bytes": 52690,
+   "sha256": "e8bd21f551f65593aa8e347069472008cdbcb13bc28c76735572c44c68bdf620"
+  },
+  "11v11/2007.html": {
+   "url": "https://www.11v11.com/teams/newcastle-united/tab/matches/season/2007/",
+   "bytes": 55582,
+   "sha256": "b1ab11415101ea361692feafbba5bde556ae40a553dce1eeb67faa6d6cc200f6"
+  },
+  "11v11/2013.html": {
+   "url": "https://www.11v11.com/teams/newcastle-united/tab/matches/season/2013/",
+   "bytes": 54677,
+   "sha256": "79c7d4ea4e07d5117a11ba5ad4f3a1c396fea785300839980f30bdfacf9fd43e"
+  },
   "eng/champs.csv": {
    "url": "https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/champs.csv",
    "bytes": 797540,
@@ -186,6 +231,11 @@
    "bytes": 30115,
    "sha256": "06efa0bfb5309a0b8132731a1d97fe6f4f1db25138a486db3e62d376f0f9805e"
   },
+  "fd/2627.csv": {
+   "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+   "bytes": 83116,
+   "sha256": "2125c884226e88408e7c1f8f7878bcf44c5ce3dfc7575193ba151ec881f0e336"
+  },
   "fd/9394.csv": {
    "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-9394.csv",
    "bytes": 24121,
@@ -221,6 +271,581 @@
    "bytes": 21225,
    "sha256": "a9f753a134241af3f9d1369b5d515d32378f5173f0fb142baba60c061aa95070"
   },
+  "gate/a1898-99.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1898-99.html",
+   "bytes": 51817,
+   "sha256": "b49a5d0b202459d0277399c3c41c1ff5f675324f1ad307908ba4e8044ec7083f"
+  },
+  "gate/a1899-00.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1899-00.html",
+   "bytes": 52963,
+   "sha256": "9c57b42626cccd19974b9c5be67b73fa7139e13ea53dcad2db85f42df817a2eb"
+  },
+  "gate/a1900-01.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1900-01.html",
+   "bytes": 53010,
+   "sha256": "437034863ef6b56db4cc0493ea878cc0168b80e839302611ab7ef99abe637852"
+  },
+  "gate/a1901-02.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1901-02.html",
+   "bytes": 53032,
+   "sha256": "4d92186632abc7b5a0d96d6df6bd390a4b5c839312a6128e31b3270f4a861243"
+  },
+  "gate/a1902-03.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1902-03.html",
+   "bytes": 52024,
+   "sha256": "26ae222596ed70e67ca6f52b9d9a4cfe539ebc530c4ca4bed976b55c5a666541"
+  },
+  "gate/a1903-04.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1903-04.html",
+   "bytes": 53070,
+   "sha256": "678ba56ca83e40963d51b5a393bc62a5cbbe4562ecc45e327571f69f2c6277a3"
+  },
+  "gate/a1904-05.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1904-05.html",
+   "bytes": 53066,
+   "sha256": "f6c874e5753689b7c26ab6d5b5ab768f2ededf8a0aaf983d6b118be0815b324c"
+  },
+  "gate/a1905-06.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1905-06.html",
+   "bytes": 57936,
+   "sha256": "54562343f151dd6ebd1f4f4a3124d2b967c3fef3745d19784f1800a5cf8b52c1"
+  },
+  "gate/a1906-07.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1906-07.html",
+   "bytes": 57958,
+   "sha256": "2c5ab7881083e4d79684f471bcc78a9c85a264fd54c792fb2164fc76510d6c31"
+  },
+  "gate/a1907-08.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1907-08.html",
+   "bytes": 56856,
+   "sha256": "4350340a519f3b2aaf0e4d4fe73f60a061b40e72e3a797d97f9d195f34aacb0f"
+  },
+  "gate/a1908-09.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1908-09.html",
+   "bytes": 57965,
+   "sha256": "11f510a94e287a5abc2342efea5ce90516500628eddad27d0a1678c2016576ab"
+  },
+  "gate/a1909-10.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1909-10.html",
+   "bytes": 57920,
+   "sha256": "49701e731aa12e501b390ab8dd49a80e60195ea11f7720ea86465281c0fe4094"
+  },
+  "gate/a1910-11.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1910-11.html",
+   "bytes": 57965,
+   "sha256": "8f6d7a93ebee306710b4fee38868c7b4b041940c1c1d53f017c8b16e6bf1cfb7"
+  },
+  "gate/a1911-12.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1911-12.html",
+   "bytes": 57973,
+   "sha256": "51f9062483dae85fba4ad2f3bae52d4bce3bec33304c5f3d89492a70db21b6c3"
+  },
+  "gate/a1912-13.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1912-13.html",
+   "bytes": 57921,
+   "sha256": "a5ee40df057242bdbef2fa87e64db859c5a6533e8e81539000f5b4c6569969ff"
+  },
+  "gate/a1913-14.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1913-14.html",
+   "bytes": 57957,
+   "sha256": "b41a13748fad12cfeefc5d431a74f0efb4827a3e4f71691ab4923c83f0866f51"
+  },
+  "gate/a1914-15.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1914-15.html",
+   "bytes": 57825,
+   "sha256": "16da61484b4a7f43d48e50646012169e235fef92df9bba13f0aa73d408d62556"
+  },
+  "gate/a1919-20.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1919-20.html",
+   "bytes": 80703,
+   "sha256": "eefd95449b6492f50270134172a01c09d8605e4666def36069667eba37c0214e"
+  },
+  "gate/a1920-21.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1920-21.html",
+   "bytes": 90026,
+   "sha256": "3af445dd05f4124e2324ce3d4f5d2f339181a411d656368e57047fe11eb1ee60"
+  },
+  "gate/a1921-22.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1921-22.html",
+   "bytes": 114540,
+   "sha256": "c77cce279762fc26fc7ca53119f6219c06b81179f400ce1c7f16f92bfb821d6c"
+  },
+  "gate/a1922-23.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1922-23.html",
+   "bytes": 114496,
+   "sha256": "4342d53f17abb20bc79e123f90cb863507bed96f27aa97f3021f5730170f7bc6"
+  },
+  "gate/a1923-24.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1923-24.html",
+   "bytes": 117117,
+   "sha256": "b89ba0e8d2af512d1a1c5433630b35c26961ba54b35dc6ce165d225015afef7b"
+  },
+  "gate/a1924-25.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1924-25.html",
+   "bytes": 117114,
+   "sha256": "87b401fc54db6b58ede661c86413b837e88acd37cc7f9fea39ff7f9ca8c0d7a7"
+  },
+  "gate/a1925-26.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1925-26.html",
+   "bytes": 117081,
+   "sha256": "f0d29f2b92430fb103e17c4f6152dfb7f2a1ceb7482f8791697c46d2cd0b4a9c"
+  },
+  "gate/a1926-27.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1926-27.html",
+   "bytes": 117087,
+   "sha256": "55e51b799fb6d509a743339a194496fc8698d19f3b67e8e670c27f00af0919e4"
+  },
+  "gate/a1927-28.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1927-28.html",
+   "bytes": 117053,
+   "sha256": "9d67c02295b0a4a8fa5fbaf400c11723a8b7565784c17caa8b2bd4c458f0b6a0"
+  },
+  "gate/a1928-29.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1928-29.html",
+   "bytes": 117118,
+   "sha256": "98f0ef3ea98e08d785dea09b6efea378b65208ce06bc174b2306bc5f51bd582e"
+  },
+  "gate/a1929-30.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1929-30.html",
+   "bytes": 117108,
+   "sha256": "8361c2e3795e2afb19aec41ac3ac860d729bb9a033a46b7ae1f9c8fa2abc4f2f"
+  },
+  "gate/a1930-31.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1930-31.html",
+   "bytes": 117145,
+   "sha256": "4f16332a06863b2b550d03de8c5a637d905b4435075a253a29cd78fb703fb7d5"
+  },
+  "gate/a1931-32.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1931-32.html",
+   "bytes": 117127,
+   "sha256": "9e6472d901fcbc0e95ea00a4fc0cc0e32c394d5dc21bbe09213fc65a08452ee6"
+  },
+  "gate/a1932-33.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1932-33.html",
+   "bytes": 117073,
+   "sha256": "b13f00776610f3854bf63a6b348fdd78669708d2e34d9d2c5af5d5ee1a1d7199"
+  },
+  "gate/a1933-34.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1933-34.html",
+   "bytes": 117100,
+   "sha256": "74ec4307460f73b0f2656b612a1cfca1491f3601619ee479174228f41ca160da"
+  },
+  "gate/a1934-35.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1934-35.html",
+   "bytes": 117313,
+   "sha256": "5c7df37eb7c519fedfff01d03f7e69b1f70e610fab3fa0459b5ce10c5d9363a6"
+  },
+  "gate/a1935-36.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1935-36.html",
+   "bytes": 117116,
+   "sha256": "a7262da45bfd320d4cefc86ba4557fb4dec0325524b5ecb6fff33c33fe009334"
+  },
+  "gate/a1936-37.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1936-37.html",
+   "bytes": 117122,
+   "sha256": "d8a9d72e20419d93b9b9b43de628e48ff3a3f44acdab7d7b67887f90067ded0d"
+  },
+  "gate/a1937-38.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1937-38.html",
+   "bytes": 117159,
+   "sha256": "2980fd93aa2534f47a88086f1971ec5b8e260edb68701b29edb32e728a9f774d"
+  },
+  "gate/a1938-39.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1938-39.html",
+   "bytes": 117173,
+   "sha256": "d9fac79bc54bd9ec2f43a54527ccd6268b1cab5580539b8b0defb5be82bf1206"
+  },
+  "gate/a1946-47.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1946-47.html",
+   "bytes": 117293,
+   "sha256": "6f612df5a5bd8a51da877022c1f5b908e8791dd19102839c1959dc09fac10e8c"
+  },
+  "gate/a1947-48.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1947-48.html",
+   "bytes": 117350,
+   "sha256": "79bd55f7748c934fbef27d50f3f4c9d76350b754ec212b36c369543d1f1f0645"
+  },
+  "gate/a1948-49.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1948-49.html",
+   "bytes": 117372,
+   "sha256": "f296a0d003aa1396ec63f85a7e70a775c06a78a1103a50bfac759a0d2991c911"
+  },
+  "gate/a1949-50.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1949-50.html",
+   "bytes": 117343,
+   "sha256": "4d9238ff546a0486132f239dcc8903715952cb75f9aace53d4e319c448bf42bf"
+  },
+  "gate/a1950-51.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1950-51.html",
+   "bytes": 122425,
+   "sha256": "9d45bfeaa85ce2e9bd3b01da0fe305ff7fde0e28d982976a77c839d8cf930731"
+  },
+  "gate/a1951-52.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1951-52.html",
+   "bytes": 122413,
+   "sha256": "19500d24d54f766b66d1e54ae98be22f35755491da93daa182abdedcbd6317b9"
+  },
+  "gate/a1952-53.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1952-53.html",
+   "bytes": 122360,
+   "sha256": "88a6e1cec6baae5a8d2ba6d42a29f49da3745fb04bbd7f2c3e686ef18b439db7"
+  },
+  "gate/a1953-54.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1953-54.html",
+   "bytes": 122356,
+   "sha256": "fb3133b8dab377f7de9fe08b1d2347241da6a18028c4ad03cebb2ffda1ecd081"
+  },
+  "gate/a1954-55.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1954-55.html",
+   "bytes": 122346,
+   "sha256": "03a578f11b0828886377cb1edb851af241ffea8059409f6a1c89660dafad8106"
+  },
+  "gate/a1955-56.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1955-56.html",
+   "bytes": 122340,
+   "sha256": "0dd18d87b3346679a8e033af264dc2d4d28c73ec802e7daad56bece6cf8987a9"
+  },
+  "gate/a1956-57.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1956-57.html",
+   "bytes": 122332,
+   "sha256": "691ebb15a3f7356c0d96a3a7f448c68b54686e176d6bd5466725672048023823"
+  },
+  "gate/a1957-58.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1957-58.html",
+   "bytes": 122344,
+   "sha256": "62e124219f9055c6f83d3bcf477170b73771ded30f38cd54f2ca4b126653219a"
+  },
+  "gate/a1958-59.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1958-59.html",
+   "bytes": 122246,
+   "sha256": "f41cf2dbca91a31b0de7bb1407d1ae9999448783e8440b7c89b7837459551456"
+  },
+  "gate/a1959-60.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1959-60.html",
+   "bytes": 122230,
+   "sha256": "23b9d8132b6c2832c6d705f3ccae56e22cffb9da15e90396ea8a27218615d543"
+  },
+  "gate/a1960-61.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1960-61.html",
+   "bytes": 122227,
+   "sha256": "44f40f2164cc1931554eb7665be2c2779968ca486012ad47c55bd9205a51d02c"
+  },
+  "gate/a1961-62.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1961-62.html",
+   "bytes": 122223,
+   "sha256": "aef9c7371d414f6b0e5c9c05c14826f6aefa091ece1d2e83a02eed8d9076c3c7"
+  },
+  "gate/a1962-63.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1962-63.html",
+   "bytes": 122159,
+   "sha256": "b782bc6b64a96be62ddffe2ef67ea82f2b60a06f16c1ea94258f1df8607469da"
+  },
+  "gate/a1963-64.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1963-64.html",
+   "bytes": 121872,
+   "sha256": "f381b8352cce9de8c14128919e60b837b668fa7f518d719d58ddd2efcf60a6f1"
+  },
+  "gate/a1964-65.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1964-65.html",
+   "bytes": 122139,
+   "sha256": "2171a9772338ae4c41c28bdbf584a3ba07cdeb794497578048860d3175d7730c"
+  },
+  "gate/a1965-66.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1965-66.html",
+   "bytes": 122154,
+   "sha256": "53b742dbfe39e396dbfada9ae1e1028461a8b0ecfbbb313656d7bd3805b0dddc"
+  },
+  "gate/a1966-67.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1966-67.html",
+   "bytes": 122184,
+   "sha256": "118dd0f4c92720bff078f86d9dfe6d20621ab0b444bac74d5aa6dabc63d2b218"
+  },
+  "gate/a1967-68.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1967-68.html",
+   "bytes": 121097,
+   "sha256": "14cb4bd1f91d9434c8834a05f81bdcc41d24e32798bcf350b1b21672bb6fac46"
+  },
+  "gate/a1968-69.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1968-69.html",
+   "bytes": 122107,
+   "sha256": "43a2c42aeb49ae873b7827205a79cde357a2980778179a01cb69254f01d627db"
+  },
+  "gate/a1969-70.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1969-70.html",
+   "bytes": 122087,
+   "sha256": "2c11bc5d0f8906da3e6ad700e2b3388b4cc12a14b2660c7c519de51abb9be910"
+  },
+  "gate/a1970-71.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1970-71.html",
+   "bytes": 121129,
+   "sha256": "08193872af9dd4cef75b28a004d618c01255b1bf8a4d47fb3650354ae0a82418"
+  },
+  "gate/a1971-72.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1971-72.html",
+   "bytes": 121991,
+   "sha256": "33c5d667be1a7a5589f5ac5e92d7a0c0129c6815aaaa7607e6a3c98bce6dc5e3"
+  },
+  "gate/a1972-73.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1972-73.html",
+   "bytes": 122018,
+   "sha256": "2904554007c1285a8151735aa328eceec6a5492c6bc43c9412d1409548b35e02"
+  },
+  "gate/a1973-74.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1973-74.html",
+   "bytes": 121976,
+   "sha256": "60a42b91de2a9cb27bac3391087570e0b1e4771702cc0cfec2cf6d2b7d016711"
+  },
+  "gate/a1974-75.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1974-75.html",
+   "bytes": 121997,
+   "sha256": "994d324d3f6a4c0637aaf8c9b5bf44273dbbfc5258e9778ae99c76dfed8e17d7"
+  },
+  "gate/a1975-76.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1975-76.html",
+   "bytes": 122003,
+   "sha256": "35c9aaec01060482c96fc129943fbeb5a7f72ca2916fb809d4917961b392c96d"
+  },
+  "gate/a1976-77.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1976-77.html",
+   "bytes": 122014,
+   "sha256": "7ef31e0e3b7d19a37351d4d88e938aad2423a342ce9764eaf7d7dbe734a452fc"
+  },
+  "gate/a1977-78.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1977-78.html",
+   "bytes": 122012,
+   "sha256": "b146004491e88ff93ec1939787f5d48351d2156da088139f84c32b2ecfdd093c"
+  },
+  "gate/a1978-79.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1978-79.html",
+   "bytes": 122033,
+   "sha256": "c097cdd13cf2d9eadd1591db9f7cb25c1dee0fa85443ac5bc0d54e81cc09ad19"
+  },
+  "gate/a1979-80.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1979-80.html",
+   "bytes": 122056,
+   "sha256": "014cbac021fb733e417386b566b67e9dfd8d3c696374c92cabc4b5e39b288d6d"
+  },
+  "gate/a1980-81.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1980-81.html",
+   "bytes": 122012,
+   "sha256": "27e2d68ad4f0c7632d388afc35c9776b4490eadfa58ced0719c910d3f99eeaa6"
+  },
+  "gate/a1981-82.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1981-82.html",
+   "bytes": 121944,
+   "sha256": "e347a2f08ecd5debd774a18c1116661c528564769560f3823b8018bd9a4aeaca"
+  },
+  "gate/a1982-83.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1982-83.html",
+   "bytes": 121918,
+   "sha256": "a3d9819d5967efc3c9c61977225113068fee1b2581ebb0565454f366b87591ed"
+  },
+  "gate/a1983-84.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1983-84.html",
+   "bytes": 121962,
+   "sha256": "00580d61e77f6c398a1845169fee6fab9088e79a2aadfa713f0ac3a374254fac"
+  },
+  "gate/a1984-85.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1984-85.html",
+   "bytes": 121925,
+   "sha256": "c9736e2389cf54b681acebc4341ed8a83853541da4e12df48b156f294129c462"
+  },
+  "gate/a1985-86.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1985-86.html",
+   "bytes": 121890,
+   "sha256": "7aeb09ece8d11f338eb930a38e02c0c40944d03442f693909de40a6ecf14e35b"
+  },
+  "gate/a1986-87.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1986-87.html",
+   "bytes": 121908,
+   "sha256": "9e1d39c3ac9ecfc133c5e9f28409a5d50a7dc4850be8dec534bdcdff655d8bcb"
+  },
+  "gate/a1987-88.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1987-88.html",
+   "bytes": 121970,
+   "sha256": "c008df9266a2a711845861e7990c4575e5b9bda06d2cf5f276784c1f831edfc8"
+  },
+  "gate/a1988-89.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1988-89.html",
+   "bytes": 121975,
+   "sha256": "ad8e3e6be24aa0c3f55407e1fbef7502dab9898fd01436cda0e132e5df33dbf1"
+  },
+  "gate/a1989-90.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1989-90.html",
+   "bytes": 122038,
+   "sha256": "cc829b82620317bd0ca9368bbd31047dafc87461b10cbbfb9b290911e8e388ef"
+  },
+  "gate/a1990-91.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1990-91.html",
+   "bytes": 121982,
+   "sha256": "441236d3662b8cad06e2ffe9d48c956e20e4fe575f0e0da69e78590c9b88b81f"
+  },
+  "gate/a1991-92.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1991-92.html",
+   "bytes": 123166,
+   "sha256": "2a081edde43d2a7340df26af1c81a625452e928ae4f40e0321ec142e77c92a6e"
+  },
+  "gate/a1992-93.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1992-93.html",
+   "bytes": 121977,
+   "sha256": "53c7cb97ff73b362e4fe90a62b12a6337c50a45f41972c74fa5f161989dca4f3"
+  },
+  "gate/a1993-94.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1993-94.html",
+   "bytes": 120792,
+   "sha256": "af3f491c39d56dd21681f9a8c51b9667cad3188e108a5b046b11c062be50fd9f"
+  },
+  "gate/a1994-95.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1994-95.html",
+   "bytes": 120795,
+   "sha256": "0136b3d7ca814f86f8e24f46174ce4dce3b1ee3a91d9f1604421330c806dc3af"
+  },
+  "gate/a1995-96.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1995-96.html",
+   "bytes": 119717,
+   "sha256": "ebf76014b994dd02285fc220a70f657c25cc00acf4606c8683234ec01e056d68"
+  },
+  "gate/a1996-97.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1996-97.html",
+   "bytes": 120768,
+   "sha256": "ef8cc728948efc16de06b6383ac1285da35e3e892654a18e2b6a3495bcfb392a"
+  },
+  "gate/a1997-98.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1997-98.html",
+   "bytes": 120807,
+   "sha256": "5815de4fea545f1e98f81dde15e3e8ae36c9614541a1c539711fff45ee14ab4c"
+  },
+  "gate/a1998-99.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1998-99.html",
+   "bytes": 120797,
+   "sha256": "a0828ea7467c63193a31d66f053110169c0b880ddbc71816e4088a35e378d2e3"
+  },
+  "gate/a1999-00.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a1999-00.html",
+   "bytes": 120800,
+   "sha256": "4a14a133930d9c29cd8a5c07b732cde80521f093cec2e9ad6fac63814ce72ab2"
+  },
+  "gate/a2000-01.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2000-01.html",
+   "bytes": 120885,
+   "sha256": "0aad94b55edb2aeaec3b392a4c3514e829fcba9a07f9489e4a75de68a39f4d74"
+  },
+  "gate/a2001-02.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2001-02.html",
+   "bytes": 121003,
+   "sha256": "1c69a148d677de907e1ee31b132eab2d08cfd38768361eacf77c2edd5648f696"
+  },
+  "gate/a2002-03.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2002-03.html",
+   "bytes": 121026,
+   "sha256": "23aa29be5e46fa6e0bb27abb284c03e493bd0eb4bf6b8e2d679951a58444a82e"
+  },
+  "gate/a2003-04.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2003-04.html",
+   "bytes": 121059,
+   "sha256": "a34ffc0c5f5282878f364d2066d42bd0416b51241671b84c2b265978fc234df1"
+  },
+  "gate/a2004-05.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2004-05.html",
+   "bytes": 120797,
+   "sha256": "c8a29a6bceaa2060d83bef187f9bfa53385a1daa54910adfc08ef660f9f0db7c"
+  },
+  "gate/a2005-06.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2005-06.html",
+   "bytes": 120468,
+   "sha256": "c1079a09cff7cea2e50679c6f886c9abdc8656eec9cef19876451345a1fe69c9"
+  },
+  "gate/a2006-07.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2006-07.html",
+   "bytes": 120662,
+   "sha256": "333f43289267fbbdc53e633e377c449791322094864ef6469060952dc568f8dd"
+  },
+  "gate/a2007-08.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2007-08.html",
+   "bytes": 120696,
+   "sha256": "bbb12c42eccb18ceeba9f644f9769f48ac015e8d865a7317fef28009afc779af"
+  },
+  "gate/a2008-09.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2008-09.html",
+   "bytes": 120712,
+   "sha256": "986eacd993f38819dd69e011bf657ad95d175ec552ef44242128ff41201023be"
+  },
+  "gate/a2009-10.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2009-10.html",
+   "bytes": 120735,
+   "sha256": "ee72e889846c7e270659464e3b29adbe84cb6bdea579b4d5c26fe418339fd49c"
+  },
+  "gate/a2010-11.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2010-11.html",
+   "bytes": 120726,
+   "sha256": "3459c6cb7164d769a1d64f06b781b734aae5a68d94a257ae53247929c4b86fb3"
+  },
+  "gate/a2011-12.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2011-12.html",
+   "bytes": 119665,
+   "sha256": "181ad2ef651f8d2defee64e4e08ce62eed80dc8ee6ba3af37f87fb90f504f89d"
+  },
+  "gate/a2012-13.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2012-13.html",
+   "bytes": 119585,
+   "sha256": "8a27bf1aaf640655adf2e6f3c7fa8d982877f1938fb71cbb11823d858256507e"
+  },
+  "gate/a2013-14.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2013-14.html",
+   "bytes": 119647,
+   "sha256": "20d9f1705cee6c30615cd5096d1f7ed9f58ba15da6ab03769f1f2410bf49d003"
+  },
+  "gate/a2014-15.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2014-15.html",
+   "bytes": 119638,
+   "sha256": "e97000b21fcf99f37d26ec03d56c3e1b3b6cd916261a3d9e0bbdc83b47e3e37e"
+  },
+  "gate/a2015-16.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2015-16.html",
+   "bytes": 119596,
+   "sha256": "1c09066220ea9bba04feb7eb8a501c37f0c04ead1c72638446e6a3ef27d6fef2"
+  },
+  "gate/a2016-17.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2016-17.html",
+   "bytes": 119546,
+   "sha256": "2cafb4a82a954404b9ad3eaed9a4fb6ed2ef444714643f94d4f0ec7c89a03fb6"
+  },
+  "gate/a2017-18.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2017-18.html",
+   "bytes": 119598,
+   "sha256": "73ac979e396fe0a1278a1688337ca5a04e6f4654d9169b9e631a904f3281a1df"
+  },
+  "gate/a2018-19.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2018-19.html",
+   "bytes": 119677,
+   "sha256": "174a91b66f018cc9ce2ff2ea9a1fd71a4d8b6e7e49aa5cccb7a21d3a94b99cc2"
+  },
+  "gate/a2019-20.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2019-20.html",
+   "bytes": 119494,
+   "sha256": "16521ab083afb3ec5fe1f7a6117e9e07c09fd5fffb2e9a1645d6641b3026f54f"
+  },
+  "gate/a2021-22.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2021-22.html",
+   "bytes": 119557,
+   "sha256": "51ce42e1c36c13c951c52ff819333adbaedd08776c16e98f876363caffbba8d7"
+  },
+  "gate/a2022-23.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2022-23.html",
+   "bytes": 119800,
+   "sha256": "4af3db2b1ae5d836f344cff37fba9f54ff1adcda4ef0b44063f4975176e0990e"
+  },
+  "gate/a2023-24.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2023-24.html",
+   "bytes": 119442,
+   "sha256": "079b1b739f4ca71760c23410fa1bf84ade6ec1a2c780eb22ee37e4e17090dc19"
+  },
+  "gate/a2024-25.html": {
+   "url": "https://www.englishfootballleaguetables.co.uk/stats/Report/gate/a2024-25.html",
+   "bytes": 128244,
+   "sha256": "c0f7ca9339596f871bfc3fef3823c5906a8accf1bc6f1f09a4222b42f5a66979"
+  },
   "of/2024-25-eflcup.txt": {
    "url": "https://raw.githubusercontent.com/openfootball/england/HEAD/2024-25/eflcup.txt",
    "bytes": 7438,
@@ -235,11 +860,6 @@
    "url": "https://raw.githubusercontent.com/openfootball/champions-league/HEAD/2025-26/cl.txt",
    "bytes": 15265,
    "sha256": "2b1877308587ff1004c21b8e961b9050b8754f968244e0635eb005040fd9d5cb"
-  },
-  "of/2026-27.txt": {
-   "url": "https://raw.githubusercontent.com/openfootball/england/HEAD/2026-27/1-premierleague.txt",
-   "bytes": 22970,
-   "sha256": "4ac909b3d483b71345a06e7649744b2d9a2b3ab68cbdad1866d12372fbebc03a"
   },
   "tm/player_performances.csv": {
    "url": "https://media.githubusercontent.com/media/salimt/football-datasets/main/datalake/transfermarkt/player_performances/player_performances.csv",
@@ -256,10 +876,25 @@
    "bytes": 81069349,
    "sha256": "5c602e631654e2f25a646d88a47bf7070e386f993103c2605aef91976ed0be65"
   },
+  "tm/transfermarkt-datasets.zip": {
+   "url": "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/transfermarkt-datasets.zip",
+   "bytes": 241129627,
+   "sha256": "ae2270f7820e09329c423a12562f4494e237d0dc1a4624cff21df050e79d5a18"
+  },
   "understat/shots.rds": {
    "url": "https://github.com/JaseZiv/worldfootballR_data/releases/download/understat_shots/EPL_shot_data.rds",
    "bytes": 29646577,
    "sha256": "c51e6661029a2b0f2b770bd9fc0a54da1913b303d6c6c908d11008f5c526ab60"
+  },
+  "wiki/pages.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "bytes": 3463002,
+   "sha256": "c1e8595d3c527059443c6d9ce6d8f0ed7c1534d70b2069345907159d1faa44cb"
+  },
+  "wikidata/players.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "bytes": 1370448,
+   "sha256": "76e86ef89ad740fa8427d1d809c9f53767408861d634b21b795361c79ae63c1a"
   }
  }
 }

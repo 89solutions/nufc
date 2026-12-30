@@ -1,873 +1,873 @@
 player_id,player,date,season,direction,other_club,type,fee_eur,market_value_eur
-481132,Paul Stephenson,1986-01-02,1985-86,in,Newcastle U18,Transfer,0,0
-868612,Tony Lormor,1988-02-25,1987-88,in,Newcastle U18,Transfer,0,0
-3299,Ian Bennett,1988-03-01,1987-88,in,Newcastle U18,Transfer,0,0
-10384,,1988-07-01,1988-89,in,Wimbledon FC,Transfer,1000000,0
-481132,Paul Stephenson,1988-11-10,1988-89,out,Millwall,Transfer,345000,0
-10384,,1989-01-14,1988-89,out,Chelsea,Transfer,920000,0
-868612,Tony Lormor,1990-01-29,1989-90,out,Lincoln City,Transfer,29000,0
-195172,Matty Appleby,1990-07-01,1990-91,in,Newcastle U18,Transfer,0,0
-13331,Lee Makel,1991-01-01,1990-91,in,Newcastle U18,Transfer,0,0
-5963,Pavel Srnicek,1991-02-05,1990-91,in,Banik Ostrava,Transfer,400000,0
-3299,Ian Bennett,1991-03-01,1990-91,out,Peterborough,Transfer,0,0
-3485,Alan Thompson,1991-03-11,1990-91,in,Newcastle U18,Transfer,0,0
-175987,,1991-07-01,1991-92,in,Newcastle U18,Transfer,0,0
-13331,Lee Makel,1992-07-01,1992-93,out,Blackburn,Transfer,240000,0
-3238,Andy Cole,1993-03-12,1992-93,in,Bristol City,Transfer,2700000,0
-3485,Alan Thompson,1993-07-22,1993-94,out,Bolton,Transfer,375000,0
-277693,Ritchie Appleby,1993-08-01,1993-94,in,Newcastle U18,Transfer,0,0
-195172,Matty Appleby,1993-11-25,1993-94,out,Darlington,Loan,0,0
-195172,Matty Appleby,1994-01-24,1993-94,in,Darlington,Return from loan,0,0
-104904,Ruel Fox,1994-02-02,1993-94,in,Norwich,Transfer,2500000,0
-107099,Darren Peacock,1994-03-24,1993-94,in,QPR,Transfer,5000000,0
-195172,Matty Appleby,1994-07-01,1994-95,out,Darlington,Transfer,0,0
-9497,Steve Guppy,1994-08-02,1994-95,in,Wycombe,Transfer,200000,0
-107813,Paul Kitson,1994-09-01,1994-95,in,Derby,Transfer,3380000,0
-277693,Ritchie Appleby,1994-09-02,1994-95,out,Darlington,Loan,0,0
-277693,Ritchie Appleby,1994-10-02,1994-95,in,Darlington,Return from loan,0,0
-9497,Steve Guppy,1994-11-25,1994-95,out,Port Vale,Transfer,250000,0
-3238,Andy Cole,1995-01-12,1994-95,out,Man Utd,Transfer,9600000,0
-3827,Keith Gillespie,1995-01-12,1994-95,in,Man Utd,Transfer,1500000,0
-13238,Warren Barton,1995-07-01,1995-96,in,Wimbledon FC,Transfer,4500000,0
-104897,David Ginola,1995-07-01,1995-96,in,Paris SG,Transfer,2850000,0
-175987,,1995-07-01,1995-96,out,Southampton,Transfer,1200000,0
-4175,Shaka Hislop,1995-08-10,1995-96,in,Reading,Transfer,2200000,0
-104904,Ruel Fox,1995-10-06,1995-96,out,Tottenham,Transfer,4750000,0
-277693,Ritchie Appleby,1995-12-12,1995-96,out,Ipswich,Transfer,0,0
-16150,Paul Arnison,1996-07-01,1996-97,in,Newcastle U18,Transfer,0,0
-92574,,1996-07-01,1996-97,in,Newcastle U18,Transfer,0,0
-107813,Paul Kitson,1997-02-01,1996-97,out,West Ham,Transfer,3500000,0
-92574,,1997-02-28,1996-97,out,Hull City,Loan,0,0
-92574,,1997-03-31,1996-97,in,Hull City,Return from loan,0,0
-3146,Shay Given,1997-07-01,1997-98,in,Blackburn,Transfer,2250000,0
-3565,Jamie McClen,1997-07-01,1997-98,in,Newcastle U18,Transfer,0,0
-3580,Aaron Hughes,1997-07-01,1997-98,in,Newcastle U18,Transfer,0,0
-4169,Jon Dahl Tomasson,1997-07-01,1997-98,in,Heerenveen,Transfer,3900000,0
-4381,Brian Pinas,1997-07-01,1997-98,in,Feyenoord U19,Transfer,400000,0
-104897,David Ginola,1997-07-01,1997-98,out,Tottenham,Transfer,2850000,0
-101317,Stuart Pearce,1997-08-01,1997-98,in,Forest,Transfer,0,0
-36357,,1997-11-21,1997-98,in,Liverpool Res.,Transfer,0,0
-36357,,1997-11-22,1997-98,out,Bury,Loan,0,0
-5735,David Terrier,1998-01-15,1997-98,in,West Ham,Transfer,0,0
-15351,,1998-01-27,1997-98,in,Milan,Transfer,4130000,0
-3579,Andy Griffin,1998-01-30,1997-98,in,Stoke City,Transfer,2500000,0
-3459,Gary Speed,1998-02-06,1997-98,in,Everton,Transfer,8250000,0
-92574,,1998-02-20,1997-98,out,Swindon Town,Loan,0,0
-48959,James Coppinger,1998-03-01,1997-98,in,Darlington,Transfer,315000,0
-107101,Paul Robinson,1998-03-01,1997-98,in,Darlington,Transfer,350000,0
-92574,,1998-03-15,1997-98,in,Swindon Town,Return from loan,0,0
-20972,Robin Hulbert,1998-03-20,1997-98,in,Swindon Town,Loan,0,0
-20972,Robin Hulbert,1998-05-31,1997-98,out,Swindon Town,Return from loan,0,0
-36357,,1998-05-31,1997-98,in,Bury,Return from loan,0,0
-3462,Steven Caldwell,1998-07-01,1998-99,in,Newcastle U18,Transfer,0,0
-4169,Jon Dahl Tomasson,1998-07-01,1998-99,out,Feyenoord,Transfer,3200000,0
-4381,Brian Pinas,1998-07-01,1998-99,out,Feyenoord,Transfer,0,0
-9678,Georgios Georgiadis,1998-07-01,1998-99,in,Panathinaikos,Transfer,420000,0
-12696,,1998-07-01,1998-99,in,Aberdeen FC,Transfer,975000,0
-107099,Darren Peacock,1998-07-01,1998-99,out,Blackburn,Transfer,0,0
-223246,Lionel Perez,1998-07-01,1998-99,in,Sunderland,Transfer,0,0
-4175,Shaka Hislop,1998-07-06,1998-99,out,West Ham,Transfer,0,0
-5963,Pavel Srnicek,1998-08-01,1998-99,out,Banik Ostrava,Transfer,0,0
-225604,,1998-08-01,1998-99,in,Newcastle U18,Transfer,0,0
-919,Dietmar Hamann,1998-08-05,1998-99,in,Bayern Munich,Transfer,7500000,0
-3460,Nolberto Solano,1998-08-12,1998-99,in,Boca Juniors,Transfer,4000000,0
-92574,,1998-10-23,1998-99,out,Gillingham,Loan,0,0
-92574,,1998-11-22,1998-99,in,Gillingham,Return from loan,0,0
-3827,Keith Gillespie,1998-12-16,1998-99,out,Blackburn,Transfer,3500000,0
-3965,Didier Domi,1999-01-01,1998-99,in,Paris SG,Transfer,5580000,0
-4015,Louis Saha,1999-01-08,1998-99,in,FC Metz,Loan,0,0
-92574,,1999-01-29,1998-99,out,Hartlepool,Loan,0,0
-92574,,1999-03-01,1998-99,in,Hartlepool,Return from loan,0,0
-92574,,1999-03-22,1998-99,out,Wrexham,Loan,0,0
-36357,,1999-03-25,1998-99,out,Norwich,Loan,0,0
-36357,,1999-05-09,1998-99,in,Norwich,Return from loan,0,0
-92574,,1999-05-09,1998-99,in,Wrexham,Return from loan,0,0
-36357,,1999-05-21,1998-99,out,Norwich,Transfer,450000,0
-4015,Louis Saha,1999-05-31,1998-99,out,FC Metz,Return from loan,0,0
-3118,Kieron Dyer,1999-07-01,1999-00,in,Ipswich,Transfer,9000000,0
-4087,Diego Gavilán,1999-07-01,1999-00,in,Cerro Porteño,Transfer,3000000,0
-5735,David Terrier,1999-07-01,1999-00,out,OGC Nice,Transfer,0,0
-9678,Georgios Georgiadis,1999-07-01,1999-00,out,PAOK Salonika,Transfer,500000,0
-36865,Stuart Green,1999-07-01,1999-00,in,Newcastle U18,Transfer,0,0
-67372,Jonny Brain,1999-07-01,1999-00,in,Carlisle United,Transfer,0,0
-919,Dietmar Hamann,1999-07-17,1999-00,out,Liverpool,Transfer,12000000,0
-3791,Gary Caldwell,1999-08-01,1999-00,in,Celtic Boys Club,Transfer,0,0
-101317,Stuart Pearce,1999-08-02,1999-00,out,West Ham,Transfer,0,0
-15351,,1999-08-06,1999-00,out,AIK,Transfer,2750000,0
-223246,Lionel Perez,1999-10-08,1999-00,out,Scunthorpe Utd.,Loan,0,0
-223246,Lionel Perez,1999-10-29,1999-00,in,Scunthorpe Utd.,Return from loan,0,0
-223246,Lionel Perez,1999-11-01,1999-00,out,Scunthorpe Utd.,Loan,0,0
-92574,,1999-12-03,1999-00,out,Bournemouth,Loan,0,0
-223246,Lionel Perez,1999-12-30,1999-00,in,Scunthorpe Utd.,Return from loan,0,0
-92574,,2000-01-26,1999-00,in,Bournemouth,Return from loan,0,0
-92574,,2000-02-25,1999-00,out,Stockport,Loan,0,0
-16150,Paul Arnison,2000-03-01,1999-00,out,Hartlepool,Transfer,0,0
-48959,James Coppinger,2000-03-01,1999-00,out,Hartlepool,Loan,0,0
-223246,Lionel Perez,2000-03-23,1999-00,out,Cambridge Utd.,Loan,0,0
-48959,James Coppinger,2000-05-01,1999-00,in,Hartlepool,Return from loan,0,0
-92574,,2000-05-08,1999-00,in,Stockport,Return from loan,0,0
-223246,Lionel Perez,2000-05-08,1999-00,in,Cambridge Utd.,Return from loan,0,0
-3260,,2000-07-01,2000-01,in,Newcastle Res.,Transfer,0,0
-3276,,2000-07-01,2000-01,in,Newcastle U18,Transfer,0,0
-3458,Lomana LuaLua,2000-07-01,2000-01,in,Colchester Utd.,Transfer,3750000,0
-13942,Colin McMenamin,2000-07-01,2000-01,in,Annan Athletic,Transfer,0,0
-28045,Mark Boyd,2000-07-01,2000-01,in,Newcastle U18,Transfer,0,0
-30918,,2000-07-01,2000-01,in,Boca Juniors,Loan,0,0
-48625,Kevin Gall,2000-07-01,2000-01,in,Newcastle U18,Transfer,0,0
-107101,Paul Robinson,2000-07-01,2000-01,out,Wimbledon FC,Transfer,2250000,0
-92574,,2000-07-23,2000-01,out,Darlington,Transfer,0,0
-223246,Lionel Perez,2000-07-31,2000-01,out,Cambridge Utd.,Transfer,0,0
-3565,Jamie McClen,2000-10-01,2000-01,out,Motherwell FC,Loan,0,0
-3565,Jamie McClen,2000-12-31,2000-01,in,Motherwell FC,Return from loan,0,0
-19960,,2001-01-01,2000-01,in,Racing Club,Transfer,710000,0
-3965,Didier Domi,2001-01-19,2000-01,out,Paris SG,Transfer,5340000,0
-48959,James Coppinger,2001-03-01,2000-01,out,QPR,Loan,0,0
-48625,Kevin Gall,2001-03-22,2000-01,out,Bristol Rovers,Transfer,0,0
-48959,James Coppinger,2001-05-01,2000-01,in,QPR,Return from loan,0,0
-30918,,2001-06-01,2000-01,out,Boca Juniors,Return from loan,0,0
-3297,Craig Bellamy,2001-07-01,2001-02,in,Coventry,Transfer,9000000,0
-3463,,2001-07-01,2001-02,in,Newcastle U18,Transfer,0,0
-12657,David Cowan,2001-07-01,2001-02,in,Newcastle U18,Transfer,0,0
-12696,,2001-07-01,2001-02,out,Watford,Transfer,0,0
-19960,,2001-07-01,2001-02,out,Argentinos Jrs.,Transfer,0,0
-20902,Richard Offiong,2001-07-01,2001-02,in,Newcastle U18,Transfer,0,0
-43171,Robert Middleby,2001-07-01,2001-02,in,Wolves FC,Transfer,0,0
-3316,Laurent Robert,2001-08-01,2001-02,in,Paris SG,Transfer,14330000,0
-225604,,2001-08-09,2001-02,out,Grimsby Town,Loan,0,0
-3356,Sylvain Distin,2001-09-12,2001-02,in,Paris SG,Loan,0,0
-3462,Steven Caldwell,2001-10-01,2001-02,out,Blackpool,Loan,0,0
-3462,Steven Caldwell,2001-11-01,2001-02,in,Blackpool,Return from loan,0,0
-225604,,2001-11-09,2001-02,in,Grimsby Town,Return from loan,0,0
-225604,,2001-11-19,2001-02,out,Oldham Athletic,Loan,0,0
-3791,Gary Caldwell,2001-11-20,2001-02,out,Darlington,Loan,0,0
-36865,Stuart Green,2001-11-29,2001-02,out,Carlisle United,Loan,0,0
-3462,Steven Caldwell,2001-12-01,2001-02,out,Bradford,Loan,0,0
-3791,Gary Caldwell,2001-12-20,2001-02,in,Darlington,Return from loan,0,0
-4087,Diego Gavilán,2002-01-01,2001-02,out,UAG Tecos,Loan,0,0
-48959,James Coppinger,2002-01-01,2001-02,out,Hartlepool,Loan,0,0
-3461,Jermaine Jenas,2002-01-31,2001-02,in,Forest,Transfer,7500000,0
-3462,Steven Caldwell,2002-02-01,2001-02,in,Bradford,Return from loan,0,0
-3791,Gary Caldwell,2002-02-01,2001-02,out,Hibernian FC,Loan,0,0
-13238,Warren Barton,2002-02-01,2001-02,out,Derby,Transfer,0,0
-225604,,2002-03-05,2001-02,in,Oldham Athletic,Return from loan,0,0
-225604,,2002-03-06,2001-02,out,Oldham Athletic,Transfer,188000,0
-48959,James Coppinger,2002-04-01,2001-02,in,Hartlepool,Return from loan,0,0
-36865,Stuart Green,2002-04-21,2001-02,in,Carlisle United,Return from loan,0,0
-3356,Sylvain Distin,2002-05-12,2001-02,out,Paris SG,Return from loan,0,0
-3791,Gary Caldwell,2002-05-31,2001-02,in,Hibernian FC,Return from loan,0,0
-4087,Diego Gavilán,2002-06-30,2001-02,in,UAG Tecos,Return from loan,0,0
-3269,,2002-07-01,2002-03,in,Newcastle U18,Transfer,0,0
-12657,David Cowan,2002-07-01,2002-03,out,Motherwell FC,Transfer,0,0
-13942,Colin McMenamin,2002-07-01,2002-03,out,Livingston FC,Transfer,0,0
-21380,,2002-07-01,2002-03,in,Newcastle U18,Transfer,0,0
-28045,Mark Boyd,2002-07-01,2002-03,out,Port Vale,Transfer,0,0
-36865,Stuart Green,2002-07-01,2002-03,out,Hull City,Transfer,225000,0
-48959,James Coppinger,2002-07-01,2002-03,out,Exeter City,Transfer,0,0
-3791,Gary Caldwell,2002-07-03,2002-03,out,Coventry,Loan,0,0
-3260,,2002-10-01,2002-03,out,Coventry,Loan,0,0
-3260,,2002-11-01,2002-03,in,Coventry,Return from loan,0,0
-4087,Diego Gavilán,2003-01-01,2002-03,out,Internacional,Loan,0,0
-13308,Tom English,2003-01-01,2002-03,out,Livingston FC,Transfer,0,0
-3224,Jonathan Woodgate,2003-01-31,2002-03,in,Leeds,Transfer,13500000,0
-3563,Tony Caig,2003-01-31,2002-03,in,Hibernian FC,Transfer,0,0
-3463,,2003-03-25,2002-03,out,Watford,Loan,0,0
-4086,,2003-03-25,2002-03,in,Ipswich,Transfer,1500000,0
-3463,,2003-04-22,2002-03,in,Watford,Return from loan,0,0
-3791,Gary Caldwell,2003-05-05,2002-03,in,Coventry,Return from loan,0,0
-17273,,2003-07-01,2003-04,in,Newcastle U18,Transfer,0,0
-21380,,2003-07-01,2003-04,out,Dunfermline A.,Transfer,0,0
-22221,,2003-07-01,2003-04,in,Newcastle U18,Transfer,0,0
-67372,Jonny Brain,2003-07-01,2003-04,out,Port Vale,Transfer,0,0
-3260,,2003-08-01,2003-04,out,Livingston FC,Loan,0,0
-3791,Gary Caldwell,2003-08-08,2003-04,out,Derby,Loan,0,0
-3269,,2003-08-29,2003-04,out,Oldham Athletic,Loan,0,0
-3791,Gary Caldwell,2003-10-07,2003-04,in,Derby,Return from loan,0,0
-3260,,2003-11-01,2003-04,in,Livingston FC,Return from loan,0,0
-17273,,2003-12-12,2003-04,out,Wycombe,Loan,0,0
-4087,Diego Gavilán,2003-12-31,2003-04,in,Internacional,Return from loan,0,0
-4087,Diego Gavilán,2004-01-01,2003-04,out,Udinese,Loan,0,0
-17273,,2004-01-12,2003-04,in,Wycombe,Return from loan,0,0
-3563,Tony Caig,2004-01-17,2003-04,out,Barnsley,Loan,0,0
-3460,Nolberto Solano,2004-01-29,2003-04,out,Aston Villa,Transfer,2000000,0
-3791,Gary Caldwell,2004-01-30,2003-04,out,Hibernian FC,Transfer,0,0
-3458,Lomana LuaLua,2004-02-01,2003-04,out,Portsmouth,Loan,0,0
-3462,Steven Caldwell,2004-02-01,2003-04,out,Leeds,Loan,0,0
-3463,,2004-02-05,2003-04,out,Forest,Loan,0,0
-3563,Tony Caig,2004-02-17,2003-04,in,Barnsley,Return from loan,0,0
-3260,,2004-03-01,2003-04,out,Coventry,Loan,0,0
-3463,,2004-03-07,2003-04,in,Forest,Return from loan,0,0
-3260,,2004-05-01,2003-04,in,Coventry,Return from loan,0,0
-3462,Steven Caldwell,2004-05-01,2003-04,in,Leeds,Return from loan,0,0
-3269,,2004-05-09,2003-04,in,Oldham Athletic,Return from loan,0,0
-3458,Lomana LuaLua,2004-06-30,2003-04,in,Portsmouth,Return from loan,0,0
-4087,Diego Gavilán,2004-06-30,2003-04,in,Udinese,Return from loan,0,0
-3260,,2004-07-01,2004-05,out,Motherwell FC,Transfer,0,0
-3269,,2004-07-01,2004-05,out,Tranmere,Transfer,0,0
-3458,Lomana LuaLua,2004-07-01,2004-05,out,Portsmouth,Transfer,2250000,0
-3579,Andy Griffin,2004-07-01,2004-05,out,Portsmouth,Transfer,0,0
-4087,Diego Gavilán,2004-07-01,2004-05,out,Internacional,Transfer,0,0
-43171,Robert Middleby,2004-07-01,2004-05,out,Sydney FC,Transfer,0,0
-3333,James Milner,2004-07-02,2004-05,in,Leeds,Transfer,7400000,0
-3462,Steven Caldwell,2004-07-19,2004-05,out,Sunderland,Transfer,0,0
-3459,Gary Speed,2004-07-21,2004-05,out,Bolton,Transfer,1130000,0
-3543,Nicky Butt,2004-07-29,2004-05,in,Man Utd,Transfer,3750000,0
-20902,Richard Offiong,2004-07-30,2004-05,out,Istanbulspor,Transfer,0,0
-22165,,2004-08-03,2004-05,in,Le Havre AC,Transfer,1000000,0
-3224,Jonathan Woodgate,2004-08-20,2004-05,out,Real Madrid,Transfer,18300000,0
-3463,,2004-08-27,2004-05,out,Barnsley,Loan,0,0
-3578,Ronny Johnsen,2004-09-16,2004-05,in,Aston Villa,Transfer,0,0
-3153,Celestine Babayaro,2005-01-01,2004-05,in,Chelsea,Transfer,0,4000000
-5418,Jean-Alain Boumsong,2005-01-01,2004-05,in,Rangers,Transfer,11300000,8500000
-5428,Amdy Faye,2005-01-01,2004-05,in,Portsmouth,Transfer,3000000,3000000
-28801,,2005-01-01,2004-05,in,Newcastle Res.,Transfer,0,0
-3297,Craig Bellamy,2005-01-31,2004-05,out,Celtic,Loan,0,12000000
-3578,Ronny Johnsen,2005-02-01,2004-05,out,Vålerenga,Transfer,0,450000
-3463,,2005-05-08,2004-05,in,Barnsley,Return from loan,0,1500000
-3297,Craig Bellamy,2005-05-30,2004-05,in,Celtic,Return from loan,0,9000000
-3316,Laurent Robert,2005-07-01,2005-06,out,Portsmouth,Loan,0,8000000
-3565,Jamie McClen,2005-07-01,2005-06,out,Carlisle United,Transfer,0,500000
-3580,Aaron Hughes,2005-07-01,2005-06,out,Aston Villa,Transfer,1500000,3500000
-3785,Scott Parker,2005-07-01,2005-06,in,Chelsea,Transfer,9500000,11000000
-5782,Emre Belözoğlu,2005-07-01,2005-06,in,Inter,Transfer,5000000,12000000
-7506,Albert Luque,2005-07-01,2005-06,in,Dep. La Coruña,Transfer,20000000,20000000
-40885,Daryl Smylie,2005-07-01,2005-06,out,Stockport,Loan,0,0
-40885,Daryl Smylie,2005-07-01,2005-06,in,Newcastle U18,Transfer,0,0
-3297,Craig Bellamy,2005-07-08,2005-06,out,Blackburn,Transfer,7500000,9000000
-4086,,2005-07-08,2005-06,out,Charlton,Transfer,1600000,1750000
-11367,Craig Moore,2005-07-19,2005-06,in,Bor. M'gladbach,Transfer,0,750000
-3461,Jermaine Jenas,2005-08-01,2005-06,out,Tottenham,Transfer,15000000,9000000
-3543,Nicky Butt,2005-08-03,2005-06,out,Birmingham,Loan,0,6000000
-1397,Michael Owen,2005-08-31,2005-06,in,Real Madrid,Transfer,25000000,22000000
-3333,James Milner,2005-08-31,2005-06,out,Aston Villa,Loan,0,5500000
-3460,Nolberto Solano,2005-08-31,2005-06,in,Aston Villa,Transfer,2250000,5000000
-3316,Laurent Robert,2005-12-31,2005-06,in,Portsmouth,Return from loan,0,6600000
-40885,Daryl Smylie,2005-12-31,2005-06,in,Stockport,Return from loan,0,0
-3316,Laurent Robert,2006-01-04,2005-06,out,Benfica,Transfer,0,6600000
-3333,James Milner,2006-05-08,2005-06,in,Aston Villa,Return from loan,0,4700000
-3543,Nicky Butt,2006-05-31,2005-06,in,Birmingham,Return from loan,0,4500000
-3463,,2006-07-01,2006-07,out,Cardiff,Transfer,750000,1500000
-3563,Tony Caig,2006-07-01,2006-07,out,Vancouver,Transfer,0,500000
-22221,,2006-07-01,2006-07,out,Ipswich,Transfer,0,50000
-40885,Daryl Smylie,2006-07-01,2006-07,out,Livingston FC,Transfer,0,0
-44910,David Edgar,2006-07-01,2006-07,in,Newcastle U18,Transfer,0,0
-45516,Paul Huntington,2006-07-01,2006-07,in,Newcastle U18,Transfer,0,0
-48066,Andy Carroll,2006-07-01,2006-07,in,Newcastle U18,Transfer,0,0
-3259,Damien Duff,2006-07-22,2006-07,in,Chelsea,Transfer,15500000,15000000
-5428,Amdy Faye,2006-08-01,2006-07,out,Charlton,Transfer,3000000,2500000
-5418,Jean-Alain Boumsong,2006-08-22,2006-07,out,Juventus,Transfer,4000000,7500000
-5794,Obafemi Martins,2006-08-24,2006-07,in,Inter,Transfer,16000000,12000000
-19104,Giuseppe Rossi,2006-08-31,2006-07,in,Man Utd,Loan,0,1850000
-5963,Pavel Srnicek,2006-10-10,2006-07,in,Without Club,Transfer,0,1000000
-19104,Giuseppe Rossi,2006-12-31,2006-07,out,Man Utd,Return from loan,0,1850000
-12517,Oguchi Onyewu,2007-01-30,2006-07,in,Standard Liège,Loan,0,5000000
-5963,Pavel Srnicek,2007-05-16,2006-07,out,Retired,Transfer,0,600000
-12517,Oguchi Onyewu,2007-06-30,2006-07,out,Standard Liège,Return from loan,0,5000000
-3292,,2007-07-01,2007-08,in,Man City,Transfer,8600000,7400000
-3374,Njitap Geremi,2007-07-01,2007-08,in,Chelsea,Transfer,0,4400000
-3785,Scott Parker,2007-07-01,2007-08,out,West Ham,Transfer,10250000,12000000
-9659,David Rozehnal,2007-07-01,2007-08,in,Paris SG,Transfer,4300000,5000000
-52570,Fraser Forster,2007-07-01,2007-08,in,Newcastle U18,Transfer,0,0
-52585,James Troisi,2007-07-01,2007-08,in,Newcastle U18,Transfer,0,0
-11367,Craig Moore,2007-07-25,2007-08,out,Brisbane Roar,Transfer,0,1400000
-3923,Habib Beye,2007-08-01,2007-08,in,Marseille,Transfer,2800000,6000000
-7506,Albert Luque,2007-08-01,2007-08,out,Ajax,Transfer,8000000,4800000
-35571,José Enrique,2007-08-01,2007-08,in,Villarreal,Transfer,8700000,800000
-45516,Paul Huntington,2007-08-01,2007-08,out,Leeds,Transfer,0,800000
-48066,Andy Carroll,2007-08-01,2007-08,out,Preston,Loan,0,300000
-3768,Alan Smith,2007-08-03,2007-08,in,Man Utd,Transfer,9000000,9000000
-3118,Kieron Dyer,2007-08-16,2007-08,out,West Ham,Transfer,12000000,9200000
-3460,Nolberto Solano,2007-08-31,2007-08,out,West Ham,Transfer,0,4600000
-6107,Abdoulaye Faye,2007-08-31,2007-08,in,Bolton,Transfer,2800000,3000000
-3153,Celestine Babayaro,2008-01-01,2007-08,out,LA Galaxy,Transfer,0,1500000
-64313,Tamás Kádár,2008-01-01,2007-08,in,Zalaegerszeg,Transfer,1350000,0
-65927,Ben Tozer,2008-01-01,2007-08,in,Swindon Town,Transfer,300000,0
-48066,Andy Carroll,2008-01-02,2007-08,in,Preston,Return from loan,0,300000
-9659,David Rozehnal,2008-01-31,2007-08,out,Lazio,Loan,0,4250000
-3276,,2008-03-01,2007-08,out,Stoke City,Loan,0,3500000
-3907,Lamine Diatta,2008-03-01,2007-08,in,Without Club,Transfer,0,1500000
-3276,,2008-05-31,2007-08,in,Stoke City,Return from loan,0,3500000
-9659,David Rozehnal,2008-06-30,2007-08,in,Lazio,Return from loan,0,4000000
-3907,Lamine Diatta,2008-07-01,2008-09,out,Without Club,Transfer,0,1000000
-5782,Emre Belözoğlu,2008-07-01,2008-09,out,Fenerbahce,Transfer,4500000,7500000
-9659,David Rozehnal,2008-07-01,2008-09,out,Lazio,Transfer,3600000,4000000
-28801,,2008-07-01,2008-09,out,QPR,Transfer,0,1000000
-33027,Tim Krul,2008-07-01,2008-09,in,Newcastle Res.,Transfer,0,900000
-33951,Sébastien Bassong,2008-07-01,2008-09,in,FC Metz,Transfer,1800000,1600000
-61569,Ryan Donaldson,2008-07-01,2008-09,in,Newcastle U18,Transfer,0,0
-62145,Ole Söderberg,2008-07-01,2008-09,in,Newcastle U18,Transfer,0,0
-69035,Wesley Ngo Baheng,2008-07-01,2008-09,in,Newcastle U18,Transfer,0,0
-16716,Danny Guthrie,2008-07-11,2008-09,in,Liverpool,Transfer,4300000,1800000
-6107,Abdoulaye Faye,2008-08-15,2008-09,out,Stoke City,Transfer,2900000,3500000
-6150,Fabricio Coloccini,2008-08-15,2008-09,in,Dep. La Coruña,Transfer,13000000,10000000
-3333,James Milner,2008-08-29,2008-09,out,Aston Villa,Transfer,15000000,8750000
-34564,Xisco,2008-09-01,2008-09,in,Dep. La Coruña,Transfer,5680000,5000000
-52585,James Troisi,2008-09-01,2008-09,out,Genclerbirligi,Transfer,0,200000
-52570,Fraser Forster,2008-10-02,2008-09,out,Stockport,Loan,0,400000
-52570,Fraser Forster,2008-11-02,2008-09,in,Stockport,Return from loan,0,400000
-33027,Tim Krul,2008-11-21,2008-09,out,Carlisle United,Loan,0,900000
-33785,Ryan Taylor,2009-01-01,2008-09,in,Wigan,Transfer,300000,1500000
-52576,Kazenga LuaLua,2009-01-01,2008-09,in,Newcastle U18,Transfer,0,400000
-76560,Haris Vuckic,2009-01-01,2008-09,in,NK Domzale,Transfer,100000,200000
-33027,Tim Krul,2009-01-21,2008-09,in,Carlisle United,Return from loan,0,900000
-9620,Peter Løvenkrands,2009-01-22,2008-09,in,FC Schalke 04,Transfer,0,2300000
-3950,Kevin Nolan,2009-01-30,2008-09,in,Bolton,Transfer,4500000,6500000
-3146,Shay Given,2009-02-01,2008-09,out,Man City,Transfer,9000000,7500000
-22165,,2009-02-02,2008-09,out,Wigan,Transfer,6400000,7000000
-52576,Kazenga LuaLua,2009-03-26,2008-09,out,Doncaster,Loan,0,400000
-52576,Kazenga LuaLua,2009-05-31,2008-09,in,Doncaster,Return from loan,0,400000
-44910,David Edgar,2009-07-01,2009-10,out,Burnley,Transfer,350000,800000
-88750,,2009-07-01,2009-10,in,Newcastle U18,Transfer,0,250000
-1397,Michael Owen,2009-07-03,2009-10,out,Man Utd,Transfer,0,12200000
-5794,Obafemi Martins,2009-07-31,2009-10,out,VfL Wolfsburg,Transfer,10500000,12500000
-52570,Fraser Forster,2009-07-31,2009-10,out,Bristol Rovers,Loan,0,400000
-3923,Habib Beye,2009-08-01,2009-10,out,Aston Villa,Transfer,2900000,4600000
-34564,Xisco,2009-08-01,2009-10,out,Racing,Loan,0,3300000
-33951,Sébastien Bassong,2009-08-06,2009-10,out,Tottenham,Transfer,9300000,5200000
-37442,Danny Simpson,2009-08-14,2009-10,in,Man Utd,Loan,0,1100000
-3259,Damien Duff,2009-08-18,2009-10,out,Fulham,Transfer,4000000,5700000
-52570,Fraser Forster,2009-08-27,2009-10,in,Bristol Rovers,Return from loan,0,400000
-52570,Fraser Forster,2009-08-28,2009-10,out,Norwich,Loan,0,400000
-9621,Zurab Khizanishvili,2009-09-17,2009-10,in,Blackburn,Loan,0,1300000
-10011,Marlon Harewood,2009-09-26,2009-10,in,Aston Villa,Loan,0,2200000
-9621,Zurab Khizanishvili,2009-12-31,2009-10,out,Blackburn,Return from loan,0,1300000
-10011,Marlon Harewood,2009-12-31,2009-10,out,Aston Villa,Return from loan,0,2200000
-3374,Njitap Geremi,2010-01-01,2009-10,out,Ankaragücü,Transfer,0,2500000
-10642,Mike Williamson,2010-01-01,2009-10,in,Portsmouth,Transfer,1100000,1500000
-37442,Danny Simpson,2010-01-19,2009-10,out,Man Utd,Return from loan,0,1100000
-37442,Danny Simpson,2010-01-20,2009-10,in,Man Utd,Transfer,865000,1100000
-14066,Wayne Routledge,2010-01-26,2009-10,in,QPR,Transfer,2000000,1250000
-6580,Fitz Hall,2010-01-29,2009-10,in,QPR,Loan,0,2000000
-52119,Patrick van Aanholt,2010-01-29,2009-10,in,Chelsea,Loan,0,50000
-28244,Leon Best,2010-02-01,2009-10,in,Coventry,Transfer,2300000,750000
-52576,Kazenga LuaLua,2010-02-09,2009-10,out,Brighton,Loan,0,400000
-52119,Patrick van Aanholt,2010-02-28,2009-10,out,Chelsea,Return from loan,0,50000
-52570,Fraser Forster,2010-05-31,2009-10,in,Norwich,Return from loan,0,400000
-52576,Kazenga LuaLua,2010-05-31,2009-10,in,Brighton,Return from loan,0,400000
-6580,Fitz Hall,2010-06-01,2009-10,out,QPR,Return from loan,0,2000000
-34564,Xisco,2010-06-30,2009-10,in,Racing,Return from loan,0,2200000
-3543,Nicky Butt,2010-07-01,2010-11,out,Career break,Transfer,0,2200000
-49409,James Perch,2010-07-01,2010-11,in,Forest,Transfer,1200000,1000000
-69035,Wesley Ngo Baheng,2010-07-01,2010-11,out,Without Club,Transfer,0,50000
-44983,Dan Gosling,2010-07-22,2010-11,in,Everton,Transfer,0,3000000
-3198,Sol Campbell,2010-08-01,2010-11,in,Arsenal,Transfer,0,1500000
-52570,Fraser Forster,2010-08-24,2010-11,out,Celtic,Loan,0,500000
-18900,,2010-08-27,2010-11,in,Marseille,Loan,0,7000000
-52576,Kazenga LuaLua,2010-08-30,2010-11,out,Brighton,Loan,0,500000
-65927,Ben Tozer,2010-09-01,2010-11,out,Northampton,Loan,0,500000
-18900,,2010-12-31,2010-11,out,Marseille,Return from loan,0,7000000
-18900,,2011-01-01,2010-11,in,Marseille,Transfer,6000000,7000000
-34564,Xisco,2011-01-01,2010-11,out,Dep. La Coruña,Loan,0,2000000
-52576,Kazenga LuaLua,2011-01-01,2010-11,in,Brighton,Return from loan,0,500000
-62052,Shane Ferguson,2011-01-01,2010-11,in,Newcastle Res.,Transfer,0,0
-64313,Tamás Kádár,2011-01-01,2010-11,out,Huddersfield,Loan,0,500000
-14066,Wayne Routledge,2011-01-21,2010-11,out,QPR,Loan,0,1500000
-61569,Ryan Donaldson,2011-01-24,2010-11,out,Hartlepool,Loan,0,0
-34838,Stephen Ireland,2011-01-31,2010-11,in,Aston Villa,Loan,0,13000000
-48066,Andy Carroll,2011-01-31,2010-11,out,Liverpool,Transfer,41000000,2500000
-64313,Tamás Kádár,2011-02-01,2010-11,in,Huddersfield,Return from loan,0,500000
-12398,Shefki Kuqi,2011-02-10,2010-11,in,Swansea,Transfer,0,750000
-61569,Ryan Donaldson,2011-03-24,2010-11,in,Hartlepool,Return from loan,0,0
-65927,Ben Tozer,2011-05-01,2010-11,in,Northampton,Return from loan,0,500000
-14066,Wayne Routledge,2011-05-31,2010-11,in,QPR,Return from loan,0,3000000
-34838,Stephen Ireland,2011-05-31,2010-11,out,Aston Villa,Return from loan,0,9000000
-52570,Fraser Forster,2011-05-31,2010-11,in,Celtic,Return from loan,0,2000000
-3198,Sol Campbell,2011-07-01,2011-12,out,Retired,Transfer,0,0
-3950,Kevin Nolan,2011-07-01,2011-12,out,West Ham,Transfer,3400000,8000000
-29434,Yohan Cabaye,2011-07-01,2011-12,in,LOSC Lille,Transfer,5000000,11000000
-39909,Sylvain Marveaux,2011-07-01,2011-12,in,Stade Rennais,Transfer,0,7500000
-40205,Demba Ba,2011-07-01,2011-12,in,West Ham,Transfer,800000,7000000
-62094,James Tavernier,2011-07-01,2011-12,in,Newcastle Res.,Transfer,0,0
-65927,Ben Tozer,2011-07-01,2011-12,out,Northampton,Transfer,0,500000
-92381,Sammy Ameobi,2011-07-01,2011-12,in,Newcastle Res.,Transfer,0,0
-128895,Jak Alnwick,2011-07-01,2011-12,in,Newcastle U18,Transfer,0,0
-52576,Kazenga LuaLua,2011-07-16,2011-12,out,Brighton,Loan,0,500000
-14066,Wayne Routledge,2011-08-04,2011-12,out,Swansea,Transfer,3250000,3000000
-43261,Gabriel Obertan,2011-08-09,2011-12,in,Man Utd,Transfer,3400000,3000000
-35571,José Enrique,2011-08-11,2011-12,out,Liverpool,Transfer,8000000,7500000
-62094,James Tavernier,2011-08-11,2011-12,out,Carlisle United,Loan,0,0
-52570,Fraser Forster,2011-08-17,2011-12,out,Celtic,Loan,0,2000000
-3292,,2011-08-26,2011-12,out,QPR,Transfer,0,6500000
-39037,Rob Elliot,2011-08-30,2011-12,in,Charlton,Transfer,150000,300000
-84344,Davide Santon,2011-08-30,2011-12,in,Inter,Transfer,5650000,7500000
-12398,Shefki Kuqi,2011-08-31,2011-12,out,Oldham Athletic,Transfer,0,500000
-62145,Ole Söderberg,2011-09-01,2011-12,out,Darlington,Loan,0,250000
-128895,Jak Alnwick,2011-09-08,2011-12,out,Gateshead,Loan,0,0
-61569,Ryan Donaldson,2011-09-16,2011-12,out,Tranmere,Loan,0,0
-62145,Ole Söderberg,2011-10-01,2011-12,in,Darlington,Return from loan,0,250000
-61569,Ryan Donaldson,2011-10-16,2011-12,in,Tranmere,Return from loan,0,0
-62145,Ole Söderberg,2011-11-01,2011-12,out,Chesterfield,Loan,0,250000
-88750,,2011-11-01,2011-12,out,Barnsley,Loan,0,1500000
-62094,James Tavernier,2011-11-16,2011-12,in,Carlisle United,Return from loan,0,0
-62094,James Tavernier,2011-11-21,2011-12,out,Sheff Wed,Loan,0,0
-62145,Ole Söderberg,2011-12-01,2011-12,in,Chesterfield,Return from loan,0,250000
-88750,,2011-12-01,2011-12,in,Barnsley,Return from loan,0,1500000
-52576,Kazenga LuaLua,2011-12-31,2011-12,in,Brighton,Return from loan,0,500000
-128895,Jak Alnwick,2011-12-31,2011-12,in,Gateshead,Return from loan,0,0
-52576,Kazenga LuaLua,2012-01-01,2011-12,out,Brighton,Transfer,1280000,500000
-62094,James Tavernier,2012-01-09,2011-12,in,Sheff Wed,Return from loan,0,0
-33952,Papiss Demba Cissé,2012-01-17,2011-12,in,SC Freiburg,Transfer,12000000,13500000
-3768,Alan Smith,2012-01-29,2011-12,out,MK Dons,Loan,0,2000000
-62094,James Tavernier,2012-01-31,2011-12,out,MK Dons,Loan,0,0
-76560,Haris Vuckic,2012-02-01,2011-12,out,Cardiff,Loan,0,250000
-62145,Ole Söderberg,2012-03-01,2011-12,out,Molde FK,Transfer,0,250000
-76560,Haris Vuckic,2012-03-01,2011-12,in,Cardiff,Return from loan,0,750000
-88750,,2012-03-22,2011-12,out,Sheff Wed,Loan,0,1500000
-62094,James Tavernier,2012-04-05,2011-12,in,MK Dons,Return from loan,0,75000
-88750,,2012-05-06,2011-12,in,Sheff Wed,Return from loan,0,1500000
-52570,Fraser Forster,2012-05-31,2011-12,in,Celtic,Return from loan,0,2000000
-3768,Alan Smith,2012-06-30,2011-12,in,MK Dons,Return from loan,0,500000
-34564,Xisco,2012-06-30,2011-12,in,Dep. La Coruña,Return from loan,0,1000000
-16716,Danny Guthrie,2012-07-01,2012-13,out,Reading,Transfer,0,4000000
-137841,Romain Amalfitano,2012-07-01,2012-13,in,Stade Reims,Transfer,0,1500000
-170321,Paul Dummett,2012-07-01,2012-13,in,Newcastle U21,Transfer,0,0
-204354,Adam Campbell,2012-07-01,2012-13,in,Newcastle U18,Transfer,0,0
-28244,Leon Best,2012-07-02,2012-13,out,Blackburn,Transfer,3800000,3000000
-52570,Fraser Forster,2012-07-05,2012-13,out,Celtic,Transfer,2500000,2000000
-9620,Peter Løvenkrands,2012-07-09,2012-13,out,Birmingham,Transfer,0,1000000
-3768,Alan Smith,2012-07-10,2012-13,out,MK Dons,Transfer,0,500000
-64313,Tamás Kádár,2012-08-07,2012-13,out,Roda JC,Transfer,0,500000
-30670,Vurnon Anita,2012-08-16,2012-13,in,Ajax,Transfer,8500000,6000000
-61569,Ryan Donaldson,2012-08-17,2012-13,out,Gateshead,Transfer,0,0
-170321,Paul Dummett,2012-08-31,2012-13,out,St. Mirren,Loan,0,0
-27306,Mathieu Debuchy,2013-01-04,2012-13,in,LOSC Lille,Transfer,6200000,15000000
-40205,Demba Ba,2013-01-04,2012-13,out,Chelsea,Transfer,8500000,15000000
-170321,Paul Dummett,2013-01-04,2012-13,in,St. Mirren,Return from loan,0,50000
-46001,Moussa Sissoko,2013-01-21,2012-13,in,Toulouse,Transfer,2000000,10000000
-57480,Mapou Yanga-Mbiwa,2013-01-22,2012-13,in,Montpellier,Transfer,8000000,9000000
-23825,,2013-01-23,2012-13,in,G. Bordeaux,Transfer,2000000,7500000
-170929,Massadio Haïdara,2013-01-24,2012-13,in,AS Nancy,Transfer,2500000,2000000
-34564,Xisco,2013-01-31,2012-13,out,Córdoba CF,Transfer,0,1000000
-170321,Paul Dummett,2013-01-31,2012-13,out,St. Mirren,Loan,0,0
-183321,Kevin Mbabu,2013-01-31,2012-13,in,Servette FC,Transfer,1000000,50000
-92381,Sammy Ameobi,2013-02-25,2012-13,out,Middlesbrough,Loan,0,3000000
-62052,Shane Ferguson,2013-02-28,2012-13,out,Birmingham,Loan,0,1500000
-88750,,2013-03-01,2012-13,out,Without Club,Transfer,0,1000000
-92381,Sammy Ameobi,2013-05-31,2012-13,in,Middlesbrough,Return from loan,0,3000000
-170321,Paul Dummett,2013-05-31,2012-13,in,St. Mirren,Return from loan,0,200000
-37442,Danny Simpson,2013-07-01,2013-14,out,QPR,Transfer,0,4000000
-49409,James Perch,2013-07-03,2013-14,out,Wigan,Transfer,870000,3000000
-62094,James Tavernier,2013-07-26,2013-14,out,Shrewsbury,Loan,0,0
-45121,Loïc Rémy,2013-08-05,2013-14,in,QPR,Loan,0,10000000
-62094,James Tavernier,2013-08-10,2013-14,in,Shrewsbury,Return from loan,0,0
-204354,Adam Campbell,2013-08-15,2013-14,out,Carlisle United,Loan,0,250000
-204354,Adam Campbell,2013-08-30,2013-14,in,Carlisle United,Return from loan,0,250000
-137841,Romain Amalfitano,2013-09-04,2013-14,out,Dijon,Loan,0,1000000
-44983,Dan Gosling,2013-10-04,2013-14,out,Blackpool,Loan,0,1500000
-62094,James Tavernier,2013-11-28,2013-14,out,Rotherham,Loan,0,0
-76560,Haris Vuckic,2013-11-29,2013-14,out,Rotherham,Loan,0,1000000
-204354,Adam Campbell,2014-01-01,2013-14,out,St. Mirren,Loan,0,250000
-250426,Adam Armstrong,2014-01-01,2013-14,in,Newcastle U18,Transfer,0,0
-44983,Dan Gosling,2014-01-03,2013-14,in,Blackpool,Return from loan,0,1500000
-29434,Yohan Cabaye,2014-01-29,2013-14,out,Paris SG,Transfer,25000000,20000000
-72522,Luuk de Jong,2014-01-29,2013-14,in,Bor. M'gladbach,Loan,0,7500000
-168408,Lubomir Satka,2014-03-25,2013-14,in,Newcastle U18,Transfer,0,0
-45121,Loïc Rémy,2014-05-31,2013-14,out,QPR,Return from loan,0,12000000
-62052,Shane Ferguson,2014-05-31,2013-14,in,Birmingham,Return from loan,0,1500000
-62094,James Tavernier,2014-05-31,2013-14,in,Rotherham,Return from loan,0,0
-76560,Haris Vuckic,2014-05-31,2013-14,in,Rotherham,Return from loan,0,1000000
-204354,Adam Campbell,2014-05-31,2013-14,in,St. Mirren,Return from loan,0,250000
-72522,Luuk de Jong,2014-06-30,2013-14,out,Bor. M'gladbach,Return from loan,0,7500000
-137841,Romain Amalfitano,2014-06-30,2013-14,in,Dijon,Return from loan,0,1000000
-44983,Dan Gosling,2014-07-01,2014-15,out,Bournemouth,Transfer,0,1500000
-45509,Siem de Jong,2014-07-01,2014-15,in,Ajax,Transfer,8700000,10000000
-61644,Jack Colback,2014-07-01,2014-15,in,Sunderland,Transfer,0,4500000
-62094,James Tavernier,2014-07-01,2014-15,out,Wigan,Transfer,100000,0
-137841,Romain Amalfitano,2014-07-01,2014-15,out,Dijon,Transfer,0,1000000
-226049,Freddie Woodman,2014-07-01,2014-15,in,Newcastle U18,Transfer,0,0
-246968,Ayoze Pérez,2014-07-01,2014-15,in,CD Tenerife,Transfer,2000000,1000000
-113707,Rémy Cabella,2014-07-13,2014-15,in,Montpellier,Transfer,10000000,10000000
-61637,Emmanuel Rivière,2014-07-16,2014-15,in,Monaco,Transfer,6320000,5000000
-27306,Mathieu Debuchy,2014-07-17,2014-15,out,Arsenal,Transfer,15000000,10000000
-60744,,2014-07-17,2014-15,in,Feyenoord,Transfer,6000000,5000000
-39909,Sylvain Marveaux,2014-07-22,2014-15,out,Guingamp,Loan,0,2500000
-93795,Facundo Ferreyra,2014-08-03,2014-15,in,Shakhtar D.,Loan,0,6000000
-204354,Adam Campbell,2014-08-07,2014-15,out,Fleetwood,Loan,0,250000
-99397,Karl Darlow,2014-08-09,2014-15,in,Forest,Transfer,5000000,1000000
-183318,Jamaal Lascelles,2014-08-09,2014-15,in,Forest,Transfer,5000000,600000
-99397,Karl Darlow,2014-08-10,2014-15,out,Forest,Loan,0,1000000
-183318,Jamaal Lascelles,2014-08-10,2014-15,out,Forest,Loan,0,600000
-3276,,2014-08-11,2014-15,out,Gaziantep BB,Transfer,0,1500000
-18900,,2014-09-01,2014-15,out,Hull City,Loan,0,9000000
-57480,Mapou Yanga-Mbiwa,2014-09-01,2014-15,out,AS Roma,Loan,0,5000000
-204354,Adam Campbell,2014-09-07,2014-15,in,Fleetwood,Return from loan,0,250000
-226049,Freddie Woodman,2014-09-16,2014-15,out,Hartlepool,Loan,0,0
-226049,Freddie Woodman,2014-10-21,2014-15,in,Hartlepool,Return from loan,0,0
-204354,Adam Campbell,2014-11-21,2014-15,out,Hartlepool,Loan,0,250000
-204354,Adam Campbell,2014-12-21,2014-15,in,Hartlepool,Return from loan,0,250000
-18900,,2014-12-31,2014-15,in,Hull City,Return from loan,0,9000000
-18900,,2015-01-05,2014-15,out,Without Club,Transfer,0,9000000
-204354,Adam Campbell,2015-01-16,2014-15,out,Gateshead,Loan,0,250000
-57480,Mapou Yanga-Mbiwa,2015-01-26,2014-15,in,AS Roma,Return from loan,0,6000000
-57480,Mapou Yanga-Mbiwa,2015-01-27,2014-15,out,AS Roma,Transfer,7350000,6000000
-62052,Shane Ferguson,2015-02-02,2014-15,out,Rangers,Loan,0,1000000
-76560,Haris Vuckic,2015-02-02,2014-15,out,Rangers,Loan,0,1000000
-84344,Davide Santon,2015-02-02,2014-15,out,Inter,Loan,0,8000000
-183321,Kevin Mbabu,2015-02-02,2014-15,out,Rangers,Loan,0,0
-128895,Jak Alnwick,2015-03-13,2014-15,out,Bradford,Loan,0,250000
-76560,Haris Vuckic,2015-05-31,2014-15,in,Rangers,Return from loan,0,1000000
-99397,Karl Darlow,2015-05-31,2014-15,in,Forest,Return from loan,0,3000000
-128895,Jak Alnwick,2015-05-31,2014-15,in,Bradford,Return from loan,0,250000
-183318,Jamaal Lascelles,2015-05-31,2014-15,in,Forest,Return from loan,0,3000000
-204354,Adam Campbell,2015-05-31,2014-15,in,Gateshead,Return from loan,0,250000
-62052,Shane Ferguson,2015-06-01,2014-15,in,Rangers,Return from loan,0,1000000
-183321,Kevin Mbabu,2015-06-01,2014-15,in,Rangers,Return from loan,0,0
-39909,Sylvain Marveaux,2015-06-30,2014-15,in,Guingamp,Return from loan,0,2000000
-84344,Davide Santon,2015-06-30,2014-15,in,Inter,Return from loan,0,7000000
-93795,Facundo Ferreyra,2015-06-30,2014-15,out,Shakhtar D.,Return from loan,0,4000000
-84344,Davide Santon,2015-07-01,2015-16,out,Inter,Transfer,3700000,7000000
-258188,Rolando Aarons,2015-07-01,2015-16,in,Newcastle U21,Transfer,0,1000000
-204354,Adam Campbell,2015-07-06,2015-16,out,Notts County,Transfer,0,250000
-92381,Sammy Ameobi,2015-07-07,2015-16,out,Cardiff,Loan,0,5000000
-49499,Georginio Wijnaldum,2015-07-11,2015-16,in,PSV Eindhoven,Transfer,20000000,15000000
-51152,Aleksandar Mitrović,2015-07-21,2015-16,in,RSC Anderlecht,Transfer,18500000,11000000
-33785,Ryan Taylor,2015-07-27,2015-16,out,Hull City,Transfer,0,1000000
-250426,Adam Armstrong,2015-07-28,2015-16,out,Coventry,Loan,0,750000
-226049,Freddie Woodman,2015-07-29,2015-16,out,Crawley Town,Loan,0,250000
-203348,Chancel Mbemba,2015-07-30,2015-16,in,RSC Anderlecht,Transfer,12000000,8000000
-128895,Jak Alnwick,2015-08-06,2015-16,out,Port Vale,Transfer,0,250000
-251664,Ivan Toney,2015-08-06,2015-16,in,Northampton,Transfer,360000,150000
-62052,Shane Ferguson,2015-08-07,2015-16,out,Millwall,Loan,0,1000000
-113707,Rémy Cabella,2015-08-19,2015-16,out,Marseille,Loan,0,9000000
-184892,Florian Thauvin,2015-08-19,2015-16,in,Marseille,Transfer,18350000,12000000
-76560,Haris Vuckic,2015-09-01,2015-16,out,Wigan,Loan,0,1000000
-226049,Freddie Woodman,2015-10-11,2015-16,in,Crawley Town,Return from loan,0,250000
-10642,Mike Williamson,2015-10-29,2015-16,out,Wolves,Loan,0,2500000
-251664,Ivan Toney,2015-11-09,2015-16,out,Barnsley,Loan,0,500000
-10642,Mike Williamson,2015-12-01,2015-16,in,Wolves,Return from loan,0,2500000
-251664,Ivan Toney,2015-12-23,2015-16,in,Barnsley,Return from loan,0,500000
-51540,Henri Saivet,2016-01-11,2015-16,in,G. Bordeaux,Transfer,6000000,2500000
-71292,Jonjo Shelvey,2016-01-12,2015-16,in,Swansea,Transfer,16000000,12000000
-62052,Shane Ferguson,2016-01-23,2015-16,in,Millwall,Return from loan,0,1000000
-62052,Shane Ferguson,2016-01-26,2015-16,out,Millwall,Transfer,200000,1000000
-61842,Andros Townsend,2016-01-27,2015-16,in,Tottenham,Transfer,15700000,8000000
-10642,Mike Williamson,2016-01-29,2015-16,out,Wolves,Transfer,330000,2500000
-168408,Lubomir Satka,2016-01-29,2015-16,out,York City,Loan,0,0
-184892,Florian Thauvin,2016-01-31,2015-16,out,Marseille,Loan,0,14000000
-75287,,2016-02-01,2015-16,in,AS Roma,Loan,0,15000000
-168408,Lubomir Satka,2016-02-29,2015-16,in,York City,Return from loan,0,0
-251664,Ivan Toney,2016-03-24,2015-16,out,Barnsley,Loan,0,500000
-39909,Sylvain Marveaux,2016-05-05,2015-16,out,Without Club,Transfer,0,1500000
-43261,Gabriel Obertan,2016-05-05,2015-16,out,Without Club,Transfer,0,1000000
-76560,Haris Vuckic,2016-05-31,2015-16,in,Wigan,Return from loan,0,750000
-92381,Sammy Ameobi,2016-05-31,2015-16,in,Cardiff,Return from loan,0,5000000
-250426,Adam Armstrong,2016-05-31,2015-16,in,Coventry,Return from loan,0,1000000
-251664,Ivan Toney,2016-05-31,2015-16,in,Barnsley,Return from loan,0,500000
-75287,,2016-06-30,2015-16,out,AS Roma,Return from loan,0,12000000
-113707,Rémy Cabella,2016-06-30,2015-16,in,Marseille,Return from loan,0,8000000
-184892,Florian Thauvin,2016-06-30,2015-16,in,Marseille,Return from loan,0,9000000
-61842,Andros Townsend,2016-07-01,2016-17,out,Crystal Palace,Transfer,15600000,9000000
-92469,Matt Ritchie,2016-07-01,2016-17,in,Bournemouth,Transfer,12000000,6000000
-127202,Matz Sels,2016-07-01,2016-17,in,KAA Gent,Transfer,6600000,6500000
-196522,Dwight Gayle,2016-07-01,2016-17,in,Crystal Palace,Transfer,12000000,3000000
-6150,Fabricio Coloccini,2016-07-05,2016-17,out,San Lorenzo,Transfer,0,2000000
-113707,Rémy Cabella,2016-07-05,2016-17,out,Marseille,Transfer,8000000,8000000
-29055,Jesús Gámez,2016-07-08,2016-17,in,Atlético Madrid,Transfer,0,3500000
-165334,Stuart Findlay,2016-07-08,2016-17,in,Celtic,Transfer,0,100000
-33952,Papiss Demba Cissé,2016-07-09,2016-17,out,SD Luneng,Transfer,5850000,7500000
-206225,Isaac Hayden,2016-07-11,2016-17,in,Arsenal U23,Transfer,2900000,500000
-121385,Grant Hanley,2016-07-21,2016-17,in,Blackburn,Transfer,6600000,2500000
-49499,Georginio Wijnaldum,2016-07-22,2016-17,out,Liverpool,Transfer,27500000,20000000
-17273,,2016-08-01,2016-17,out,Portland,Transfer,0,1500000
-70950,Mohamed Diamé,2016-08-03,2016-17,in,Hull City,Transfer,5400000,6000000
-98240,Ciaran Clark,2016-08-03,2016-17,in,Aston Villa,Transfer,6000000,4500000
-184892,Florian Thauvin,2016-08-04,2016-17,out,Marseille,Loan,0,9000000
-251664,Ivan Toney,2016-08-08,2016-17,out,Shrewsbury,Loan,0,500000
-45509,Siem de Jong,2016-08-22,2016-17,out,PSV Eindhoven,Loan,0,7000000
-60744,,2016-08-23,2016-17,out,Watford,Transfer,8900000,7500000
-183321,Kevin Mbabu,2016-08-23,2016-17,out,BSC Young Boys,Loan,0,250000
-51540,Henri Saivet,2016-08-24,2016-17,out,Saint-Étienne,Loan,0,5000000
-255916,DeAndre Yedlin,2016-08-24,2016-17,in,Tottenham,Transfer,5900000,3000000
-33027,Tim Krul,2016-08-25,2016-17,out,Ajax,Loan,0,8000000
-31312,Daryl Murphy,2016-08-28,2016-17,in,Ipswich,Transfer,3500000,1000000
-139173,Achraf Lazaar,2016-08-28,2016-17,in,US Palermo,Transfer,2850000,2300000
-250426,Adam Armstrong,2016-08-30,2016-17,out,Barnsley,Loan,0,1000000
-46001,Moussa Sissoko,2016-08-31,2016-17,out,Tottenham,Transfer,35000000,13000000
-61637,Emmanuel Rivière,2016-08-31,2016-17,out,CA Osasuna,Loan,0,5000000
-76560,Haris Vuckic,2016-08-31,2016-17,out,Bradford,Loan,0,750000
-92381,Sammy Ameobi,2016-08-31,2016-17,out,Bolton,Loan,0,5000000
-256773,Dan Barlaser,2017-01-01,2016-17,in,Newcastle U23,Transfer,0,0
-76560,Haris Vuckic,2017-01-02,2016-17,in,Bradford,Return from loan,0,750000
-92381,Sammy Ameobi,2017-01-02,2016-17,in,Bolton,Return from loan,0,3500000
-251664,Ivan Toney,2017-01-05,2016-17,in,Shrewsbury,Return from loan,0,500000
-168408,Lubomir Satka,2017-01-09,2016-17,out,Dunajska Streda,Loan,0,0
-226049,Freddie Woodman,2017-01-09,2016-17,out,Kilmarnock FC,Loan,0,250000
-251664,Ivan Toney,2017-01-12,2016-17,out,Scunthorpe Utd.,Loan,0,500000
-33027,Tim Krul,2017-01-30,2016-17,in,Ajax,Return from loan,0,6500000
-33027,Tim Krul,2017-01-31,2016-17,out,AZ Alkmaar,Loan,0,6500000
-226049,Freddie Woodman,2017-05-31,2016-17,in,Kilmarnock FC,Return from loan,0,250000
-250426,Adam Armstrong,2017-05-31,2016-17,in,Barnsley,Return from loan,0,1500000
-251664,Ivan Toney,2017-05-31,2016-17,in,Scunthorpe Utd.,Return from loan,0,500000
-33027,Tim Krul,2017-06-30,2016-17,in,AZ Alkmaar,Return from loan,0,4000000
-45509,Siem de Jong,2017-06-30,2016-17,in,PSV Eindhoven,Return from loan,0,5500000
-51540,Henri Saivet,2017-06-30,2016-17,in,Saint-Étienne,Return from loan,0,5000000
-61637,Emmanuel Rivière,2017-06-30,2016-17,in,CA Osasuna,Return from loan,0,1500000
-168408,Lubomir Satka,2017-06-30,2016-17,in,Dunajska Streda,Return from loan,0,250000
-183321,Kevin Mbabu,2017-06-30,2016-17,in,BSC Young Boys,Return from loan,0,750000
-184892,Florian Thauvin,2017-06-30,2016-17,in,Marseille,Return from loan,0,18000000
-76560,Haris Vuckic,2017-07-01,2017-18,out,Twente FC,Transfer,0,500000
-127202,Matz Sels,2017-07-01,2017-18,out,RSC Anderlecht,Loan,0,5000000
-168408,Lubomir Satka,2017-07-01,2017-18,out,Dunajska Streda,Transfer,0,250000
-183321,Kevin Mbabu,2017-07-01,2017-18,out,BSC Young Boys,Transfer,120000,750000
-184892,Florian Thauvin,2017-07-01,2017-18,out,Marseille,Transfer,11000000,18000000
-127108,Florian Lejeune,2017-07-04,2017-18,in,SD Eibar,Transfer,10000000,5000000
-30670,Vurnon Anita,2017-07-06,2017-18,out,Leeds,Transfer,0,4000000
-92381,Sammy Ameobi,2017-07-14,2017-18,out,Bolton,Transfer,0,2500000
-23825,,2017-07-17,2017-18,out,Göztepe,Transfer,0,3500000
-250426,Adam Armstrong,2017-07-17,2017-18,out,Bolton,Loan,0,1500000
-199527,Jacob Murphy,2017-07-19,2017-18,in,Norwich,Transfer,11300000,1000000
-31312,Daryl Murphy,2017-07-21,2017-18,out,Forest,Transfer,2300000,1500000
-162029,Javier Manquillo,2017-07-21,2017-18,in,Atlético Madrid,Transfer,5000000,4000000
-338424,Mikel Merino,2017-07-28,2017-18,in,Bor. Dortmund,Loan,0,2500000
-251664,Ivan Toney,2017-08-02,2017-18,out,Wigan,Loan,0,500000
-81999,Joselu,2017-08-16,2017-18,in,Stoke City,Transfer,5500000,3500000
-61637,Emmanuel Rivière,2017-08-25,2017-18,out,FC Metz,Transfer,1100000,1500000
-165334,Stuart Findlay,2017-08-25,2017-18,out,Kilmarnock FC,Loan,0,100000
-45509,Siem de Jong,2017-08-28,2017-18,out,Ajax,Transfer,2300000,5500000
-121385,Grant Hanley,2017-08-30,2017-18,out,Norwich,Transfer,3800000,4500000
-33027,Tim Krul,2017-08-31,2017-18,out,Brighton,Loan,0,4000000
-139173,Achraf Lazaar,2017-08-31,2017-18,out,Benevento,Loan,0,2500000
-33027,Tim Krul,2017-09-19,2017-18,in,Brighton,Return from loan,0,4000000
-33027,Tim Krul,2017-09-20,2017-18,out,Brighton,Transfer,0,4000000
-250426,Adam Armstrong,2018-01-01,2017-18,in,Bolton,Return from loan,0,1500000
-250426,Adam Armstrong,2018-01-09,2017-18,out,Blackburn,Loan,0,1500000
-251664,Ivan Toney,2018-01-10,2017-18,in,Wigan,Return from loan,0,500000
-251664,Ivan Toney,2018-01-11,2017-18,out,Scunthorpe Utd.,Loan,0,500000
-256773,Dan Barlaser,2018-01-19,2017-18,out,Crewe Alexandra,Loan,0,0
-281404,Kenedy,2018-01-23,2017-18,in,Chelsea,Loan,0,7000000
-51152,Aleksandar Mitrović,2018-01-31,2017-18,out,Fulham,Loan,0,8000000
-51540,Henri Saivet,2018-01-31,2017-18,out,Sivasspor,Loan,0,5000000
-61644,Jack Colback,2018-01-31,2017-18,out,Forest,Loan,0,3500000
-74960,Martin Dúbravka,2018-01-31,2017-18,in,Sparta Prague,Loan,0,900000
-174915,Islam Slimani,2018-01-31,2017-18,in,Leicester,Loan,0,22000000
-226049,Freddie Woodman,2018-01-31,2017-18,out,Aberdeen FC,Loan,0,500000
-258188,Rolando Aarons,2018-01-31,2017-18,out,Hellas Verona,Loan,0,750000
-256773,Dan Barlaser,2018-04-11,2017-18,in,Crewe Alexandra,Return from loan,0,0
-165334,Stuart Findlay,2018-05-14,2017-18,in,Kilmarnock FC,Return from loan,0,250000
-226049,Freddie Woodman,2018-05-14,2017-18,in,Aberdeen FC,Return from loan,0,500000
-51152,Aleksandar Mitrović,2018-05-31,2017-18,in,Fulham,Return from loan,0,8000000
-61644,Jack Colback,2018-05-31,2017-18,in,Forest,Return from loan,0,3500000
-174915,Islam Slimani,2018-05-31,2017-18,out,Leicester,Return from loan,0,18000000
-250426,Adam Armstrong,2018-05-31,2017-18,in,Blackburn,Return from loan,0,1500000
-251664,Ivan Toney,2018-05-31,2017-18,in,Scunthorpe Utd.,Return from loan,0,500000
-51540,Henri Saivet,2018-06-30,2017-18,in,Sivasspor,Return from loan,0,2000000
-74960,Martin Dúbravka,2018-06-30,2017-18,out,Sparta Prague,Return from loan,0,4000000
-127202,Matz Sels,2018-06-30,2017-18,in,RSC Anderlecht,Return from loan,0,4500000
-139173,Achraf Lazaar,2018-06-30,2017-18,in,Benevento,Return from loan,0,1000000
-258188,Rolando Aarons,2018-06-30,2017-18,in,Hellas Verona,Return from loan,0,700000
-338424,Mikel Merino,2018-06-30,2017-18,out,Bor. Dortmund,Return from loan,0,10000000
-29055,Jesús Gámez,2018-07-01,2018-19,out,Retired,Transfer,0,2000000
-74960,Martin Dúbravka,2018-07-01,2018-19,in,Sparta Prague,Transfer,4000000,4000000
-81796,Sung-yueng Ki,2018-07-01,2018-19,in,Swansea,Transfer,0,7000000
-170929,Massadio Haïdara,2018-07-01,2018-19,out,Lens,Transfer,0,1500000
-338424,Mikel Merino,2018-07-01,2018-19,in,Bor. Dortmund,Transfer,7000000,10000000
-165334,Stuart Findlay,2018-07-04,2018-19,out,Kilmarnock FC,Transfer,0,250000
-338424,Mikel Merino,2018-07-12,2018-19,out,Real Sociedad,Transfer,12000000,12000000
-61644,Jack Colback,2018-07-20,2018-19,out,Forest,Loan,0,3500000
-203348,Chancel Mbemba,2018-07-23,2018-19,out,FC Porto,Transfer,4660000,6000000
-127202,Matz Sels,2018-07-26,2018-19,out,R. Strasbourg,Transfer,4000000,4500000
-135343,Fabian Schär,2018-07-26,2018-19,in,Dep. La Coruña,Transfer,4000000,3000000
-51152,Aleksandar Mitrović,2018-07-30,2018-19,out,Fulham,Transfer,24700000,15000000
-230541,Yoshinori Muto,2018-08-02,2018-19,in,1.FSV Mainz 05,Transfer,10700000,6000000
-80197,Salomón Rondón,2018-08-06,2018-19,in,West Brom,Loan,0,13000000
-196522,Dwight Gayle,2018-08-06,2018-19,out,West Brom,Loan,0,10000000
-250426,Adam Armstrong,2018-08-06,2018-19,out,Blackburn,Transfer,1900000,1500000
-85475,Federico Fernández,2018-08-09,2018-19,in,Swansea,Transfer,6700000,8000000
-251664,Ivan Toney,2018-08-09,2018-19,out,Peterborough,Transfer,390000,500000
-51540,Henri Saivet,2018-08-16,2018-19,out,Bursaspor,Loan,0,2000000
-256773,Dan Barlaser,2018-08-31,2018-19,out,Accrington,Loan,0,0
-258188,Rolando Aarons,2018-09-07,2018-19,out,Slovan Liberec,Loan,0,700000
-258188,Rolando Aarons,2018-12-31,2018-19,in,Slovan Liberec,Return from loan,0,500000
-346707,Sean Longstaff,2019-01-01,2018-19,in,Newcastle U23,Transfer,0,150000
-139173,Achraf Lazaar,2019-01-31,2018-19,out,Sheff Wed,Loan,0,1000000
-199527,Jacob Murphy,2019-01-31,2018-19,out,West Brom,Loan,0,7000000
-241889,Antonio Barreca,2019-01-31,2018-19,in,Monaco,Loan,0,7000000
-258188,Rolando Aarons,2019-01-31,2018-19,out,Sheff Wed,Loan,0,500000
-272999,Miguel Almirón,2019-01-31,2018-19,in,Atlanta,Transfer,24000000,15000000
-61644,Jack Colback,2019-05-31,2018-19,in,Forest,Return from loan,0,3000000
-80197,Salomón Rondón,2019-05-31,2018-19,out,West Brom,Return from loan,0,15000000
-139173,Achraf Lazaar,2019-05-31,2018-19,in,Sheff Wed,Return from loan,0,1000000
-196522,Dwight Gayle,2019-05-31,2018-19,in,West Brom,Return from loan,0,12000000
-199527,Jacob Murphy,2019-05-31,2018-19,in,West Brom,Return from loan,0,7000000
-256773,Dan Barlaser,2019-05-31,2018-19,in,Accrington,Return from loan,0,0
-258188,Rolando Aarons,2019-05-31,2018-19,in,Sheff Wed,Return from loan,0,500000
-281404,Kenedy,2019-05-31,2018-19,out,Chelsea,Return from loan,0,10000000
-51540,Henri Saivet,2019-06-30,2018-19,in,Bursaspor,Return from loan,0,1000000
-241889,Antonio Barreca,2019-06-30,2018-19,out,Monaco,Return from loan,0,7000000
-484387,Matty Longstaff,2019-07-01,2019-20,in,Newcastle U23,Transfer,0,0
-256773,Dan Barlaser,2019-07-03,2019-20,out,Rotherham,Loan,0,0
-246968,Ayoze Pérez,2019-07-04,2019-20,out,Leicester,Transfer,33400000,20000000
-70950,Mohamed Diamé,2019-07-11,2019-20,out,Al-Ahli SC,Transfer,0,5000000
-81999,Joselu,2019-07-15,2019-20,out,Alavés,Transfer,2240000,4000000
-333241,Joelinton,2019-07-23,2019-20,in,TSG Hoffenheim,Transfer,43500000,35000000
-226049,Freddie Woodman,2019-08-01,2019-20,out,Swansea,Loan,0,500000
-146258,Jetro Willems,2019-08-02,2019-20,in,E. Frankfurt,Loan,0,5000000
-272642,Allan Saint-Maximin,2019-08-02,2019-20,in,OGC Nice,Transfer,18000000,25000000
-48066,Andy Carroll,2019-08-08,2019-20,in,West Ham,Transfer,0,8000000
-184528,Emil Krafth,2019-08-08,2019-20,in,Amiens SC,Transfer,5400000,2500000
-199527,Jacob Murphy,2019-08-08,2019-20,out,Sheff Wed,Loan,0,6000000
-139173,Achraf Lazaar,2019-09-02,2019-20,out,Cosenza,Loan,0,1000000
-258188,Rolando Aarons,2019-09-02,2019-20,out,Wycombe,Loan,0,500000
-258188,Rolando Aarons,2020-01-13,2019-20,in,Wycombe,Return from loan,0,500000
-245537,Nabil Bentaleb,2020-01-21,2019-20,in,FC Schalke 04,Loan,0,5000000
-186368,Valentino Lazaro,2020-01-24,2019-20,in,Inter,Loan,0,19000000
-50174,Danny Rose,2020-01-30,2019-20,in,Tottenham,Loan,0,20000000
-81796,Sung-yueng Ki,2020-01-31,2019-20,out,RCD Mallorca,Transfer,0,4500000
-258188,Rolando Aarons,2020-01-31,2019-20,out,Motherwell FC,Loan,0,500000
-256773,Dan Barlaser,2020-05-31,2019-20,in,Rotherham,Return from loan,0,0
-258188,Rolando Aarons,2020-05-31,2019-20,in,Motherwell FC,Return from loan,0,400000
-146258,Jetro Willems,2020-06-30,2019-20,out,E. Frankfurt,Return from loan,0,5500000
-39037,Rob Elliot,2020-07-01,2020-21,out,Without Club,Transfer,0,600000
-142389,Mark Gillespie,2020-07-03,2020-21,in,Motherwell FC,Transfer,0,400000
-50174,Danny Rose,2020-07-31,2019-20,out,Tottenham,Return from loan,0,16000000
-186368,Valentino Lazaro,2020-07-31,2019-20,out,Inter,Return from loan,0,15000000
-199527,Jacob Murphy,2020-07-31,2019-20,in,Sheff Wed,Return from loan,0,3500000
-226049,Freddie Woodman,2020-07-31,2019-20,in,Swansea,Return from loan,0,3200000
-245537,Nabil Bentaleb,2020-07-31,2019-20,out,FC Schalke 04,Return from loan,0,4000000
-61644,Jack Colback,2020-08-11,2020-21,out,Forest,Transfer,0,1600000
-226049,Freddie Woodman,2020-08-16,2020-21,out,Swansea,Loan,0,3200000
-148262,Jeff Hendrick,2020-08-24,2020-21,in,Burnley,Transfer,0,9000000
-139173,Achraf Lazaar,2020-08-31,2019-20,in,Cosenza,Return from loan,0,350000
-123682,Callum Wilson,2020-09-07,2020-21,in,Bournemouth,Transfer,22250000,20000000
-146795,Ryan Fraser,2020-09-07,2020-21,in,Bournemouth,Transfer,0,17500000
-346018,Jamal Lewis,2020-09-08,2020-21,in,Norwich,Transfer,16500000,11000000
-127108,Florian Lejeune,2020-09-11,2020-21,out,Alavés,Loan,0,4800000
-230541,Yoshinori Muto,2020-09-16,2020-21,out,SD Eibar,Loan,0,5500000
-256773,Dan Barlaser,2020-10-02,2020-21,out,Rotherham,Transfer,780000,0
-258188,Rolando Aarons,2021-01-07,2020-21,out,Huddersfield,Transfer,0,400000
-255916,DeAndre Yedlin,2021-02-01,2020-21,out,Galatasaray,Transfer,0,5000000
-340329,Joe Willock,2021-02-01,2020-21,in,Arsenal,Loan,0,16000000
-139173,Achraf Lazaar,2021-02-11,2020-21,out,Watford,Transfer,0,350000
-226049,Freddie Woodman,2021-05-31,2020-21,in,Swansea,Return from loan,0,9000000
-340329,Joe Willock,2021-05-31,2020-21,out,Arsenal,Return from loan,0,16000000
-127108,Florian Lejeune,2021-06-30,2020-21,in,Alavés,Return from loan,0,4500000
-230541,Yoshinori Muto,2021-06-30,2020-21,in,SD Eibar,Return from loan,0,2500000
-48066,Andy Carroll,2021-07-01,2021-22,out,Without Club,Transfer,0,1500000
-51540,Henri Saivet,2021-07-01,2021-22,out,Without Club,Transfer,0,800000
-127108,Florian Lejeune,2021-07-22,2021-22,out,Alavés,Transfer,0,4500000
-230541,Yoshinori Muto,2021-08-07,2021-22,out,Vissel Kobe,Transfer,0,2500000
-340329,Joe Willock,2021-08-13,2021-22,in,Arsenal,Transfer,29400000,16000000
-484387,Matty Longstaff,2021-08-27,2021-22,out,Aberdeen FC,Loan,0,5000000
-484387,Matty Longstaff,2021-12-31,2021-22,in,Aberdeen FC,Return from loan,0,2500000
-95810,Kieran Trippier,2022-01-07,2021-22,in,Atlético Madrid,Transfer,14000000,18000000
-108725,Chris Wood,2022-01-13,2021-22,in,Burnley,Transfer,30000000,6000000
-520624,Bruno Guimarães,2022-01-30,2021-22,in,Olympique Lyon,Transfer,42100000,30000000
-134270,Dan Burn,2022-01-31,2021-22,in,Brighton,Transfer,15000000,3500000
-148262,Jeff Hendrick,2022-01-31,2021-22,out,QPR,Loan,0,7000000
-226049,Freddie Woodman,2022-01-31,2021-22,out,Bournemouth,Loan,0,10000000
-250478,Matt Targett,2022-01-31,2021-22,in,Aston Villa,Loan,0,17000000
-484387,Matty Longstaff,2022-01-31,2021-22,out,Mansfield Town,Loan,0,2500000
-148262,Jeff Hendrick,2022-05-31,2021-22,in,QPR,Return from loan,0,5000000
-226049,Freddie Woodman,2022-05-31,2021-22,in,Bournemouth,Return from loan,0,9000000
-250478,Matt Targett,2022-05-31,2021-22,out,Aston Villa,Return from loan,0,17000000
-484387,Matty Longstaff,2022-05-31,2021-22,in,Mansfield Town,Return from loan,0,2500000
-192080,Nick Pope,2022-07-01,2022-23,in,Burnley,Transfer,11500000,15000000
-206225,Isaac Hayden,2022-07-01,2022-23,out,Norwich,Loan,0,8000000
-226049,Freddie Woodman,2022-07-01,2022-23,out,Preston,Transfer,0,9000000
-250478,Matt Targett,2022-07-01,2022-23,in,Aston Villa,Transfer,17500000,17000000
-361093,Sven Botman,2022-07-01,2022-23,in,LOSC Lille,Transfer,37000000,30000000
-484389,Kell Watts,2022-07-01,2022-23,in,Newcastle U21,Transfer,0,0
-567576,Elliot Anderson,2022-07-01,2022-23,in,Newcastle U21,Transfer,0,200000
-148262,Jeff Hendrick,2022-07-12,2022-23,out,Reading,Loan,0,5000000
-98240,Ciaran Clark,2022-07-13,2022-23,out,Sheff Utd,Loan,0,1800000
-196522,Dwight Gayle,2022-07-22,2022-23,out,Stoke City,Transfer,0,1500000
-349066,Alexander Isak,2022-08-26,2022-23,in,Real Sociedad,Transfer,77500000,30000000
-74960,Martin Dúbravka,2022-09-01,2022-23,out,Man Utd,Loan,0,4000000
-85475,Federico Fernández,2022-09-01,2022-23,out,Elche CF,Transfer,0,1500000
-484387,Matty Longstaff,2022-09-01,2022-23,out,Colchester Utd.,Loan,0,1800000
-484389,Kell Watts,2022-09-01,2022-23,out,Peterborough,Loan,0,0
-85864,Loris Karius,2022-09-12,2022-23,in,Without Club,Transfer,0,1500000
-74960,Martin Dúbravka,2023-01-01,2022-23,in,Man Utd,Return from loan,0,4000000
-484387,Matty Longstaff,2023-01-01,2022-23,in,Colchester Utd.,Return from loan,0,1800000
-108725,Chris Wood,2023-01-20,2022-23,out,Forest,Loan,0,10000000
-503733,Anthony Gordon,2023-01-29,2022-23,in,Everton,Transfer,45600000,40000000
-71292,Jonjo Shelvey,2023-01-31,2022-23,out,Forest,Transfer,6500000,7000000
-99397,Karl Darlow,2023-01-31,2022-23,out,Hull City,Loan,0,1800000
-559130,Harrison Ashby,2023-01-31,2022-23,in,West Ham U21,Transfer,3400000,300000
-98240,Ciaran Clark,2023-05-31,2022-23,in,Sheff Utd,Return from loan,0,700000
-99397,Karl Darlow,2023-05-31,2022-23,in,Hull City,Return from loan,0,1200000
-148262,Jeff Hendrick,2023-05-31,2022-23,in,Reading,Return from loan,0,2500000
-484389,Kell Watts,2023-05-31,2022-23,in,Peterborough,Return from loan,0,200000
-108725,Chris Wood,2023-06-30,2022-23,in,Forest,Return from loan,0,8000000
-206225,Isaac Hayden,2023-06-30,2022-23,in,Norwich,Return from loan,0,3500000
-98240,Ciaran Clark,2023-07-01,2023-24,out,Without Club,Transfer,0,600000
-108725,Chris Wood,2023-07-01,2023-24,out,Forest,Transfer,17000000,8000000
-484387,Matty Longstaff,2023-07-01,2023-24,out,Without Club,Transfer,0,1000000
-614811,Joe White,2023-07-01,2023-24,in,Newcastle U21,Transfer,0,250000
-922769,Lewis Miley,2023-07-01,2023-24,in,Newcastle U21,Transfer,0,0
-1012534,Yankuba Minteh,2023-07-01,2023-24,in,Odense BK,Transfer,8000000,2000000
-1012534,Yankuba Minteh,2023-07-02,2023-24,out,Feyenoord,Loan,0,2000000
-397033,Sandro Tonali,2023-07-03,2023-24,in,AC Milan,Transfer,58900000,50000000
-398065,Harvey Barnes,2023-07-23,2023-24,in,Leicester,Transfer,44000000,35000000
-346018,Jamal Lewis,2023-07-27,2023-24,out,Watford,Loan,0,6000000
-484389,Kell Watts,2023-07-27,2023-24,out,Wigan,Loan,0,300000
-99397,Karl Darlow,2023-07-29,2023-24,out,Leeds,Transfer,400000,1000000
-272642,Allan Saint-Maximin,2023-07-30,2023-24,out,Al-Ahli,Transfer,27200000,32000000
-559130,Harrison Ashby,2023-08-04,2023-24,out,Swansea,Loan,0,1000000
-503981,Tino Livramento,2023-08-08,2023-24,in,Southampton,Transfer,37200000,25000000
-670858,Lewis Hall,2023-08-22,2023-24,in,Chelsea,Loan,0,10000000
-146795,Ryan Fraser,2023-08-25,2023-24,out,Southampton,Loan,0,6000000
-614811,Joe White,2023-08-31,2023-24,out,Crewe Alexandra,Loan,0,250000
-148262,Jeff Hendrick,2023-09-01,2023-24,out,Sheff Wed,Loan,0,1500000
-206225,Isaac Hayden,2023-09-05,2023-24,out,Standard Liège,Loan,0,3500000
-206225,Isaac Hayden,2024-01-11,2023-24,in,Standard Liège,Return from loan,0,3000000
-614811,Joe White,2024-01-14,2023-24,in,Crewe Alexandra,Return from loan,0,300000
-162029,Javier Manquillo,2024-01-21,2023-24,out,Celta de Vigo,Transfer,0,2000000
-206225,Isaac Hayden,2024-02-01,2023-24,out,QPR,Loan,0,3000000
-146795,Ryan Fraser,2024-05-31,2023-24,in,Southampton,Return from loan,0,3000000
-148262,Jeff Hendrick,2024-05-31,2023-24,in,Sheff Wed,Return from loan,0,500000
-346018,Jamal Lewis,2024-05-31,2023-24,in,Watford,Return from loan,0,3500000
-484389,Kell Watts,2024-05-31,2023-24,in,Wigan,Return from loan,0,250000
-559130,Harrison Ashby,2024-05-31,2023-24,in,Swansea,Return from loan,0,1200000
-206225,Isaac Hayden,2024-06-30,2023-24,in,QPR,Return from loan,0,1800000
-670858,Lewis Hall,2024-06-30,2023-24,out,Chelsea,Return from loan,0,18000000
-1012534,Yankuba Minteh,2024-06-30,2023-24,in,Feyenoord,Return from loan,0,16000000
-29712,John Ruddy,2024-07-01,2024-25,in,Birmingham,Transfer,0,200000
-85864,Loris Karius,2024-07-01,2024-25,out,Without Club,Transfer,0,1000000
-124419,Odysseas Vlachodimos,2024-07-01,2024-25,in,Forest,Transfer,23600000,7000000
-148262,Jeff Hendrick,2024-07-01,2024-25,out,Without Club,Transfer,0,500000
-170321,Paul Dummett,2024-07-01,2024-25,out,Without Club,Transfer,0,900000
-480116,Lloyd Kelly,2024-07-01,2024-25,in,Bournemouth,Transfer,0,18000000
-484389,Kell Watts,2024-07-01,2024-25,out,Cambridge Utd.,Transfer,0,250000
-567576,Elliot Anderson,2024-07-01,2024-25,out,Forest,Transfer,41200000,15000000
-670858,Lewis Hall,2024-07-01,2024-25,in,Chelsea,Transfer,33000000,18000000
-900601,Alex Murphy,2024-07-01,2024-25,in,Newcastle U21,Transfer,0,250000
-1012534,Yankuba Minteh,2024-07-01,2024-25,out,Brighton,Transfer,35000000,16000000
-92469,Matt Ritchie,2024-08-06,2024-25,out,Portsmouth,Transfer,0,1000000
-609556,William Osula,2024-08-08,2024-25,in,Sheff Utd,Transfer,11600000,3000000
-146795,Ryan Fraser,2024-08-30,2024-25,out,Southampton,Transfer,0,3000000
-559130,Harrison Ashby,2024-08-30,2024-25,out,QPR,Loan,0,1200000
-614811,Joe White,2024-08-30,2024-25,out,MK Dons,Loan,0,300000
-346018,Jamal Lewis,2024-09-02,2024-25,out,São Paulo,Loan,0,3500000
-346018,Jamal Lewis,2024-12-31,2024-25,in,São Paulo,Return from loan,0,3000000
-206225,Isaac Hayden,2025-01-10,2024-25,out,Portsmouth,Loan,0,1500000
-900601,Alex Murphy,2025-01-20,2024-25,out,Bolton,Loan,0,250000
-272999,Miguel Almirón,2025-01-31,2024-25,out,Atlanta,Transfer,9550000,16000000
-480116,Lloyd Kelly,2025-02-03,2024-25,out,Juventus,Loan,0,18000000
-614811,Joe White,2025-05-31,2024-25,in,MK Dons,Return from loan,0,275000
-900601,Alex Murphy,2025-05-31,2024-25,in,Bolton,Return from loan,0,250000
-206225,Isaac Hayden,2025-06-30,2024-25,in,Portsmouth,Return from loan,0,700000
-480116,Lloyd Kelly,2025-06-30,2024-25,in,Juventus,Return from loan,0,16000000
-559130,Harrison Ashby,2025-06-30,2024-25,in,QPR,Return from loan,0,1400000
-346018,Jamal Lewis,2025-07-01,2025-26,out,Without Club,Transfer,0,2500000
-480116,Lloyd Kelly,2025-07-01,2025-26,out,Juventus,Transfer,17200000,16000000
-1178393,Antoñito Cordero,2025-07-01,2025-26,in,Málaga CF,Transfer,0,2000000
-583189,Anthony Elanga,2025-07-11,2025-26,in,Forest,Transfer,61400000,42000000
-346707,Sean Longstaff,2025-07-18,2025-26,out,Leeds,Transfer,13800000,20000000
-614811,Joe White,2025-07-29,2025-26,out,Leyton Orient,Loan,0,275000
-1178393,Antoñito Cordero,2025-08-01,2025-26,out,KVC Westerlo,Loan,0,2000000
-123682,Callum Wilson,2025-08-02,2025-26,out,West Ham,Transfer,0,8000000
-427568,Aaron Ramsdale,2025-08-02,2025-26,in,Southampton,Loan,0,16000000
-74960,Martin Dúbravka,2025-08-07,2025-26,out,Burnley,Transfer,0,1000000
-124419,Odysseas Vlachodimos,2025-08-12,2025-26,out,Sevilla FC,Loan,0,5000000
-521964,Malick Thiaw,2025-08-12,2025-26,in,AC Milan,Transfer,35000000,18000000
-503749,Jacob Ramsey,2025-08-17,2025-26,in,Aston Villa,Transfer,45150000,32000000
-206225,Isaac Hayden,2025-08-25,2025-26,out,QPR,Transfer,0,700000
-250478,Matt Targett,2025-08-27,2025-26,out,Middlesbrough,Loan,0,5000000
-455661,Nick Woltemade,2025-08-30,2025-26,in,VfB Stuttgart,Transfer,75000000,30000000
-349066,Alexander Isak,2025-09-01,2025-26,out,Liverpool,Transfer,145000000,120000000
-388165,Yoane Wissa,2025-09-01,2025-26,in,Brentford,Transfer,57700000,32000000
-250478,Matt Targett,2026-05-31,2025-26,in,Middlesbrough,Return from loan,0,5000000
-614811,Joe White,2026-05-31,2025-26,in,Leyton Orient,Return from loan,0,275000
-124419,Odysseas Vlachodimos,2026-06-30,2025-26,in,Sevilla FC,Return from loan,0,5000000
-427568,Aaron Ramsdale,2026-06-30,2025-26,out,Southampton,Return from loan,0,16000000
-1178393,Antoñito Cordero,2026-06-30,2025-26,in,KVC Westerlo,Return from loan,0,2000000
+Q7153799,Paul Stephenson,1986-01-02,1985-86,in,Newcastle U18,Transfer,0,0
+Q7822822,Tony Lormor,1988-02-25,1987-88,in,Newcastle U18,Transfer,0,0
+Q3791464,Ian Bennett,1988-03-01,1987-88,in,Newcastle U18,Transfer,0,0
+Q282812,Dave Beasant,1988-07-01,1988-89,in,Wimbledon FC,Transfer,1000000,0
+Q7153799,Paul Stephenson,1988-11-10,1988-89,out,Millwall,Transfer,345000,0
+Q282812,Dave Beasant,1989-01-14,1988-89,out,Chelsea,Transfer,920000,0
+Q7822822,Tony Lormor,1990-01-29,1989-90,out,Lincoln City,Transfer,29000,0
+Q6791895,Matty Appleby,1990-07-01,1990-91,in,Newcastle U18,Transfer,0,0
+Q5972919,Lee Makel,1991-01-01,1990-91,in,Newcastle U18,Transfer,0,0
+Q946679,Pavel Srniček,1991-02-05,1990-91,in,Banik Ostrava,Transfer,400000,0
+Q3791464,Ian Bennett,1991-03-01,1990-91,out,Peterborough,Transfer,0,0
+Q1179806,Alan Thompson,1991-03-11,1990-91,in,Newcastle U18,Transfer,0,0
+Q2636793,Alan Neilson,1991-07-01,1991-92,in,Newcastle U18,Transfer,0,0
+Q5972919,Lee Makel,1992-07-01,1992-93,out,Blackburn,Transfer,240000,0
+Q216928,Andy Cole,1993-03-12,1992-93,in,Bristol City,Transfer,2700000,0
+Q1179806,Alan Thompson,1993-07-22,1993-94,out,Bolton,Transfer,375000,0
+Q3934760,Richard Appleby,1993-08-01,1993-94,in,Newcastle U18,Transfer,0,0
+Q6791895,Matty Appleby,1993-11-25,1993-94,out,Darlington,Loan,0,0
+Q6791895,Matty Appleby,1994-01-24,1993-94,in,Darlington,Return from loan,0,0
+Q2756563,Ruel Fox,1994-02-02,1993-94,in,Norwich,Transfer,2500000,0
+Q3379996,Darren Peacock,1994-03-24,1993-94,in,QPR,Transfer,5000000,0
+Q6791895,Matty Appleby,1994-07-01,1994-95,out,Darlington,Transfer,0,0
+Q2719418,Steve Guppy,1994-08-02,1994-95,in,Wycombe,Transfer,200000,0
+Q7151800,Paul Kitson,1994-09-01,1994-95,in,Derby,Transfer,3380000,0
+Q3934760,Richard Appleby,1994-09-02,1994-95,out,Darlington,Loan,0,0
+Q3934760,Richard Appleby,1994-10-02,1994-95,in,Darlington,Return from loan,0,0
+Q2719418,Steve Guppy,1994-11-25,1994-95,out,Port Vale,Transfer,250000,0
+Q216928,Andy Cole,1995-01-12,1994-95,out,Man Utd,Transfer,9600000,0
+Q1366485,Keith Gillespie,1995-01-12,1994-95,in,Man Utd,Transfer,1500000,0
+Q3112461,Warren Barton,1995-07-01,1995-96,in,Wimbledon FC,Transfer,4500000,0
+Q42601,David Ginola,1995-07-01,1995-96,in,Paris SG,Transfer,2850000,0
+Q2636793,Alan Neilson,1995-07-01,1995-96,out,Southampton,Transfer,1200000,0
+Q318103,Shaka Hislop,1995-08-10,1995-96,in,Reading,Transfer,2200000,0
+Q2756563,Ruel Fox,1995-10-06,1995-96,out,Tottenham,Transfer,4750000,0
+Q3934760,Richard Appleby,1995-12-12,1995-96,out,Ipswich,Transfer,0,0
+Q10379784,Paul Arnison,1996-07-01,1996-97,in,Newcastle U18,Transfer,0,0
+Q4531303,Stuart Elliott,1996-07-01,1996-97,in,Newcastle U18,Transfer,0,0
+Q7151800,Paul Kitson,1997-02-01,1996-97,out,West Ham,Transfer,3500000,0
+Q4531303,Stuart Elliott,1997-02-28,1996-97,out,Hull City,Loan,0,0
+Q4531303,Stuart Elliott,1997-03-31,1996-97,in,Hull City,Return from loan,0,0
+Q215812,Shay Given,1997-07-01,1997-98,in,Blackburn,Transfer,2250000,0
+Q6147189,Jamie McClen,1997-07-01,1997-98,in,Newcastle U18,Transfer,0,0
+Q302130,Aaron Hughes,1997-07-01,1997-98,in,Newcastle U18,Transfer,0,0
+Q203657,Jon Dahl Tomasson,1997-07-01,1997-98,in,Heerenveen,Transfer,3900000,0
+Q2408324,Brian Pinas,1997-07-01,1997-98,in,Feyenoord U19,Transfer,400000,0
+Q42601,David Ginola,1997-07-01,1997-98,out,Tottenham,Transfer,2850000,0
+Q356418,Stuart Pearce,1997-08-01,1997-98,in,Forest,Transfer,0,0
+Q5109480,Paul Dalglish,1997-11-21,1997-98,in,Liverpool Res.,Transfer,0,0
+Q5109480,Paul Dalglish,1997-11-22,1997-98,out,Bury,Loan,0,0
+Q3018876,David Terrier,1998-01-15,1997-98,in,West Ham,Transfer,0,0
+Q495810,Andreas Andersson,1998-01-27,1997-98,in,Milan,Transfer,4130000,0
+Q526031,Andy Griffin,1998-01-30,1997-98,in,Stoke City,Transfer,2500000,0
+Q202153,Gary Speed,1998-02-06,1997-98,in,Everton,Transfer,8250000,0
+Q4531303,Stuart Elliott,1998-02-20,1997-98,out,Swindon Town,Loan,0,0
+Q773562,James Coppinger,1998-03-01,1997-98,in,Darlington,Transfer,315000,0
+Q7153285,Paul Robinson,1998-03-01,1997-98,in,Darlington,Transfer,350000,0
+Q4531303,Stuart Elliott,1998-03-15,1997-98,in,Swindon Town,Return from loan,0,0
+Q7352553,Robin Hulbert,1998-03-20,1997-98,in,Swindon Town,Loan,0,0
+Q7352553,Robin Hulbert,1998-05-31,1997-98,out,Swindon Town,Return from loan,0,0
+Q5109480,Paul Dalglish,1998-05-31,1997-98,in,Bury,Return from loan,0,0
+Q369507,Steven Caldwell,1998-07-01,1998-99,in,Newcastle U18,Transfer,0,0
+Q203657,Jon Dahl Tomasson,1998-07-01,1998-99,out,Feyenoord,Transfer,3200000,0
+Q2408324,Brian Pinas,1998-07-01,1998-99,out,Feyenoord,Transfer,0,0
+Q180283,Giorgos Georgiadis,1998-07-01,1998-99,in,Panathinaikos,Transfer,420000,0
+Q7609323,Stephen Glass,1998-07-01,1998-99,in,Aberdeen FC,Transfer,975000,0
+Q3379996,Darren Peacock,1998-07-01,1998-99,out,Blackburn,Transfer,0,0
+Q3241923,Lionel Perez,1998-07-01,1998-99,in,Sunderland,Transfer,0,0
+Q318103,Shaka Hislop,1998-07-06,1998-99,out,West Ham,Transfer,0,0
+Q946679,Pavel Srniček,1998-08-01,1998-99,out,Banik Ostrava,Transfer,0,0
+Q5231262,David Beharall,1998-08-01,1998-99,in,Newcastle U18,Transfer,0,0
+Q155903,Dietmar Hamann,1998-08-05,1998-99,in,Bayern Munich,Transfer,7500000,0
+Q378005,Nolberto Solano,1998-08-12,1998-99,in,Boca Juniors,Transfer,4000000,0
+Q4531303,Stuart Elliott,1998-10-23,1998-99,out,Gillingham,Loan,0,0
+Q4531303,Stuart Elliott,1998-11-22,1998-99,in,Gillingham,Return from loan,0,0
+Q1366485,Keith Gillespie,1998-12-16,1998-99,out,Blackburn,Transfer,3500000,0
+Q927760,Didier Domi,1999-01-01,1998-99,in,Paris SG,Transfer,5580000,0
+Q484968,Louis Saha,1999-01-08,1998-99,in,FC Metz,Loan,0,0
+Q4531303,Stuart Elliott,1999-01-29,1998-99,out,Hartlepool,Loan,0,0
+Q4531303,Stuart Elliott,1999-03-01,1998-99,in,Hartlepool,Return from loan,0,0
+Q4531303,Stuart Elliott,1999-03-22,1998-99,out,Wrexham,Loan,0,0
+Q5109480,Paul Dalglish,1999-03-25,1998-99,out,Norwich,Loan,0,0
+Q5109480,Paul Dalglish,1999-05-09,1998-99,in,Norwich,Return from loan,0,0
+Q4531303,Stuart Elliott,1999-05-09,1998-99,in,Wrexham,Return from loan,0,0
+Q5109480,Paul Dalglish,1999-05-21,1998-99,out,Norwich,Transfer,450000,0
+Q484968,Louis Saha,1999-05-31,1998-99,out,FC Metz,Return from loan,0,0
+Q299455,Kieron Dyer,1999-07-01,1999-00,in,Ipswich,Transfer,9000000,0
+Q463146,Diego Gavilán,1999-07-01,1999-00,in,Cerro Porteño,Transfer,3000000,0
+Q3018876,David Terrier,1999-07-01,1999-00,out,OGC Nice,Transfer,0,0
+Q180283,Giorgos Georgiadis,1999-07-01,1999-00,out,PAOK Salonika,Transfer,500000,0
+Q10379521,Stuart Green,1999-07-01,1999-00,in,Newcastle U18,Transfer,0,0
+Q6275715,Jonny Brain,1999-07-01,1999-00,in,Carlisle United,Transfer,0,0
+Q155903,Dietmar Hamann,1999-07-17,1999-00,out,Liverpool,Transfer,12000000,0
+Q334628,Gary Caldwell,1999-08-01,1999-00,in,Celtic Boys Club,Transfer,0,0
+Q356418,Stuart Pearce,1999-08-02,1999-00,out,West Ham,Transfer,0,0
+Q495810,Andreas Andersson,1999-08-06,1999-00,out,AIK,Transfer,2750000,0
+Q3241923,Lionel Perez,1999-10-08,1999-00,out,Scunthorpe Utd.,Loan,0,0
+Q3241923,Lionel Perez,1999-10-29,1999-00,in,Scunthorpe Utd.,Return from loan,0,0
+Q3241923,Lionel Perez,1999-11-01,1999-00,out,Scunthorpe Utd.,Loan,0,0
+Q4531303,Stuart Elliott,1999-12-03,1999-00,out,Bournemouth,Loan,0,0
+Q3241923,Lionel Perez,1999-12-30,1999-00,in,Scunthorpe Utd.,Return from loan,0,0
+Q4531303,Stuart Elliott,2000-01-26,1999-00,in,Bournemouth,Return from loan,0,0
+Q4531303,Stuart Elliott,2000-02-25,1999-00,out,Stockport,Loan,0,0
+Q10379784,Paul Arnison,2000-03-01,1999-00,out,Hartlepool,Transfer,0,0
+Q773562,James Coppinger,2000-03-01,1999-00,out,Hartlepool,Loan,0,0
+Q3241923,Lionel Perez,2000-03-23,1999-00,out,Cambridge Utd.,Loan,0,0
+Q773562,James Coppinger,2000-05-01,1999-00,in,Hartlepool,Return from loan,0,0
+Q4531303,Stuart Elliott,2000-05-08,1999-00,in,Stockport,Return from loan,0,0
+Q3241923,Lionel Perez,2000-05-08,1999-00,in,Cambridge Utd.,Return from loan,0,0
+Q2924937,Brian Kerr,2000-07-01,2000-01,in,Newcastle Res.,Transfer,0,0
+Q313085,Shola Ameobi,2000-07-01,2000-01,in,Newcastle U18,Transfer,0,0
+Q316995,Lomana LuaLua,2000-07-01,2000-01,in,Colchester Utd.,Transfer,3750000,0
+Q2982639,Colin McMenamin,2000-07-01,2000-01,in,Annan Athletic,Transfer,0,0
+tm28045,Mark Boyd,2000-07-01,2000-01,in,Newcastle U18,Transfer,0,0
+tm30918,,2000-07-01,2000-01,in,Boca Juniors,Loan,0,0
+tm48625,Kevin Gall,2000-07-01,2000-01,in,Newcastle U18,Transfer,0,0
+Q7153285,Paul Robinson,2000-07-01,2000-01,out,Wimbledon FC,Transfer,2250000,0
+Q4531303,Stuart Elliott,2000-07-23,2000-01,out,Darlington,Transfer,0,0
+Q3241923,Lionel Perez,2000-07-31,2000-01,out,Cambridge Utd.,Transfer,0,0
+Q6147189,Jamie McClen,2000-10-01,2000-01,out,Motherwell FC,Loan,0,0
+Q6147189,Jamie McClen,2000-12-31,2000-01,in,Motherwell FC,Return from loan,0,0
+Q16543170,Daniel Cordone,2001-01-01,2000-01,in,Racing Club,Transfer,710000,0
+Q927760,Didier Domi,2001-01-19,2000-01,out,Paris SG,Transfer,5340000,0
+Q773562,James Coppinger,2001-03-01,2000-01,out,QPR,Loan,0,0
+tm48625,Kevin Gall,2001-03-22,2000-01,out,Bristol Rovers,Transfer,0,0
+Q773562,James Coppinger,2001-05-01,2000-01,in,QPR,Return from loan,0,0
+tm30918,,2001-06-01,2000-01,out,Boca Juniors,Return from loan,0,0
+Q190515,Craig Bellamy,2001-07-01,2001-02,in,Coventry,Transfer,9000000,0
+Q547766,Michael Chopra,2001-07-01,2001-02,in,Newcastle U18,Transfer,0,0
+tm12657,David Cowan,2001-07-01,2001-02,in,Newcastle U18,Transfer,0,0
+Q7609323,Stephen Glass,2001-07-01,2001-02,out,Watford,Transfer,0,0
+Q16543170,Daniel Cordone,2001-07-01,2001-02,out,Argentinos Jrs.,Transfer,0,0
+Q775268,Richard Offiong,2001-07-01,2001-02,in,Newcastle U18,Transfer,0,0
+tm43171,Robert Middleby,2001-07-01,2001-02,in,Wolves FC,Transfer,0,0
+Q454220,Laurent Robert,2001-08-01,2001-02,in,Paris SG,Transfer,14330000,0
+Q5231262,David Beharall,2001-08-09,2001-02,out,Grimsby Town,Loan,0,0
+Q316695,Sylvain Distin,2001-09-12,2001-02,in,Paris SG,Loan,0,0
+Q369507,Steven Caldwell,2001-10-01,2001-02,out,Blackpool,Loan,0,0
+Q369507,Steven Caldwell,2001-11-01,2001-02,in,Blackpool,Return from loan,0,0
+Q5231262,David Beharall,2001-11-09,2001-02,in,Grimsby Town,Return from loan,0,0
+Q5231262,David Beharall,2001-11-19,2001-02,out,Oldham Athletic,Loan,0,0
+Q334628,Gary Caldwell,2001-11-20,2001-02,out,Darlington,Loan,0,0
+Q10379521,Stuart Green,2001-11-29,2001-02,out,Carlisle United,Loan,0,0
+Q369507,Steven Caldwell,2001-12-01,2001-02,out,Bradford,Loan,0,0
+Q334628,Gary Caldwell,2001-12-20,2001-02,in,Darlington,Return from loan,0,0
+Q463146,Diego Gavilán,2002-01-01,2001-02,out,UAG Tecos,Loan,0,0
+Q773562,James Coppinger,2002-01-01,2001-02,out,Hartlepool,Loan,0,0
+Q296621,Jermaine Jenas,2002-01-31,2001-02,in,Forest,Transfer,7500000,0
+Q369507,Steven Caldwell,2002-02-01,2001-02,in,Bradford,Return from loan,0,0
+Q334628,Gary Caldwell,2002-02-01,2001-02,out,Hibernian FC,Loan,0,0
+Q3112461,Warren Barton,2002-02-01,2001-02,out,Derby,Transfer,0,0
+Q5231262,David Beharall,2002-03-05,2001-02,in,Oldham Athletic,Return from loan,0,0
+Q5231262,David Beharall,2002-03-06,2001-02,out,Oldham Athletic,Transfer,188000,0
+Q773562,James Coppinger,2002-04-01,2001-02,in,Hartlepool,Return from loan,0,0
+Q10379521,Stuart Green,2002-04-21,2001-02,in,Carlisle United,Return from loan,0,0
+Q316695,Sylvain Distin,2002-05-12,2001-02,out,Paris SG,Return from loan,0,0
+Q334628,Gary Caldwell,2002-05-31,2001-02,in,Hibernian FC,Return from loan,0,0
+Q463146,Diego Gavilán,2002-06-30,2001-02,in,UAG Tecos,Return from loan,0,0
+Q5024536,Calvin Zola,2002-07-01,2002-03,in,Newcastle U18,Transfer,0,0
+tm12657,David Cowan,2002-07-01,2002-03,out,Motherwell FC,Transfer,0,0
+Q2982639,Colin McMenamin,2002-07-01,2002-03,out,Livingston FC,Transfer,0,0
+tm21380,,2002-07-01,2002-03,in,Newcastle U18,Transfer,0,0
+tm28045,Mark Boyd,2002-07-01,2002-03,out,Port Vale,Transfer,0,0
+Q10379521,Stuart Green,2002-07-01,2002-03,out,Hull City,Transfer,225000,0
+Q773562,James Coppinger,2002-07-01,2002-03,out,Exeter City,Transfer,0,0
+Q334628,Gary Caldwell,2002-07-03,2002-03,out,Coventry,Loan,0,0
+Q2924937,Brian Kerr,2002-10-01,2002-03,out,Coventry,Loan,0,0
+Q2924937,Brian Kerr,2002-11-01,2002-03,in,Coventry,Return from loan,0,0
+Q463146,Diego Gavilán,2003-01-01,2002-03,out,Internacional,Loan,0,0
+tm13308,Tom English,2003-01-01,2002-03,out,Livingston FC,Transfer,0,0
+Q296635,Jonathan Woodgate,2003-01-31,2002-03,in,Leeds,Transfer,13500000,0
+Q3993212,Tony Caig,2003-01-31,2002-03,in,Hibernian FC,Transfer,0,0
+Q547766,Michael Chopra,2003-03-25,2002-03,out,Watford,Loan,0,0
+Q2533579,Darren Ambrose,2003-03-25,2002-03,in,Ipswich,Transfer,1500000,0
+Q547766,Michael Chopra,2003-04-22,2002-03,in,Watford,Return from loan,0,0
+Q334628,Gary Caldwell,2003-05-05,2002-03,in,Coventry,Return from loan,0,0
+Q311951,Steven Taylor,2003-07-01,2003-04,in,Newcastle U18,Transfer,0,0
+tm21380,,2003-07-01,2003-04,out,Dunfermline A.,Transfer,0,0
+Q6775062,Martin Brittain,2003-07-01,2003-04,in,Newcastle U18,Transfer,0,0
+Q6275715,Jonny Brain,2003-07-01,2003-04,out,Port Vale,Transfer,0,0
+Q2924937,Brian Kerr,2003-08-01,2003-04,out,Livingston FC,Loan,0,0
+Q334628,Gary Caldwell,2003-08-08,2003-04,out,Derby,Loan,0,0
+Q5024536,Calvin Zola,2003-08-29,2003-04,out,Oldham Athletic,Loan,0,0
+Q334628,Gary Caldwell,2003-10-07,2003-04,in,Derby,Return from loan,0,0
+Q2924937,Brian Kerr,2003-11-01,2003-04,in,Livingston FC,Return from loan,0,0
+Q311951,Steven Taylor,2003-12-12,2003-04,out,Wycombe,Loan,0,0
+Q463146,Diego Gavilán,2003-12-31,2003-04,in,Internacional,Return from loan,0,0
+Q463146,Diego Gavilán,2004-01-01,2003-04,out,Udinese,Loan,0,0
+Q311951,Steven Taylor,2004-01-12,2003-04,in,Wycombe,Return from loan,0,0
+Q3993212,Tony Caig,2004-01-17,2003-04,out,Barnsley,Loan,0,0
+Q378005,Nolberto Solano,2004-01-29,2003-04,out,Aston Villa,Transfer,2000000,0
+Q334628,Gary Caldwell,2004-01-30,2003-04,out,Hibernian FC,Transfer,0,0
+Q316995,Lomana LuaLua,2004-02-01,2003-04,out,Portsmouth,Loan,0,0
+Q369507,Steven Caldwell,2004-02-01,2003-04,out,Leeds,Loan,0,0
+Q547766,Michael Chopra,2004-02-05,2003-04,out,Forest,Loan,0,0
+Q3993212,Tony Caig,2004-02-17,2003-04,in,Barnsley,Return from loan,0,0
+Q2924937,Brian Kerr,2004-03-01,2003-04,out,Coventry,Loan,0,0
+Q547766,Michael Chopra,2004-03-07,2003-04,in,Forest,Return from loan,0,0
+Q2924937,Brian Kerr,2004-05-01,2003-04,in,Coventry,Return from loan,0,0
+Q369507,Steven Caldwell,2004-05-01,2003-04,in,Leeds,Return from loan,0,0
+Q5024536,Calvin Zola,2004-05-09,2003-04,in,Oldham Athletic,Return from loan,0,0
+Q316995,Lomana LuaLua,2004-06-30,2003-04,in,Portsmouth,Return from loan,0,0
+Q463146,Diego Gavilán,2004-06-30,2003-04,in,Udinese,Return from loan,0,0
+Q2924937,Brian Kerr,2004-07-01,2004-05,out,Motherwell FC,Transfer,0,0
+Q5024536,Calvin Zola,2004-07-01,2004-05,out,Tranmere,Transfer,0,0
+Q316995,Lomana LuaLua,2004-07-01,2004-05,out,Portsmouth,Transfer,2250000,0
+Q526031,Andy Griffin,2004-07-01,2004-05,out,Portsmouth,Transfer,0,0
+Q463146,Diego Gavilán,2004-07-01,2004-05,out,Internacional,Transfer,0,0
+tm43171,Robert Middleby,2004-07-01,2004-05,out,Sydney FC,Transfer,0,0
+Q191136,James Milner,2004-07-02,2004-05,in,Leeds,Transfer,7400000,0
+Q369507,Steven Caldwell,2004-07-19,2004-05,out,Sunderland,Transfer,0,0
+Q202153,Gary Speed,2004-07-21,2004-05,out,Bolton,Transfer,1130000,0
+Q295506,Nicky Butt,2004-07-29,2004-05,in,Man Utd,Transfer,3750000,0
+Q775268,Richard Offiong,2004-07-30,2004-05,out,Istanbulspor,Transfer,0,0
+Q113872,Charles N'Zogbia,2004-08-03,2004-05,in,Le Havre AC,Transfer,1000000,0
+Q296635,Jonathan Woodgate,2004-08-20,2004-05,out,Real Madrid,Transfer,18300000,0
+Q547766,Michael Chopra,2004-08-27,2004-05,out,Barnsley,Loan,0,0
+Q381460,Ronny Johnsen,2004-09-16,2004-05,in,Aston Villa,Transfer,0,0
+Q312354,Celestine Babayaro,2005-01-01,2004-05,in,Chelsea,Transfer,0,4000000
+Q282463,Jean-Alain Boumsong,2005-01-01,2004-05,in,Rangers,Transfer,11300000,8500000
+Q460512,Amdy Faye,2005-01-01,2004-05,in,Portsmouth,Transfer,3000000,3000000
+Q940208,Peter Ramage,2005-01-01,2004-05,in,Newcastle Res.,Transfer,0,0
+Q190515,Craig Bellamy,2005-01-31,2004-05,out,Celtic,Loan,0,12000000
+Q381460,Ronny Johnsen,2005-02-01,2004-05,out,Vålerenga,Transfer,0,450000
+Q547766,Michael Chopra,2005-05-08,2004-05,in,Barnsley,Return from loan,0,1500000
+Q190515,Craig Bellamy,2005-05-30,2004-05,in,Celtic,Return from loan,0,9000000
+Q454220,Laurent Robert,2005-07-01,2005-06,out,Portsmouth,Loan,0,8000000
+Q6147189,Jamie McClen,2005-07-01,2005-06,out,Carlisle United,Transfer,0,500000
+Q302130,Aaron Hughes,2005-07-01,2005-06,out,Aston Villa,Transfer,1500000,3500000
+Q213989,Scott Parker,2005-07-01,2005-06,in,Chelsea,Transfer,9500000,11000000
+Q202569,Emre Belözoğlu,2005-07-01,2005-06,in,Inter,Transfer,5000000,12000000
+Q311372,Albert Luque,2005-07-01,2005-06,in,Dep. La Coruña,Transfer,20000000,20000000
+Q5226242,Daryl Smylie,2005-07-01,2005-06,out,Stockport,Loan,0,0
+Q5226242,Daryl Smylie,2005-07-01,2005-06,in,Newcastle U18,Transfer,0,0
+Q190515,Craig Bellamy,2005-07-08,2005-06,out,Blackburn,Transfer,7500000,9000000
+Q2533579,Darren Ambrose,2005-07-08,2005-06,out,Charlton,Transfer,1600000,1750000
+Q177472,Craig Moore,2005-07-19,2005-06,in,Bor. M'gladbach,Transfer,0,750000
+Q296621,Jermaine Jenas,2005-08-01,2005-06,out,Tottenham,Transfer,15000000,9000000
+Q295506,Nicky Butt,2005-08-03,2005-06,out,Birmingham,Loan,0,6000000
+Q128829,Michael Owen,2005-08-31,2005-06,in,Real Madrid,Transfer,25000000,22000000
+Q191136,James Milner,2005-08-31,2005-06,out,Aston Villa,Loan,0,5500000
+Q378005,Nolberto Solano,2005-08-31,2005-06,in,Aston Villa,Transfer,2250000,5000000
+Q454220,Laurent Robert,2005-12-31,2005-06,in,Portsmouth,Return from loan,0,6600000
+Q5226242,Daryl Smylie,2005-12-31,2005-06,in,Stockport,Return from loan,0,0
+Q454220,Laurent Robert,2006-01-04,2005-06,out,Benfica,Transfer,0,6600000
+Q191136,James Milner,2006-05-08,2005-06,in,Aston Villa,Return from loan,0,4700000
+Q295506,Nicky Butt,2006-05-31,2005-06,in,Birmingham,Return from loan,0,4500000
+Q547766,Michael Chopra,2006-07-01,2006-07,out,Cardiff,Transfer,750000,1500000
+Q3993212,Tony Caig,2006-07-01,2006-07,out,Vancouver,Transfer,0,500000
+Q6775062,Martin Brittain,2006-07-01,2006-07,out,Ipswich,Transfer,0,50000
+Q5226242,Daryl Smylie,2006-07-01,2006-07,out,Livingston FC,Transfer,0,0
+Q902611,David Edgar,2006-07-01,2006-07,in,Newcastle U18,Transfer,0,0
+Q2607437,Paul Huntington,2006-07-01,2006-07,in,Newcastle U18,Transfer,0,0
+Q159159,Andy Carroll,2006-07-01,2006-07,in,Newcastle U18,Transfer,0,0
+Q192971,Damien Duff,2006-07-22,2006-07,in,Chelsea,Transfer,15500000,15000000
+Q460512,Amdy Faye,2006-08-01,2006-07,out,Charlton,Transfer,3000000,2500000
+Q282463,Jean-Alain Boumsong,2006-08-22,2006-07,out,Juventus,Transfer,4000000,7500000
+Q207548,Obafemi Martins,2006-08-24,2006-07,in,Inter,Transfer,16000000,12000000
+Q221216,Giuseppe Rossi,2006-08-31,2006-07,in,Man Utd,Loan,0,1850000
+Q946679,Pavel Srniček,2006-10-10,2006-07,in,Without Club,Transfer,0,1000000
+Q221216,Giuseppe Rossi,2006-12-31,2006-07,out,Man Utd,Return from loan,0,1850000
+Q207464,Oguchi Onyewu,2007-01-30,2006-07,in,Standard Liège,Loan,0,5000000
+Q946679,Pavel Srniček,2007-05-16,2006-07,out,Retired,Transfer,0,600000
+Q207464,Oguchi Onyewu,2007-06-30,2006-07,out,Standard Liège,Return from loan,0,5000000
+Q202329,Joey Barton,2007-07-01,2007-08,in,Man City,Transfer,8600000,7400000
+Q204230,Geremi,2007-07-01,2007-08,in,Chelsea,Transfer,0,4400000
+Q213989,Scott Parker,2007-07-01,2007-08,out,West Ham,Transfer,10250000,12000000
+Q298484,David Rozehnal,2007-07-01,2007-08,in,Paris SG,Transfer,4300000,5000000
+Q348813,Fraser Forster,2007-07-01,2007-08,in,Newcastle U18,Transfer,0,0
+Q557329,James Troisi,2007-07-01,2007-08,in,Newcastle U18,Transfer,0,0
+Q177472,Craig Moore,2007-07-25,2007-08,out,Brisbane Roar,Transfer,0,1400000
+Q314643,Habib Beye,2007-08-01,2007-08,in,Marseille,Transfer,2800000,6000000
+Q311372,Albert Luque,2007-08-01,2007-08,out,Ajax,Transfer,8000000,4800000
+Q248890,José Enrique,2007-08-01,2007-08,in,Villarreal,Transfer,8700000,800000
+Q2607437,Paul Huntington,2007-08-01,2007-08,out,Leeds,Transfer,0,800000
+Q159159,Andy Carroll,2007-08-01,2007-08,out,Preston,Loan,0,300000
+Q216614,Alan Smith,2007-08-03,2007-08,in,Man Utd,Transfer,9000000,9000000
+Q299455,Kieron Dyer,2007-08-16,2007-08,out,West Ham,Transfer,12000000,9200000
+Q378005,Nolberto Solano,2007-08-31,2007-08,out,West Ham,Transfer,0,4600000
+Q308394,Abdoulaye Faye,2007-08-31,2007-08,in,Bolton,Transfer,2800000,3000000
+Q312354,Celestine Babayaro,2008-01-01,2007-08,out,LA Galaxy,Transfer,0,1500000
+Q195689,Tamás Kádár,2008-01-01,2007-08,in,Zalaegerszeg,Transfer,1350000,0
+Q4886579,Ben Tozer,2008-01-01,2007-08,in,Swindon Town,Transfer,300000,0
+Q159159,Andy Carroll,2008-01-02,2007-08,in,Preston,Return from loan,0,300000
+Q298484,David Rozehnal,2008-01-31,2007-08,out,Lazio,Loan,0,4250000
+Q313085,Shola Ameobi,2008-03-01,2007-08,out,Stoke City,Loan,0,3500000
+Q462792,Lamine Diatta,2008-03-01,2007-08,in,Without Club,Transfer,0,1500000
+Q313085,Shola Ameobi,2008-05-31,2007-08,in,Stoke City,Return from loan,0,3500000
+Q298484,David Rozehnal,2008-06-30,2007-08,in,Lazio,Return from loan,0,4000000
+Q462792,Lamine Diatta,2008-07-01,2008-09,out,Without Club,Transfer,0,1000000
+Q202569,Emre Belözoğlu,2008-07-01,2008-09,out,Fenerbahce,Transfer,4500000,7500000
+Q298484,David Rozehnal,2008-07-01,2008-09,out,Lazio,Transfer,3600000,4000000
+Q940208,Peter Ramage,2008-07-01,2008-09,out,QPR,Transfer,0,1000000
+Q296979,Tim Krul,2008-07-01,2008-09,in,Newcastle Res.,Transfer,0,900000
+Q318539,Sébastien Bassong,2008-07-01,2008-09,in,FC Metz,Transfer,1800000,1600000
+Q1042757,Ryan Donaldson,2008-07-01,2008-09,in,Newcastle U18,Transfer,0,0
+Q4566026,Ole Söderberg,2008-07-01,2008-09,in,Newcastle U18,Transfer,0,0
+Q7983982,Wesley Ngo Baheng,2008-07-01,2008-09,in,Newcastle U18,Transfer,0,0
+Q316721,Danny Guthrie,2008-07-11,2008-09,in,Liverpool,Transfer,4300000,1800000
+Q308394,Abdoulaye Faye,2008-08-15,2008-09,out,Stoke City,Transfer,2900000,3500000
+Q215831,Fabricio Coloccini,2008-08-15,2008-09,in,Dep. La Coruña,Transfer,13000000,10000000
+Q191136,James Milner,2008-08-29,2008-09,out,Aston Villa,Transfer,15000000,8750000
+Q350466,Xisco,2008-09-01,2008-09,in,Dep. La Coruña,Transfer,5680000,5000000
+Q557329,James Troisi,2008-09-01,2008-09,out,Genclerbirligi,Transfer,0,200000
+Q348813,Fraser Forster,2008-10-02,2008-09,out,Stockport,Loan,0,400000
+Q348813,Fraser Forster,2008-11-02,2008-09,in,Stockport,Return from loan,0,400000
+Q296979,Tim Krul,2008-11-21,2008-09,out,Carlisle United,Loan,0,900000
+Q529034,Ryan Taylor,2009-01-01,2008-09,in,Wigan,Transfer,300000,1500000
+Q513859,Kazenga LuaLua,2009-01-01,2008-09,in,Newcastle U18,Transfer,0,400000
+Q917958,Haris Vučkić,2009-01-01,2008-09,in,NK Domzale,Transfer,100000,200000
+Q296979,Tim Krul,2009-01-21,2008-09,in,Carlisle United,Return from loan,0,900000
+Q342904,Peter Løvenkrands,2009-01-22,2008-09,in,FC Schalke 04,Transfer,0,2300000
+Q148699,Kevin Nolan,2009-01-30,2008-09,in,Bolton,Transfer,4500000,6500000
+Q215812,Shay Given,2009-02-01,2008-09,out,Man City,Transfer,9000000,7500000
+Q113872,Charles N'Zogbia,2009-02-02,2008-09,out,Wigan,Transfer,6400000,7000000
+Q513859,Kazenga LuaLua,2009-03-26,2008-09,out,Doncaster,Loan,0,400000
+Q513859,Kazenga LuaLua,2009-05-31,2008-09,in,Doncaster,Return from loan,0,400000
+Q902611,David Edgar,2009-07-01,2009-10,out,Burnley,Transfer,350000,800000
+Q1321269,Nile Ranger,2009-07-01,2009-10,in,Newcastle U18,Transfer,0,250000
+Q128829,Michael Owen,2009-07-03,2009-10,out,Man Utd,Transfer,0,12200000
+Q207548,Obafemi Martins,2009-07-31,2009-10,out,VfL Wolfsburg,Transfer,10500000,12500000
+Q348813,Fraser Forster,2009-07-31,2009-10,out,Bristol Rovers,Loan,0,400000
+Q314643,Habib Beye,2009-08-01,2009-10,out,Aston Villa,Transfer,2900000,4600000
+Q350466,Xisco,2009-08-01,2009-10,out,Racing,Loan,0,3300000
+Q318539,Sébastien Bassong,2009-08-06,2009-10,out,Tottenham,Transfer,9300000,5200000
+Q315294,Danny Simpson,2009-08-14,2009-10,in,Man Utd,Loan,0,1100000
+Q192971,Damien Duff,2009-08-18,2009-10,out,Fulham,Transfer,4000000,5700000
+Q348813,Fraser Forster,2009-08-27,2009-10,in,Bristol Rovers,Return from loan,0,400000
+Q348813,Fraser Forster,2009-08-28,2009-10,out,Norwich,Loan,0,400000
+Q318722,Zurab Khizanishvili,2009-09-17,2009-10,in,Blackburn,Loan,0,1300000
+Q226125,Marlon Harewood,2009-09-26,2009-10,in,Aston Villa,Loan,0,2200000
+Q318722,Zurab Khizanishvili,2009-12-31,2009-10,out,Blackburn,Return from loan,0,1300000
+Q226125,Marlon Harewood,2009-12-31,2009-10,out,Aston Villa,Return from loan,0,2200000
+Q204230,Geremi,2010-01-01,2009-10,out,Ankaragücü,Transfer,0,2500000
+Q459959,Mike Williamson,2010-01-01,2009-10,in,Portsmouth,Transfer,1100000,1500000
+Q315294,Danny Simpson,2010-01-19,2009-10,out,Man Utd,Return from loan,0,1100000
+Q315294,Danny Simpson,2010-01-20,2009-10,in,Man Utd,Transfer,865000,1100000
+Q370688,Wayne Routledge,2010-01-26,2009-10,in,QPR,Transfer,2000000,1250000
+Q10668,Fitz Hall,2010-01-29,2009-10,in,QPR,Loan,0,2000000
+Q313961,Patrick van Aanholt,2010-01-29,2009-10,in,Chelsea,Loan,0,50000
+Q1058697,Leon Best,2010-02-01,2009-10,in,Coventry,Transfer,2300000,750000
+Q513859,Kazenga LuaLua,2010-02-09,2009-10,out,Brighton,Loan,0,400000
+Q313961,Patrick van Aanholt,2010-02-28,2009-10,out,Chelsea,Return from loan,0,50000
+Q348813,Fraser Forster,2010-05-31,2009-10,in,Norwich,Return from loan,0,400000
+Q513859,Kazenga LuaLua,2010-05-31,2009-10,in,Brighton,Return from loan,0,400000
+Q10668,Fitz Hall,2010-06-01,2009-10,out,QPR,Return from loan,0,2000000
+Q350466,Xisco,2010-06-30,2009-10,in,Racing,Return from loan,0,2200000
+Q295506,Nicky Butt,2010-07-01,2010-11,out,Career break,Transfer,0,2200000
+Q716175,James Perch,2010-07-01,2010-11,in,Forest,Transfer,1200000,1000000
+Q7983982,Wesley Ngo Baheng,2010-07-01,2010-11,out,Without Club,Transfer,0,50000
+Q317756,Dan Gosling,2010-07-22,2010-11,in,Everton,Transfer,0,3000000
+Q214734,Sol Campbell,2010-08-01,2010-11,in,Arsenal,Transfer,0,1500000
+Q348813,Fraser Forster,2010-08-24,2010-11,out,Celtic,Loan,0,500000
+Q1928,Hatem Ben Arfa,2010-08-27,2010-11,in,Marseille,Loan,0,7000000
+Q513859,Kazenga LuaLua,2010-08-30,2010-11,out,Brighton,Loan,0,500000
+Q4886579,Ben Tozer,2010-09-01,2010-11,out,Northampton,Loan,0,500000
+Q1928,Hatem Ben Arfa,2010-12-31,2010-11,out,Marseille,Return from loan,0,7000000
+Q1928,Hatem Ben Arfa,2011-01-01,2010-11,in,Marseille,Transfer,6000000,7000000
+Q350466,Xisco,2011-01-01,2010-11,out,Dep. La Coruña,Loan,0,2000000
+Q513859,Kazenga LuaLua,2011-01-01,2010-11,in,Brighton,Return from loan,0,500000
+Q969467,Shane Ferguson,2011-01-01,2010-11,in,Newcastle Res.,Transfer,0,0
+Q195689,Tamás Kádár,2011-01-01,2010-11,out,Huddersfield,Loan,0,500000
+Q370688,Wayne Routledge,2011-01-21,2010-11,out,QPR,Loan,0,1500000
+Q1042757,Ryan Donaldson,2011-01-24,2010-11,out,Hartlepool,Loan,0,0
+Q113916,Stephen Ireland,2011-01-31,2010-11,in,Aston Villa,Loan,0,13000000
+Q159159,Andy Carroll,2011-01-31,2010-11,out,Liverpool,Transfer,41000000,2500000
+Q195689,Tamás Kádár,2011-02-01,2010-11,in,Huddersfield,Return from loan,0,500000
+Q381488,Shefki Kuqi,2011-02-10,2010-11,in,Swansea,Transfer,0,750000
+Q1042757,Ryan Donaldson,2011-03-24,2010-11,in,Hartlepool,Return from loan,0,0
+Q4886579,Ben Tozer,2011-05-01,2010-11,in,Northampton,Return from loan,0,500000
+Q370688,Wayne Routledge,2011-05-31,2010-11,in,QPR,Return from loan,0,3000000
+Q113916,Stephen Ireland,2011-05-31,2010-11,out,Aston Villa,Return from loan,0,9000000
+Q348813,Fraser Forster,2011-05-31,2010-11,in,Celtic,Return from loan,0,2000000
+Q214734,Sol Campbell,2011-07-01,2011-12,out,Retired,Transfer,0,0
+Q148699,Kevin Nolan,2011-07-01,2011-12,out,West Ham,Transfer,3400000,8000000
+Q1910,Yohan Cabaye,2011-07-01,2011-12,in,LOSC Lille,Transfer,5000000,11000000
+Q29454,Sylvain Marveaux,2011-07-01,2011-12,in,Stade Rennais,Transfer,0,7500000
+Q296341,Demba Ba,2011-07-01,2011-12,in,West Ham,Transfer,800000,7000000
+Q93666,James Tavernier,2011-07-01,2011-12,in,Newcastle Res.,Transfer,0,0
+Q4886579,Ben Tozer,2011-07-01,2011-12,out,Northampton,Transfer,0,500000
+Q326236,Sammy Ameobi,2011-07-01,2011-12,in,Newcastle Res.,Transfer,0,0
+Q17711612,Jak Alnwick,2011-07-01,2011-12,in,Newcastle U18,Transfer,0,0
+Q513859,Kazenga LuaLua,2011-07-16,2011-12,out,Brighton,Loan,0,500000
+Q370688,Wayne Routledge,2011-08-04,2011-12,out,Swansea,Transfer,3250000,3000000
+Q298713,Gabriel Obertan,2011-08-09,2011-12,in,Man Utd,Transfer,3400000,3000000
+Q248890,José Enrique,2011-08-11,2011-12,out,Liverpool,Transfer,8000000,7500000
+Q93666,James Tavernier,2011-08-11,2011-12,out,Carlisle United,Loan,0,0
+Q348813,Fraser Forster,2011-08-17,2011-12,out,Celtic,Loan,0,2000000
+Q202329,Joey Barton,2011-08-26,2011-12,out,QPR,Transfer,0,6500000
+Q1139564,Rob Elliot,2011-08-30,2011-12,in,Charlton,Transfer,150000,300000
+Q296033,Davide Santon,2011-08-30,2011-12,in,Inter,Transfer,5650000,7500000
+Q381488,Shefki Kuqi,2011-08-31,2011-12,out,Oldham Athletic,Transfer,0,500000
+Q4566026,Ole Söderberg,2011-09-01,2011-12,out,Darlington,Loan,0,250000
+Q17711612,Jak Alnwick,2011-09-08,2011-12,out,Gateshead,Loan,0,0
+Q1042757,Ryan Donaldson,2011-09-16,2011-12,out,Tranmere,Loan,0,0
+Q4566026,Ole Söderberg,2011-10-01,2011-12,in,Darlington,Return from loan,0,250000
+Q1042757,Ryan Donaldson,2011-10-16,2011-12,in,Tranmere,Return from loan,0,0
+Q4566026,Ole Söderberg,2011-11-01,2011-12,out,Chesterfield,Loan,0,250000
+Q1321269,Nile Ranger,2011-11-01,2011-12,out,Barnsley,Loan,0,1500000
+Q93666,James Tavernier,2011-11-16,2011-12,in,Carlisle United,Return from loan,0,0
+Q93666,James Tavernier,2011-11-21,2011-12,out,Sheff Wed,Loan,0,0
+Q4566026,Ole Söderberg,2011-12-01,2011-12,in,Chesterfield,Return from loan,0,250000
+Q1321269,Nile Ranger,2011-12-01,2011-12,in,Barnsley,Return from loan,0,1500000
+Q513859,Kazenga LuaLua,2011-12-31,2011-12,in,Brighton,Return from loan,0,500000
+Q17711612,Jak Alnwick,2011-12-31,2011-12,in,Gateshead,Return from loan,0,0
+Q513859,Kazenga LuaLua,2012-01-01,2011-12,out,Brighton,Transfer,1280000,500000
+Q93666,James Tavernier,2012-01-09,2011-12,in,Sheff Wed,Return from loan,0,0
+Q309628,Papiss Cissé,2012-01-17,2011-12,in,SC Freiburg,Transfer,12000000,13500000
+Q216614,Alan Smith,2012-01-29,2011-12,out,MK Dons,Loan,0,2000000
+Q93666,James Tavernier,2012-01-31,2011-12,out,MK Dons,Loan,0,0
+Q917958,Haris Vučkić,2012-02-01,2011-12,out,Cardiff,Loan,0,250000
+Q4566026,Ole Söderberg,2012-03-01,2011-12,out,Molde FK,Transfer,0,250000
+Q917958,Haris Vučkić,2012-03-01,2011-12,in,Cardiff,Return from loan,0,750000
+Q1321269,Nile Ranger,2012-03-22,2011-12,out,Sheff Wed,Loan,0,1500000
+Q93666,James Tavernier,2012-04-05,2011-12,in,MK Dons,Return from loan,0,75000
+Q1321269,Nile Ranger,2012-05-06,2011-12,in,Sheff Wed,Return from loan,0,1500000
+Q348813,Fraser Forster,2012-05-31,2011-12,in,Celtic,Return from loan,0,2000000
+Q216614,Alan Smith,2012-06-30,2011-12,in,MK Dons,Return from loan,0,500000
+Q350466,Xisco,2012-06-30,2011-12,in,Dep. La Coruña,Return from loan,0,1000000
+Q316721,Danny Guthrie,2012-07-01,2012-13,out,Reading,Transfer,0,4000000
+Q1320256,Romain Amalfitano,2012-07-01,2012-13,in,Stade Reims,Transfer,0,1500000
+Q7150395,Paul Dummett,2012-07-01,2012-13,in,Newcastle U21,Transfer,0,0
+Q4202937,Adam Campbell,2012-07-01,2012-13,in,Newcastle U18,Transfer,0,0
+Q1058697,Leon Best,2012-07-02,2012-13,out,Blackburn,Transfer,3800000,3000000
+Q348813,Fraser Forster,2012-07-05,2012-13,out,Celtic,Transfer,2500000,2000000
+Q342904,Peter Løvenkrands,2012-07-09,2012-13,out,Birmingham,Transfer,0,1000000
+Q216614,Alan Smith,2012-07-10,2012-13,out,MK Dons,Transfer,0,500000
+Q195689,Tamás Kádár,2012-08-07,2012-13,out,Roda JC,Transfer,0,500000
+Q316923,Vurnon Anita,2012-08-16,2012-13,in,Ajax,Transfer,8500000,6000000
+Q1042757,Ryan Donaldson,2012-08-17,2012-13,out,Gateshead,Transfer,0,0
+Q7150395,Paul Dummett,2012-08-31,2012-13,out,St. Mirren,Loan,0,0
+Q1908,Mathieu Debuchy,2013-01-04,2012-13,in,LOSC Lille,Transfer,6200000,15000000
+Q296341,Demba Ba,2013-01-04,2012-13,out,Chelsea,Transfer,8500000,15000000
+Q7150395,Paul Dummett,2013-01-04,2012-13,in,St. Mirren,Return from loan,0,50000
+Q60545,Moussa Sissoko,2013-01-21,2012-13,in,Toulouse,Transfer,2000000,10000000
+Q438796,Mapou Yanga-Mbiwa,2013-01-22,2012-13,in,Montpellier,Transfer,8000000,9000000
+Q31775,Yoan Gouffran,2013-01-23,2012-13,in,G. Bordeaux,Transfer,2000000,7500000
+Q970858,Massadio Haïdara,2013-01-24,2012-13,in,AS Nancy,Transfer,2500000,2000000
+Q350466,Xisco,2013-01-31,2012-13,out,Córdoba CF,Transfer,0,1000000
+Q7150395,Paul Dummett,2013-01-31,2012-13,out,St. Mirren,Loan,0,0
+Q6396879,Kevin Mbabu,2013-01-31,2012-13,in,Servette FC,Transfer,1000000,50000
+Q326236,Sammy Ameobi,2013-02-25,2012-13,out,Middlesbrough,Loan,0,3000000
+Q969467,Shane Ferguson,2013-02-28,2012-13,out,Birmingham,Loan,0,1500000
+Q1321269,Nile Ranger,2013-03-01,2012-13,out,Without Club,Transfer,0,1000000
+Q326236,Sammy Ameobi,2013-05-31,2012-13,in,Middlesbrough,Return from loan,0,3000000
+Q7150395,Paul Dummett,2013-05-31,2012-13,in,St. Mirren,Return from loan,0,200000
+Q315294,Danny Simpson,2013-07-01,2013-14,out,QPR,Transfer,0,4000000
+Q716175,James Perch,2013-07-03,2013-14,out,Wigan,Transfer,870000,3000000
+Q93666,James Tavernier,2013-07-26,2013-14,out,Shrewsbury,Loan,0,0
+Q114859,Loïc Rémy,2013-08-05,2013-14,in,QPR,Loan,0,10000000
+Q93666,James Tavernier,2013-08-10,2013-14,in,Shrewsbury,Return from loan,0,0
+Q4202937,Adam Campbell,2013-08-15,2013-14,out,Carlisle United,Loan,0,250000
+Q4202937,Adam Campbell,2013-08-30,2013-14,in,Carlisle United,Return from loan,0,250000
+Q1320256,Romain Amalfitano,2013-09-04,2013-14,out,Dijon,Loan,0,1000000
+Q317756,Dan Gosling,2013-10-04,2013-14,out,Blackpool,Loan,0,1500000
+Q93666,James Tavernier,2013-11-28,2013-14,out,Rotherham,Loan,0,0
+Q917958,Haris Vučkić,2013-11-29,2013-14,out,Rotherham,Loan,0,1000000
+Q4202937,Adam Campbell,2014-01-01,2013-14,out,St. Mirren,Loan,0,250000
+Q16023869,Adam Armstrong,2014-01-01,2013-14,in,Newcastle U18,Transfer,0,0
+Q317756,Dan Gosling,2014-01-03,2013-14,in,Blackpool,Return from loan,0,1500000
+Q1910,Yohan Cabaye,2014-01-29,2013-14,out,Paris SG,Transfer,25000000,20000000
+Q313911,Luuk de Jong,2014-01-29,2013-14,in,Bor. M'gladbach,Loan,0,7500000
+Q17505907,Ľubomír Šatka,2014-03-25,2013-14,in,Newcastle U18,Transfer,0,0
+Q114859,Loïc Rémy,2014-05-31,2013-14,out,QPR,Return from loan,0,12000000
+Q969467,Shane Ferguson,2014-05-31,2013-14,in,Birmingham,Return from loan,0,1500000
+Q93666,James Tavernier,2014-05-31,2013-14,in,Rotherham,Return from loan,0,0
+Q917958,Haris Vučkić,2014-05-31,2013-14,in,Rotherham,Return from loan,0,1000000
+Q4202937,Adam Campbell,2014-05-31,2013-14,in,St. Mirren,Return from loan,0,250000
+Q313911,Luuk de Jong,2014-06-30,2013-14,out,Bor. M'gladbach,Return from loan,0,7500000
+Q1320256,Romain Amalfitano,2014-06-30,2013-14,in,Dijon,Return from loan,0,1000000
+Q317756,Dan Gosling,2014-07-01,2014-15,out,Bournemouth,Transfer,0,1500000
+Q349332,Siem de Jong,2014-07-01,2014-15,in,Ajax,Transfer,8700000,10000000
+Q126466,Jack Colback,2014-07-01,2014-15,in,Sunderland,Transfer,0,4500000
+Q93666,James Tavernier,2014-07-01,2014-15,out,Wigan,Transfer,100000,0
+Q1320256,Romain Amalfitano,2014-07-01,2014-15,out,Dijon,Transfer,0,1000000
+Q20127322,Freddie Woodman,2014-07-01,2014-15,in,Newcastle U18,Transfer,0,0
+Q15427728,Ayoze Pérez,2014-07-01,2014-15,in,CD Tenerife,Transfer,2000000,1000000
+Q716134,Rémy Cabella,2014-07-13,2014-15,in,Montpellier,Transfer,10000000,10000000
+Q60596,Emmanuel Rivière,2014-07-16,2014-15,in,Monaco,Transfer,6320000,5000000
+Q1908,Mathieu Debuchy,2014-07-17,2014-15,out,Arsenal,Transfer,15000000,10000000
+Q196069,Daryl Janmaat,2014-07-17,2014-15,in,Feyenoord,Transfer,6000000,5000000
+Q29454,Sylvain Marveaux,2014-07-22,2014-15,out,Guingamp,Loan,0,2500000
+Q1257196,Facundo Ferreyra,2014-08-03,2014-15,in,Shakhtar D.,Loan,0,6000000
+Q4202937,Adam Campbell,2014-08-07,2014-15,out,Fleetwood,Loan,0,250000
+Q1730695,Karl Darlow,2014-08-09,2014-15,in,Forest,Transfer,5000000,1000000
+Q1679812,Jamaal Lascelles,2014-08-09,2014-15,in,Forest,Transfer,5000000,600000
+Q1730695,Karl Darlow,2014-08-10,2014-15,out,Forest,Loan,0,1000000
+Q1679812,Jamaal Lascelles,2014-08-10,2014-15,out,Forest,Loan,0,600000
+Q313085,Shola Ameobi,2014-08-11,2014-15,out,Gaziantep BB,Transfer,0,1500000
+Q1928,Hatem Ben Arfa,2014-09-01,2014-15,out,Hull City,Loan,0,9000000
+Q438796,Mapou Yanga-Mbiwa,2014-09-01,2014-15,out,AS Roma,Loan,0,5000000
+Q4202937,Adam Campbell,2014-09-07,2014-15,in,Fleetwood,Return from loan,0,250000
+Q20127322,Freddie Woodman,2014-09-16,2014-15,out,Hartlepool,Loan,0,0
+Q20127322,Freddie Woodman,2014-10-21,2014-15,in,Hartlepool,Return from loan,0,0
+Q4202937,Adam Campbell,2014-11-21,2014-15,out,Hartlepool,Loan,0,250000
+Q4202937,Adam Campbell,2014-12-21,2014-15,in,Hartlepool,Return from loan,0,250000
+Q1928,Hatem Ben Arfa,2014-12-31,2014-15,in,Hull City,Return from loan,0,9000000
+Q1928,Hatem Ben Arfa,2015-01-05,2014-15,out,Without Club,Transfer,0,9000000
+Q4202937,Adam Campbell,2015-01-16,2014-15,out,Gateshead,Loan,0,250000
+Q438796,Mapou Yanga-Mbiwa,2015-01-26,2014-15,in,AS Roma,Return from loan,0,6000000
+Q438796,Mapou Yanga-Mbiwa,2015-01-27,2014-15,out,AS Roma,Transfer,7350000,6000000
+Q969467,Shane Ferguson,2015-02-02,2014-15,out,Rangers,Loan,0,1000000
+Q917958,Haris Vučkić,2015-02-02,2014-15,out,Rangers,Loan,0,1000000
+Q296033,Davide Santon,2015-02-02,2014-15,out,Inter,Loan,0,8000000
+Q6396879,Kevin Mbabu,2015-02-02,2014-15,out,Rangers,Loan,0,0
+Q17711612,Jak Alnwick,2015-03-13,2014-15,out,Bradford,Loan,0,250000
+Q917958,Haris Vučkić,2015-05-31,2014-15,in,Rangers,Return from loan,0,1000000
+Q1730695,Karl Darlow,2015-05-31,2014-15,in,Forest,Return from loan,0,3000000
+Q17711612,Jak Alnwick,2015-05-31,2014-15,in,Bradford,Return from loan,0,250000
+Q1679812,Jamaal Lascelles,2015-05-31,2014-15,in,Forest,Return from loan,0,3000000
+Q4202937,Adam Campbell,2015-05-31,2014-15,in,Gateshead,Return from loan,0,250000
+Q969467,Shane Ferguson,2015-06-01,2014-15,in,Rangers,Return from loan,0,1000000
+Q6396879,Kevin Mbabu,2015-06-01,2014-15,in,Rangers,Return from loan,0,0
+Q29454,Sylvain Marveaux,2015-06-30,2014-15,in,Guingamp,Return from loan,0,2000000
+Q296033,Davide Santon,2015-06-30,2014-15,in,Inter,Return from loan,0,7000000
+Q1257196,Facundo Ferreyra,2015-06-30,2014-15,out,Shakhtar D.,Return from loan,0,4000000
+Q296033,Davide Santon,2015-07-01,2015-16,out,Inter,Transfer,3700000,7000000
+Q7360535,Rolando Aarons,2015-07-01,2015-16,in,Newcastle U21,Transfer,0,1000000
+Q4202937,Adam Campbell,2015-07-06,2015-16,out,Notts County,Transfer,0,250000
+Q326236,Sammy Ameobi,2015-07-07,2015-16,out,Cardiff,Loan,0,5000000
+Q372379,Georginio Wijnaldum,2015-07-11,2015-16,in,PSV Eindhoven,Transfer,20000000,15000000
+Q84086,Aleksandar Mitrovic,2015-07-21,2015-16,in,RSC Anderlecht,Transfer,18500000,11000000
+Q529034,Ryan Taylor,2015-07-27,2015-16,out,Hull City,Transfer,0,1000000
+Q16023869,Adam Armstrong,2015-07-28,2015-16,out,Coventry,Loan,0,750000
+Q20127322,Freddie Woodman,2015-07-29,2015-16,out,Crawley Town,Loan,0,250000
+Q3196721,Chancel Mbemba,2015-07-30,2015-16,in,RSC Anderlecht,Transfer,12000000,8000000
+Q17711612,Jak Alnwick,2015-08-06,2015-16,out,Port Vale,Transfer,0,250000
+Q16239819,Ivan Toney,2015-08-06,2015-16,in,Northampton,Transfer,360000,150000
+Q969467,Shane Ferguson,2015-08-07,2015-16,out,Millwall,Loan,0,1000000
+Q716134,Rémy Cabella,2015-08-19,2015-16,out,Marseille,Loan,0,9000000
+Q27476,Florian Thauvin,2015-08-19,2015-16,in,Marseille,Transfer,18350000,12000000
+Q917958,Haris Vučkić,2015-09-01,2015-16,out,Wigan,Loan,0,1000000
+Q20127322,Freddie Woodman,2015-10-11,2015-16,in,Crawley Town,Return from loan,0,250000
+Q459959,Mike Williamson,2015-10-29,2015-16,out,Wolves,Loan,0,2500000
+Q16239819,Ivan Toney,2015-11-09,2015-16,out,Barnsley,Loan,0,500000
+Q459959,Mike Williamson,2015-12-01,2015-16,in,Wolves,Return from loan,0,2500000
+Q16239819,Ivan Toney,2015-12-23,2015-16,in,Barnsley,Return from loan,0,500000
+Q32091,Henri Saivet,2016-01-11,2015-16,in,G. Bordeaux,Transfer,6000000,2500000
+Q314627,Jonjo Shelvey,2016-01-12,2015-16,in,Swansea,Transfer,16000000,12000000
+Q969467,Shane Ferguson,2016-01-23,2015-16,in,Millwall,Return from loan,0,1000000
+Q969467,Shane Ferguson,2016-01-26,2015-16,out,Millwall,Transfer,200000,1000000
+Q59064,Andros Townsend,2016-01-27,2015-16,in,Tottenham,Transfer,15700000,8000000
+Q459959,Mike Williamson,2016-01-29,2015-16,out,Wolves,Transfer,330000,2500000
+Q17505907,Ľubomír Šatka,2016-01-29,2015-16,out,York City,Loan,0,0
+Q27476,Florian Thauvin,2016-01-31,2015-16,out,Marseille,Loan,0,14000000
+Q299244,Seydou Doumbia,2016-02-01,2015-16,in,AS Roma,Loan,0,15000000
+Q17505907,Ľubomír Šatka,2016-02-29,2015-16,in,York City,Return from loan,0,0
+Q16239819,Ivan Toney,2016-03-24,2015-16,out,Barnsley,Loan,0,500000
+Q29454,Sylvain Marveaux,2016-05-05,2015-16,out,Without Club,Transfer,0,1500000
+Q298713,Gabriel Obertan,2016-05-05,2015-16,out,Without Club,Transfer,0,1000000
+Q917958,Haris Vučkić,2016-05-31,2015-16,in,Wigan,Return from loan,0,750000
+Q326236,Sammy Ameobi,2016-05-31,2015-16,in,Cardiff,Return from loan,0,5000000
+Q16023869,Adam Armstrong,2016-05-31,2015-16,in,Coventry,Return from loan,0,1000000
+Q16239819,Ivan Toney,2016-05-31,2015-16,in,Barnsley,Return from loan,0,500000
+Q299244,Seydou Doumbia,2016-06-30,2015-16,out,AS Roma,Return from loan,0,12000000
+Q716134,Rémy Cabella,2016-06-30,2015-16,in,Marseille,Return from loan,0,8000000
+Q27476,Florian Thauvin,2016-06-30,2015-16,in,Marseille,Return from loan,0,9000000
+Q59064,Andros Townsend,2016-07-01,2016-17,out,Crystal Palace,Transfer,15600000,9000000
+Q3852031,Matt Ritchie,2016-07-01,2016-17,in,Bournemouth,Transfer,12000000,6000000
+Q6792066,Matz Sels,2016-07-01,2016-17,in,KAA Gent,Transfer,6600000,6500000
+tm196522,Dwight Gayle,2016-07-01,2016-17,in,Crystal Palace,Transfer,12000000,3000000
+Q215831,Fabricio Coloccini,2016-07-05,2016-17,out,San Lorenzo,Transfer,0,2000000
+Q716134,Rémy Cabella,2016-07-05,2016-17,out,Marseille,Transfer,8000000,8000000
+Q720908,Jesús Gámez,2016-07-08,2016-17,in,Atlético Madrid,Transfer,0,3500000
+tm165334,Stuart Findlay,2016-07-08,2016-17,in,Celtic,Transfer,0,100000
+Q309628,Papiss Cissé,2016-07-09,2016-17,out,SD Luneng,Transfer,5850000,7500000
+Q14946538,Isaac Hayden,2016-07-11,2016-17,in,Arsenal U23,Transfer,2900000,500000
+Q1362064,Grant Hanley,2016-07-21,2016-17,in,Blackburn,Transfer,6600000,2500000
+Q372379,Georginio Wijnaldum,2016-07-22,2016-17,out,Liverpool,Transfer,27500000,20000000
+Q311951,Steven Taylor,2016-08-01,2016-17,out,Portland,Transfer,0,1500000
+Q380128,Mohamed Diamé,2016-08-03,2016-17,in,Hull City,Transfer,5400000,6000000
+Q350976,Ciaran Clark,2016-08-03,2016-17,in,Aston Villa,Transfer,6000000,4500000
+Q27476,Florian Thauvin,2016-08-04,2016-17,out,Marseille,Loan,0,9000000
+Q16239819,Ivan Toney,2016-08-08,2016-17,out,Shrewsbury,Loan,0,500000
+Q349332,Siem de Jong,2016-08-22,2016-17,out,PSV Eindhoven,Loan,0,7000000
+Q196069,Daryl Janmaat,2016-08-23,2016-17,out,Watford,Transfer,8900000,7500000
+Q6396879,Kevin Mbabu,2016-08-23,2016-17,out,BSC Young Boys,Loan,0,250000
+Q32091,Henri Saivet,2016-08-24,2016-17,out,Saint-Étienne,Loan,0,5000000
+Q6381120,DeAndre Yedlin,2016-08-24,2016-17,in,Tottenham,Transfer,5900000,3000000
+Q296979,Tim Krul,2016-08-25,2016-17,out,Ajax,Loan,0,8000000
+Q2447742,Daryl Murphy,2016-08-28,2016-17,in,Ipswich,Transfer,3500000,1000000
+Q15984451,Achraf Lazaar,2016-08-28,2016-17,in,US Palermo,Transfer,2850000,2300000
+Q16023869,Adam Armstrong,2016-08-30,2016-17,out,Barnsley,Loan,0,1000000
+Q60545,Moussa Sissoko,2016-08-31,2016-17,out,Tottenham,Transfer,35000000,13000000
+Q60596,Emmanuel Rivière,2016-08-31,2016-17,out,CA Osasuna,Loan,0,5000000
+Q917958,Haris Vučkić,2016-08-31,2016-17,out,Bradford,Loan,0,750000
+Q326236,Sammy Ameobi,2016-08-31,2016-17,out,Bolton,Loan,0,5000000
+Q23883938,Daniel Barlaser,2017-01-01,2016-17,in,Newcastle U23,Transfer,0,0
+Q917958,Haris Vučkić,2017-01-02,2016-17,in,Bradford,Return from loan,0,750000
+Q326236,Sammy Ameobi,2017-01-02,2016-17,in,Bolton,Return from loan,0,3500000
+Q16239819,Ivan Toney,2017-01-05,2016-17,in,Shrewsbury,Return from loan,0,500000
+Q17505907,Ľubomír Šatka,2017-01-09,2016-17,out,Dunajska Streda,Loan,0,0
+Q20127322,Freddie Woodman,2017-01-09,2016-17,out,Kilmarnock FC,Loan,0,250000
+Q16239819,Ivan Toney,2017-01-12,2016-17,out,Scunthorpe Utd.,Loan,0,500000
+Q296979,Tim Krul,2017-01-30,2016-17,in,Ajax,Return from loan,0,6500000
+Q296979,Tim Krul,2017-01-31,2016-17,out,AZ Alkmaar,Loan,0,6500000
+Q20127322,Freddie Woodman,2017-05-31,2016-17,in,Kilmarnock FC,Return from loan,0,250000
+Q16023869,Adam Armstrong,2017-05-31,2016-17,in,Barnsley,Return from loan,0,1500000
+Q16239819,Ivan Toney,2017-05-31,2016-17,in,Scunthorpe Utd.,Return from loan,0,500000
+Q296979,Tim Krul,2017-06-30,2016-17,in,AZ Alkmaar,Return from loan,0,4000000
+Q349332,Siem de Jong,2017-06-30,2016-17,in,PSV Eindhoven,Return from loan,0,5500000
+Q32091,Henri Saivet,2017-06-30,2016-17,in,Saint-Étienne,Return from loan,0,5000000
+Q60596,Emmanuel Rivière,2017-06-30,2016-17,in,CA Osasuna,Return from loan,0,1500000
+Q17505907,Ľubomír Šatka,2017-06-30,2016-17,in,Dunajska Streda,Return from loan,0,250000
+Q6396879,Kevin Mbabu,2017-06-30,2016-17,in,BSC Young Boys,Return from loan,0,750000
+Q27476,Florian Thauvin,2017-06-30,2016-17,in,Marseille,Return from loan,0,18000000
+Q917958,Haris Vučkić,2017-07-01,2017-18,out,Twente FC,Transfer,0,500000
+Q6792066,Matz Sels,2017-07-01,2017-18,out,RSC Anderlecht,Loan,0,5000000
+Q17505907,Ľubomír Šatka,2017-07-01,2017-18,out,Dunajska Streda,Transfer,0,250000
+Q6396879,Kevin Mbabu,2017-07-01,2017-18,out,BSC Young Boys,Transfer,120000,750000
+Q27476,Florian Thauvin,2017-07-01,2017-18,out,Marseille,Transfer,11000000,18000000
+tm127108,Florian Lejeune,2017-07-04,2017-18,in,SD Eibar,Transfer,10000000,5000000
+Q316923,Vurnon Anita,2017-07-06,2017-18,out,Leeds,Transfer,0,4000000
+Q326236,Sammy Ameobi,2017-07-14,2017-18,out,Bolton,Transfer,0,2500000
+Q31775,Yoan Gouffran,2017-07-17,2017-18,out,Göztepe,Transfer,0,3500000
+Q16023869,Adam Armstrong,2017-07-17,2017-18,out,Bolton,Loan,0,1500000
+Q15622117,Jacob Murphy,2017-07-19,2017-18,in,Norwich,Transfer,11300000,1000000
+Q2447742,Daryl Murphy,2017-07-21,2017-18,out,Forest,Transfer,2300000,1500000
+Q3163157,Javier Manquillo,2017-07-21,2017-18,in,Atlético Madrid,Transfer,5000000,4000000
+Q17612631,Mikel Merino,2017-07-28,2017-18,in,Bor. Dortmund,Loan,0,2500000
+Q16239819,Ivan Toney,2017-08-02,2017-18,out,Wigan,Loan,0,500000
+Q134729,Joselu,2017-08-16,2017-18,in,Stoke City,Transfer,5500000,3500000
+Q60596,Emmanuel Rivière,2017-08-25,2017-18,out,FC Metz,Transfer,1100000,1500000
+tm165334,Stuart Findlay,2017-08-25,2017-18,out,Kilmarnock FC,Loan,0,100000
+Q349332,Siem de Jong,2017-08-28,2017-18,out,Ajax,Transfer,2300000,5500000
+Q1362064,Grant Hanley,2017-08-30,2017-18,out,Norwich,Transfer,3800000,4500000
+Q296979,Tim Krul,2017-08-31,2017-18,out,Brighton,Loan,0,4000000
+Q15984451,Achraf Lazaar,2017-08-31,2017-18,out,Benevento,Loan,0,2500000
+Q296979,Tim Krul,2017-09-19,2017-18,in,Brighton,Return from loan,0,4000000
+Q296979,Tim Krul,2017-09-20,2017-18,out,Brighton,Transfer,0,4000000
+Q16023869,Adam Armstrong,2018-01-01,2017-18,in,Bolton,Return from loan,0,1500000
+Q16023869,Adam Armstrong,2018-01-09,2017-18,out,Blackburn,Loan,0,1500000
+Q16239819,Ivan Toney,2018-01-10,2017-18,in,Wigan,Return from loan,0,500000
+Q16239819,Ivan Toney,2018-01-11,2017-18,out,Scunthorpe Utd.,Loan,0,500000
+Q23883938,Daniel Barlaser,2018-01-19,2017-18,out,Crewe Alexandra,Loan,0,0
+Q14755604,Kenedy,2018-01-23,2017-18,in,Chelsea,Loan,0,7000000
+Q84086,Aleksandar Mitrovic,2018-01-31,2017-18,out,Fulham,Loan,0,8000000
+Q32091,Henri Saivet,2018-01-31,2017-18,out,Sivasspor,Loan,0,5000000
+Q126466,Jack Colback,2018-01-31,2017-18,out,Forest,Loan,0,3500000
+Q510401,Martin Dúbravka,2018-01-31,2017-18,in,Sparta Prague,Loan,0,900000
+Q1347269,Islam Slimani,2018-01-31,2017-18,in,Leicester,Loan,0,22000000
+Q20127322,Freddie Woodman,2018-01-31,2017-18,out,Aberdeen FC,Loan,0,500000
+Q7360535,Rolando Aarons,2018-01-31,2017-18,out,Hellas Verona,Loan,0,750000
+Q23883938,Daniel Barlaser,2018-04-11,2017-18,in,Crewe Alexandra,Return from loan,0,0
+tm165334,Stuart Findlay,2018-05-14,2017-18,in,Kilmarnock FC,Return from loan,0,250000
+Q20127322,Freddie Woodman,2018-05-14,2017-18,in,Aberdeen FC,Return from loan,0,500000
+Q84086,Aleksandar Mitrovic,2018-05-31,2017-18,in,Fulham,Return from loan,0,8000000
+Q126466,Jack Colback,2018-05-31,2017-18,in,Forest,Return from loan,0,3500000
+Q1347269,Islam Slimani,2018-05-31,2017-18,out,Leicester,Return from loan,0,18000000
+Q16023869,Adam Armstrong,2018-05-31,2017-18,in,Blackburn,Return from loan,0,1500000
+Q16239819,Ivan Toney,2018-05-31,2017-18,in,Scunthorpe Utd.,Return from loan,0,500000
+Q32091,Henri Saivet,2018-06-30,2017-18,in,Sivasspor,Return from loan,0,2000000
+Q510401,Martin Dúbravka,2018-06-30,2017-18,out,Sparta Prague,Return from loan,0,4000000
+Q6792066,Matz Sels,2018-06-30,2017-18,in,RSC Anderlecht,Return from loan,0,4500000
+Q15984451,Achraf Lazaar,2018-06-30,2017-18,in,Benevento,Return from loan,0,1000000
+Q7360535,Rolando Aarons,2018-06-30,2017-18,in,Hellas Verona,Return from loan,0,700000
+Q17612631,Mikel Merino,2018-06-30,2017-18,out,Bor. Dortmund,Return from loan,0,10000000
+Q720908,Jesús Gámez,2018-07-01,2018-19,out,Retired,Transfer,0,2000000
+Q510401,Martin Dúbravka,2018-07-01,2018-19,in,Sparta Prague,Transfer,4000000,4000000
+Q313083,Ki Sung-yueng,2018-07-01,2018-19,in,Swansea,Transfer,0,7000000
+Q970858,Massadio Haïdara,2018-07-01,2018-19,out,Lens,Transfer,0,1500000
+Q17612631,Mikel Merino,2018-07-01,2018-19,in,Bor. Dortmund,Transfer,7000000,10000000
+tm165334,Stuart Findlay,2018-07-04,2018-19,out,Kilmarnock FC,Transfer,0,250000
+Q17612631,Mikel Merino,2018-07-12,2018-19,out,Real Sociedad,Transfer,12000000,12000000
+Q126466,Jack Colback,2018-07-20,2018-19,out,Forest,Loan,0,3500000
+Q3196721,Chancel Mbemba,2018-07-23,2018-19,out,FC Porto,Transfer,4660000,6000000
+Q6792066,Matz Sels,2018-07-26,2018-19,out,R. Strasbourg,Transfer,4000000,4500000
+Q673691,Fabian Schär,2018-07-26,2018-19,in,Dep. La Coruña,Transfer,4000000,3000000
+Q84086,Aleksandar Mitrovic,2018-07-30,2018-19,out,Fulham,Transfer,24700000,15000000
+Q15401668,Yoshinori Muto,2018-08-02,2018-19,in,1.FSV Mainz 05,Transfer,10700000,6000000
+Q357613,Salomón Rondón,2018-08-06,2018-19,in,West Brom,Loan,0,13000000
+tm196522,Dwight Gayle,2018-08-06,2018-19,out,West Brom,Loan,0,10000000
+Q16023869,Adam Armstrong,2018-08-06,2018-19,out,Blackburn,Transfer,1900000,1500000
+Q713501,Federico Fernández,2018-08-09,2018-19,in,Swansea,Transfer,6700000,8000000
+Q16239819,Ivan Toney,2018-08-09,2018-19,out,Peterborough,Transfer,390000,500000
+Q32091,Henri Saivet,2018-08-16,2018-19,out,Bursaspor,Loan,0,2000000
+Q23883938,Daniel Barlaser,2018-08-31,2018-19,out,Accrington,Loan,0,0
+Q7360535,Rolando Aarons,2018-09-07,2018-19,out,Slovan Liberec,Loan,0,700000
+Q7360535,Rolando Aarons,2018-12-31,2018-19,in,Slovan Liberec,Return from loan,0,500000
+Q28542599,Sean Longstaff,2019-01-01,2018-19,in,Newcastle U23,Transfer,0,150000
+Q15984451,Achraf Lazaar,2019-01-31,2018-19,out,Sheff Wed,Loan,0,1000000
+Q15622117,Jacob Murphy,2019-01-31,2018-19,out,West Brom,Loan,0,7000000
+tm241889,Antonio Barreca,2019-01-31,2018-19,in,Monaco,Loan,0,7000000
+Q7360535,Rolando Aarons,2019-01-31,2018-19,out,Sheff Wed,Loan,0,500000
+Q16145667,Miguel Almirón,2019-01-31,2018-19,in,Atlanta,Transfer,24000000,15000000
+Q126466,Jack Colback,2019-05-31,2018-19,in,Forest,Return from loan,0,3000000
+Q357613,Salomón Rondón,2019-05-31,2018-19,out,West Brom,Return from loan,0,15000000
+Q15984451,Achraf Lazaar,2019-05-31,2018-19,in,Sheff Wed,Return from loan,0,1000000
+tm196522,Dwight Gayle,2019-05-31,2018-19,in,West Brom,Return from loan,0,12000000
+Q15622117,Jacob Murphy,2019-05-31,2018-19,in,West Brom,Return from loan,0,7000000
+Q23883938,Daniel Barlaser,2019-05-31,2018-19,in,Accrington,Return from loan,0,0
+Q7360535,Rolando Aarons,2019-05-31,2018-19,in,Sheff Wed,Return from loan,0,500000
+Q14755604,Kenedy,2019-05-31,2018-19,out,Chelsea,Return from loan,0,10000000
+Q32091,Henri Saivet,2019-06-30,2018-19,in,Bursaspor,Return from loan,0,1000000
+tm241889,Antonio Barreca,2019-06-30,2018-19,out,Monaco,Return from loan,0,7000000
+Q66311593,Matty Longstaff,2019-07-01,2019-20,in,Newcastle U23,Transfer,0,0
+Q23883938,Daniel Barlaser,2019-07-03,2019-20,out,Rotherham,Loan,0,0
+Q15427728,Ayoze Pérez,2019-07-04,2019-20,out,Leicester,Transfer,33400000,20000000
+Q380128,Mohamed Diamé,2019-07-11,2019-20,out,Al-Ahli SC,Transfer,0,5000000
+Q134729,Joselu,2019-07-15,2019-20,out,Alavés,Transfer,2240000,4000000
+Q20047360,Joelinton,2019-07-23,2019-20,in,TSG Hoffenheim,Transfer,43500000,35000000
+Q20127322,Freddie Woodman,2019-08-01,2019-20,out,Swansea,Loan,0,500000
+Q296194,Jetro Willems,2019-08-02,2019-20,in,E. Frankfurt,Loan,0,5000000
+Q15044053,Allan Saint-Maximin,2019-08-02,2019-20,in,OGC Nice,Transfer,18000000,25000000
+Q159159,Andy Carroll,2019-08-08,2019-20,in,West Ham,Transfer,0,8000000
+Q5371332,Emil Krafth,2019-08-08,2019-20,in,Amiens SC,Transfer,5400000,2500000
+Q15622117,Jacob Murphy,2019-08-08,2019-20,out,Sheff Wed,Loan,0,6000000
+Q15984451,Achraf Lazaar,2019-09-02,2019-20,out,Cosenza,Loan,0,1000000
+Q7360535,Rolando Aarons,2019-09-02,2019-20,out,Wycombe,Loan,0,500000
+Q7360535,Rolando Aarons,2020-01-13,2019-20,in,Wycombe,Return from loan,0,500000
+Q15410320,Nabil Bentaleb,2020-01-21,2019-20,in,FC Schalke 04,Loan,0,5000000
+Q1450945,Valentino Lazaro,2020-01-24,2019-20,in,Inter,Loan,0,19000000
+Q83498,Danny Rose,2020-01-30,2019-20,in,Tottenham,Loan,0,20000000
+Q313083,Ki Sung-yueng,2020-01-31,2019-20,out,RCD Mallorca,Transfer,0,4500000
+Q7360535,Rolando Aarons,2020-01-31,2019-20,out,Motherwell FC,Loan,0,500000
+Q23883938,Daniel Barlaser,2020-05-31,2019-20,in,Rotherham,Return from loan,0,0
+Q7360535,Rolando Aarons,2020-05-31,2019-20,in,Motherwell FC,Return from loan,0,400000
+Q296194,Jetro Willems,2020-06-30,2019-20,out,E. Frankfurt,Return from loan,0,5500000
+Q1139564,Rob Elliot,2020-07-01,2020-21,out,Without Club,Transfer,0,600000
+Q6767750,Mark Gillespie,2020-07-03,2020-21,in,Motherwell FC,Transfer,0,400000
+Q83498,Danny Rose,2020-07-31,2019-20,out,Tottenham,Return from loan,0,16000000
+Q1450945,Valentino Lazaro,2020-07-31,2019-20,out,Inter,Return from loan,0,15000000
+Q15622117,Jacob Murphy,2020-07-31,2019-20,in,Sheff Wed,Return from loan,0,3500000
+Q20127322,Freddie Woodman,2020-07-31,2019-20,in,Swansea,Return from loan,0,3200000
+Q15410320,Nabil Bentaleb,2020-07-31,2019-20,out,FC Schalke 04,Return from loan,0,4000000
+Q126466,Jack Colback,2020-08-11,2020-21,out,Forest,Transfer,0,1600000
+Q20127322,Freddie Woodman,2020-08-16,2020-21,out,Swansea,Loan,0,3200000
+Q390793,Jeff Hendrick,2020-08-24,2020-21,in,Burnley,Transfer,0,9000000
+Q15984451,Achraf Lazaar,2020-08-31,2019-20,in,Cosenza,Return from loan,0,350000
+Q5022998,Callum Wilson,2020-09-07,2020-21,in,Bournemouth,Transfer,22250000,20000000
+Q44527,Ryan Fraser,2020-09-07,2020-21,in,Bournemouth,Transfer,0,17500000
+Q46996227,Jamal Lewis,2020-09-08,2020-21,in,Norwich,Transfer,16500000,11000000
+tm127108,Florian Lejeune,2020-09-11,2020-21,out,Alavés,Loan,0,4800000
+Q15401668,Yoshinori Muto,2020-09-16,2020-21,out,SD Eibar,Loan,0,5500000
+Q23883938,Daniel Barlaser,2020-10-02,2020-21,out,Rotherham,Transfer,780000,0
+Q7360535,Rolando Aarons,2021-01-07,2020-21,out,Huddersfield,Transfer,0,400000
+Q6381120,DeAndre Yedlin,2021-02-01,2020-21,out,Galatasaray,Transfer,0,5000000
+Q40471152,Joe Willock,2021-02-01,2020-21,in,Arsenal,Loan,0,16000000
+Q15984451,Achraf Lazaar,2021-02-11,2020-21,out,Watford,Transfer,0,350000
+Q20127322,Freddie Woodman,2021-05-31,2020-21,in,Swansea,Return from loan,0,9000000
+Q40471152,Joe Willock,2021-05-31,2020-21,out,Arsenal,Return from loan,0,16000000
+tm127108,Florian Lejeune,2021-06-30,2020-21,in,Alavés,Return from loan,0,4500000
+Q15401668,Yoshinori Muto,2021-06-30,2020-21,in,SD Eibar,Return from loan,0,2500000
+Q159159,Andy Carroll,2021-07-01,2021-22,out,Without Club,Transfer,0,1500000
+Q32091,Henri Saivet,2021-07-01,2021-22,out,Without Club,Transfer,0,800000
+tm127108,Florian Lejeune,2021-07-22,2021-22,out,Alavés,Transfer,0,4500000
+Q15401668,Yoshinori Muto,2021-08-07,2021-22,out,Vissel Kobe,Transfer,0,2500000
+Q40471152,Joe Willock,2021-08-13,2021-22,in,Arsenal,Transfer,29400000,16000000
+Q66311593,Matty Longstaff,2021-08-27,2021-22,out,Aberdeen FC,Loan,0,5000000
+Q66311593,Matty Longstaff,2021-12-31,2021-22,in,Aberdeen FC,Return from loan,0,2500000
+Q1083432,Kieran Trippier,2022-01-07,2021-22,in,Atlético Madrid,Transfer,14000000,18000000
+Q74548,Chris Wood,2022-01-13,2021-22,in,Burnley,Transfer,30000000,6000000
+Q58323172,Bruno Guimarães,2022-01-30,2021-22,in,Olympique Lyon,Transfer,42100000,30000000
+Q5213217,Dan Burn,2022-01-31,2021-22,in,Brighton,Transfer,15000000,3500000
+Q390793,Jeff Hendrick,2022-01-31,2021-22,out,QPR,Loan,0,7000000
+Q20127322,Freddie Woodman,2022-01-31,2021-22,out,Bournemouth,Loan,0,10000000
+Q18128628,Matt Targett,2022-01-31,2021-22,in,Aston Villa,Loan,0,17000000
+Q66311593,Matty Longstaff,2022-01-31,2021-22,out,Mansfield Town,Loan,0,2500000
+Q390793,Jeff Hendrick,2022-05-31,2021-22,in,QPR,Return from loan,0,5000000
+Q20127322,Freddie Woodman,2022-05-31,2021-22,in,Bournemouth,Return from loan,0,9000000
+Q18128628,Matt Targett,2022-05-31,2021-22,out,Aston Villa,Return from loan,0,17000000
+Q66311593,Matty Longstaff,2022-05-31,2021-22,in,Mansfield Town,Return from loan,0,2500000
+Q15999945,Nick Pope,2022-07-01,2022-23,in,Burnley,Transfer,11500000,15000000
+Q14946538,Isaac Hayden,2022-07-01,2022-23,out,Norwich,Loan,0,8000000
+Q20127322,Freddie Woodman,2022-07-01,2022-23,out,Preston,Transfer,0,9000000
+Q18128628,Matt Targett,2022-07-01,2022-23,in,Aston Villa,Transfer,17500000,17000000
+Q56183905,Sven Norman Botman,2022-07-01,2022-23,in,LOSC Lille,Transfer,37000000,30000000
+tm484389,Kell Watts,2022-07-01,2022-23,in,Newcastle U21,Transfer,0,0
+Q104762954,Elliot Anderson,2022-07-01,2022-23,in,Newcastle U21,Transfer,0,200000
+Q390793,Jeff Hendrick,2022-07-12,2022-23,out,Reading,Loan,0,5000000
+Q350976,Ciaran Clark,2022-07-13,2022-23,out,Sheff Utd,Loan,0,1800000
+tm196522,Dwight Gayle,2022-07-22,2022-23,out,Stoke City,Transfer,0,1500000
+Q23759917,Alexander Isak,2022-08-26,2022-23,in,Real Sociedad,Transfer,77500000,30000000
+Q510401,Martin Dúbravka,2022-09-01,2022-23,out,Man Utd,Loan,0,4000000
+Q713501,Federico Fernández,2022-09-01,2022-23,out,Elche CF,Transfer,0,1500000
+Q66311593,Matty Longstaff,2022-09-01,2022-23,out,Colchester Utd.,Loan,0,1800000
+tm484389,Kell Watts,2022-09-01,2022-23,out,Peterborough,Loan,0,0
+Q339252,Loris Karius,2022-09-12,2022-23,in,Without Club,Transfer,0,1500000
+Q510401,Martin Dúbravka,2023-01-01,2022-23,in,Man Utd,Return from loan,0,4000000
+Q66311593,Matty Longstaff,2023-01-01,2022-23,in,Colchester Utd.,Return from loan,0,1800000
+Q74548,Chris Wood,2023-01-20,2022-23,out,Forest,Loan,0,10000000
+Q45179405,Anthony Gordon,2023-01-29,2022-23,in,Everton,Transfer,45600000,40000000
+Q314627,Jonjo Shelvey,2023-01-31,2022-23,out,Forest,Transfer,6500000,7000000
+Q1730695,Karl Darlow,2023-01-31,2022-23,out,Hull City,Loan,0,1800000
+tm559130,Harrison Ashby,2023-01-31,2022-23,in,West Ham U21,Transfer,3400000,300000
+Q350976,Ciaran Clark,2023-05-31,2022-23,in,Sheff Utd,Return from loan,0,700000
+Q1730695,Karl Darlow,2023-05-31,2022-23,in,Hull City,Return from loan,0,1200000
+Q390793,Jeff Hendrick,2023-05-31,2022-23,in,Reading,Return from loan,0,2500000
+tm484389,Kell Watts,2023-05-31,2022-23,in,Peterborough,Return from loan,0,200000
+Q74548,Chris Wood,2023-06-30,2022-23,in,Forest,Return from loan,0,8000000
+Q14946538,Isaac Hayden,2023-06-30,2022-23,in,Norwich,Return from loan,0,3500000
+Q350976,Ciaran Clark,2023-07-01,2023-24,out,Without Club,Transfer,0,600000
+Q74548,Chris Wood,2023-07-01,2023-24,out,Forest,Transfer,17000000,8000000
+Q66311593,Matty Longstaff,2023-07-01,2023-24,out,Without Club,Transfer,0,1000000
+tm614811,Joe White,2023-07-01,2023-24,in,Newcastle U21,Transfer,0,250000
+Q118780753,Lewis Miley,2023-07-01,2023-24,in,Newcastle U21,Transfer,0,0
+Q115399505,Yankuba Minteh,2023-07-01,2023-24,in,Odense BK,Transfer,8000000,2000000
+Q115399505,Yankuba Minteh,2023-07-02,2023-24,out,Feyenoord,Loan,0,2000000
+Q43402334,Sandro Tonali,2023-07-03,2023-24,in,AC Milan,Transfer,58900000,50000000
+Q27974879,Harvey Barnes,2023-07-23,2023-24,in,Leicester,Transfer,44000000,35000000
+Q46996227,Jamal Lewis,2023-07-27,2023-24,out,Watford,Loan,0,6000000
+tm484389,Kell Watts,2023-07-27,2023-24,out,Wigan,Loan,0,300000
+Q1730695,Karl Darlow,2023-07-29,2023-24,out,Leeds,Transfer,400000,1000000
+Q15044053,Allan Saint-Maximin,2023-07-30,2023-24,out,Al-Ahli,Transfer,27200000,32000000
+tm559130,Harrison Ashby,2023-08-04,2023-24,out,Swansea,Loan,0,1000000
+Q107930811,Tino Livramento,2023-08-08,2023-24,in,Southampton,Transfer,37200000,25000000
+Q110487162,Lewis Hall,2023-08-22,2023-24,in,Chelsea,Loan,0,10000000
+Q44527,Ryan Fraser,2023-08-25,2023-24,out,Southampton,Loan,0,6000000
+tm614811,Joe White,2023-08-31,2023-24,out,Crewe Alexandra,Loan,0,250000
+Q390793,Jeff Hendrick,2023-09-01,2023-24,out,Sheff Wed,Loan,0,1500000
+Q14946538,Isaac Hayden,2023-09-05,2023-24,out,Standard Liège,Loan,0,3500000
+Q14946538,Isaac Hayden,2024-01-11,2023-24,in,Standard Liège,Return from loan,0,3000000
+tm614811,Joe White,2024-01-14,2023-24,in,Crewe Alexandra,Return from loan,0,300000
+Q3163157,Javier Manquillo,2024-01-21,2023-24,out,Celta de Vigo,Transfer,0,2000000
+Q14946538,Isaac Hayden,2024-02-01,2023-24,out,QPR,Loan,0,3000000
+Q44527,Ryan Fraser,2024-05-31,2023-24,in,Southampton,Return from loan,0,3000000
+Q390793,Jeff Hendrick,2024-05-31,2023-24,in,Sheff Wed,Return from loan,0,500000
+Q46996227,Jamal Lewis,2024-05-31,2023-24,in,Watford,Return from loan,0,3500000
+tm484389,Kell Watts,2024-05-31,2023-24,in,Wigan,Return from loan,0,250000
+tm559130,Harrison Ashby,2024-05-31,2023-24,in,Swansea,Return from loan,0,1200000
+Q14946538,Isaac Hayden,2024-06-30,2023-24,in,QPR,Return from loan,0,1800000
+Q110487162,Lewis Hall,2024-06-30,2023-24,out,Chelsea,Return from loan,0,18000000
+Q115399505,Yankuba Minteh,2024-06-30,2023-24,in,Feyenoord,Return from loan,0,16000000
+Q247312,John Ruddy,2024-07-01,2024-25,in,Birmingham,Transfer,0,200000
+Q339252,Loris Karius,2024-07-01,2024-25,out,Without Club,Transfer,0,1000000
+Q91531,Odysseas Vlachodimos,2024-07-01,2024-25,in,Forest,Transfer,23600000,7000000
+Q390793,Jeff Hendrick,2024-07-01,2024-25,out,Without Club,Transfer,0,500000
+Q7150395,Paul Dummett,2024-07-01,2024-25,out,Without Club,Transfer,0,900000
+Q35851317,Lloyd Kelly,2024-07-01,2024-25,in,Bournemouth,Transfer,0,18000000
+tm484389,Kell Watts,2024-07-01,2024-25,out,Cambridge Utd.,Transfer,0,250000
+Q104762954,Elliot Anderson,2024-07-01,2024-25,out,Forest,Transfer,41200000,15000000
+Q110487162,Lewis Hall,2024-07-01,2024-25,in,Chelsea,Transfer,33000000,18000000
+Q120868357,Alex Murphy,2024-07-01,2024-25,in,Newcastle U21,Transfer,0,250000
+Q115399505,Yankuba Minteh,2024-07-01,2024-25,out,Brighton,Transfer,35000000,16000000
+Q3852031,Matt Ritchie,2024-08-06,2024-25,out,Portsmouth,Transfer,0,1000000
+Q111464601,William Osula,2024-08-08,2024-25,in,Sheff Utd,Transfer,11600000,3000000
+Q44527,Ryan Fraser,2024-08-30,2024-25,out,Southampton,Transfer,0,3000000
+tm559130,Harrison Ashby,2024-08-30,2024-25,out,QPR,Loan,0,1200000
+tm614811,Joe White,2024-08-30,2024-25,out,MK Dons,Loan,0,300000
+Q46996227,Jamal Lewis,2024-09-02,2024-25,out,São Paulo,Loan,0,3500000
+Q46996227,Jamal Lewis,2024-12-31,2024-25,in,São Paulo,Return from loan,0,3000000
+Q14946538,Isaac Hayden,2025-01-10,2024-25,out,Portsmouth,Loan,0,1500000
+Q120868357,Alex Murphy,2025-01-20,2024-25,out,Bolton,Loan,0,250000
+Q16145667,Miguel Almirón,2025-01-31,2024-25,out,Atlanta,Transfer,9550000,16000000
+Q35851317,Lloyd Kelly,2025-02-03,2024-25,out,Juventus,Loan,0,18000000
+tm614811,Joe White,2025-05-31,2024-25,in,MK Dons,Return from loan,0,275000
+Q120868357,Alex Murphy,2025-05-31,2024-25,in,Bolton,Return from loan,0,250000
+Q14946538,Isaac Hayden,2025-06-30,2024-25,in,Portsmouth,Return from loan,0,700000
+Q35851317,Lloyd Kelly,2025-06-30,2024-25,in,Juventus,Return from loan,0,16000000
+tm559130,Harrison Ashby,2025-06-30,2024-25,in,QPR,Return from loan,0,1400000
+Q46996227,Jamal Lewis,2025-07-01,2025-26,out,Without Club,Transfer,0,2500000
+Q35851317,Lloyd Kelly,2025-07-01,2025-26,out,Juventus,Transfer,17200000,16000000
+Q129257493,Antonio José Cordero Campillo,2025-07-01,2025-26,in,Málaga CF,Transfer,0,2000000
+Q106805131,Anthony Elanga,2025-07-11,2025-26,in,Forest,Transfer,61400000,42000000
+Q28542599,Sean Longstaff,2025-07-18,2025-26,out,Leeds,Transfer,13800000,20000000
+tm614811,Joe White,2025-07-29,2025-26,out,Leyton Orient,Loan,0,275000
+Q129257493,Antonio José Cordero Campillo,2025-08-01,2025-26,out,KVC Westerlo,Loan,0,2000000
+Q5022998,Callum Wilson,2025-08-02,2025-26,out,West Ham,Transfer,0,8000000
+Q27967807,Aaron Ramsdale,2025-08-02,2025-26,in,Southampton,Loan,0,16000000
+Q510401,Martin Dúbravka,2025-08-07,2025-26,out,Burnley,Transfer,0,1000000
+Q91531,Odysseas Vlachodimos,2025-08-12,2025-26,out,Sevilla FC,Loan,0,5000000
+Q87268125,Malick Thiaw,2025-08-12,2025-26,in,AC Milan,Transfer,35000000,18000000
+Q63228677,Jacob Ramsey,2025-08-17,2025-26,in,Aston Villa,Transfer,45150000,32000000
+Q14946538,Isaac Hayden,2025-08-25,2025-26,out,QPR,Transfer,0,700000
+Q18128628,Matt Targett,2025-08-27,2025-26,out,Middlesbrough,Loan,0,5000000
+Q84158344,Nick Woltemade,2025-08-30,2025-26,in,VfB Stuttgart,Transfer,75000000,30000000
+Q23759917,Alexander Isak,2025-09-01,2025-26,out,Liverpool,Transfer,145000000,120000000
+Q28101965,Yoane Wissa,2025-09-01,2025-26,in,Brentford,Transfer,57700000,32000000
+Q18128628,Matt Targett,2026-05-31,2025-26,in,Middlesbrough,Return from loan,0,5000000
+tm614811,Joe White,2026-05-31,2025-26,in,Leyton Orient,Return from loan,0,275000
+Q91531,Odysseas Vlachodimos,2026-06-30,2025-26,in,Sevilla FC,Return from loan,0,5000000
+Q27967807,Aaron Ramsdale,2026-06-30,2025-26,out,Southampton,Return from loan,0,16000000
+Q129257493,Antonio José Cordero Campillo,2026-06-30,2025-26,in,KVC Westerlo,Return from loan,0,2000000

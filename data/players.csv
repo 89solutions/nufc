@@ -1,277 +1,1019 @@
-player_id,name,date_of_birth,birth_place,birth_country,citizenship,position,foot,height_cm,first_season,last_season,recorded_appearances,recorded_goals
-3580,Aaron Hughes,1979-11-08,Cookstown,Northern Ireland,Northern Ireland,Defender - Centre-Back,right,183,1996-97,2004-05,278,7
-427568,Aaron Ramsdale,1998-05-14,Stoke-on-Trent,England,England,Goalkeeper,right,190,2025-26,2025-26,0,0
-6107,Abdoulaye Faye,1978-02-26,Rufisque,Senegal,Senegal  France,Defender - Centre-Back,right,187,2006-07,2007-08,24,1
-139173,Achraf Lazaar,1992-01-22,Casablanca,Morocco,Morocco  Italy,Midfield - Left Midfield,left,184,2016-17,2017-18,10,0
-250426,Adam Armstrong,1997-02-10,West Denton,England,England,Attack - Centre-Forward,right,173,2013-14,2016-17,21,0
-204354,Adam Campbell,1995-01-01,North Shields,England,England,Attack - Left Winger,right,169,2012-13,2014-15,5,0
-1019169,Adam Harrison,2006-10-20,,,England,Goalkeeper,,,2023-24,2023-24,0,0
-1019170,Aidan Harris,2006-12-16,Sunderland,England,England,Goalkeeper,left,,2023-24,2023-24,0,0
-3768,Alan Smith,1980-10-28,Rothwell,England,England,Midfield - Central Midfield,,,2007-08,2011-12,94,0
-3485,Alan Thompson,1973-12-22,Newcastle upon Tyne,England,England,Midfield - Left Midfield,left,183,1991-92,1992-93,17,0
-7506,Albert Luque,1978-03-11,Terrassa,Spain,Spain,Attack - Left Winger,left,183,2005-06,2006-07,34,3
-51152,Aleksandar Mitrović,1994-09-16,Smederevo,Serbia,Serbia,Attack - Centre-Forward,right,189,2015-16,2017-18,72,17
-900601,Alex Murphy,2004-06-25,"Annaghdown, Galway",Ireland,Ireland,Defender - Left-Back,left,188,2023-24,2024-25,2,0
-349066,Alexander Isak,1999-09-21,Solna,Sweden,Sweden  Eritrea,Attack - Centre-Forward,right,192,2022-23,2024-25,109,62
-272642,Allan Saint-Maximin,1997-03-12,Châtenay-Malabry,France,France  Haiti,Attack - Left Winger,right,173,2019-20,2022-23,124,13
-533086,Amadou Diallo,2003-02-15,Canning Town,England,England  Guinea,Attack - Left Winger,right,166,2023-24,2023-24,1,0
-5428,Amdy Faye,1977-03-12,Dakar,Senegal,Senegal  France,Midfield - Defensive Midfield,right,184,2004-05,2005-06,45,0
-61842,Andros Townsend,1991-07-16,London,England,England,Attack - Right Winger,left,181,2015-16,2015-16,13,4
-48066,Andy Carroll,1989-01-06,Gateshead,England,England,Attack - Centre-Forward,left,194,2006-07,2020-21,134,34
-3238,Andy Cole,1971-10-15,Nottingham,England,England  Jamaica,Attack - Centre-Forward,right,175,1992-93,1994-95,84,68
-3579,Andy Griffin,1979-03-17,Manchester,England,England,Defender - Right-Back,right,173,1997-98,2003-04,104,3
-583189,Anthony Elanga,2002-04-27,Hyllie,Sweden,Sweden  Cameroon,Attack - Right Winger,right,178,2025-26,2025-26,3,0
-503733,Anthony Gordon,2001-02-24,Liverpool,England,England,Attack - Left Winger,right,183,2022-23,2025-26,108,22
-241889,Antonio Barreca,1995-03-18,Torino,Italy,Italy,Defender - Left-Back,left,180,2018-19,2018-19,1,0
-1178393,Antoñito Cordero,2006-11-14,Jerez de la Frontera,Spain,Spain,Attack - Left Winger,right,178,,,,
-246968,Ayoze Pérez,1993-07-29,Santa Cruz de Tenerife,Spain,Spain,Attack - Centre-Forward,right,178,2014-15,2018-19,195,48
-922764,Ben Parkinson,2005-03-10,Durham,England,England,Attack - Centre-Forward,right,183,2023-24,2023-24,1,0
-65927,Ben Tozer,1990-03-01,Plymouth,England,England,Defender - Centre-Back,right,185,2007-08,2009-10,2,0
-16091,Bradley Orr,1982-11-01,Liverpool,England,England,Defender - Right-Back,right,182,2003-04,2003-04,0,0
-4381,Brian Pinas,1978-12-29,Rotterdam,Netherlands,Netherlands  Suriname,Attack - Left Winger,left,177,1997-98,1997-98,0,0
-520624,Bruno Guimarães,1997-11-16,Rio de Janeiro,Brazil,Brazil  Spain,Midfield - Defensive Midfield,right,182,2021-22,2025-26,157,23
-123682,Callum Wilson,1992-02-27,Coventry,England,England,Attack - Centre-Forward,right,180,2020-21,2024-25,130,49
-3153,Celestine Babayaro,1978-08-29,Kaduna,Nigeria,Nigeria  England,Defender - Left-Back,left,175,2004-05,2006-07,68,1
-203348,Chancel Mbemba,1994-08-08,Kinshasa,DR Congo,DR Congo,Defender - Centre-Back,right,182,2015-16,2017-18,59,1
-108725,Chris Wood,1991-12-07,Auckland,New Zealand,New Zealand,Attack - Centre-Forward,right,191,2021-22,2022-23,39,5
-98240,Ciaran Clark,1989-09-26,London,Ireland,Ireland  England,Defender - Centre-Back,left,185,2016-17,2021-22,129,11
-13942,Colin McMenamin,1981-02-12,Glasgow,Scotland,Scotland,Attack - Centre-Forward,right,178,,,,
-3297,Craig Bellamy,1979-07-13,Cardiff,Wales,Wales,Attack - Left Winger,right,173,2001-02,2004-05,128,43
-11367,Craig Moore,1975-12-12,Canterbury,Australia,Australia  England,Defender - Centre-Back,,,2005-06,2006-07,31,0
-3259,Damien Duff,1979-03-02,Ballyboden,Ireland,Ireland,Attack - Right Winger,left,177,2006-07,2009-10,86,6
-256773,Dan Barlaser,1997-01-18,Gateshead,England,England  Türkiye,Midfield - Defensive Midfield,right,184,2015-16,2020-21,5,0
-134270,Dan Burn,1992-05-09,Blyth,England,England,Defender - Centre-Back,left,201,2021-22,2025-26,152,8
-44983,Dan Gosling,1990-02-01,Brixham,England,England,Midfield - Central Midfield,right,180,2010-11,2013-14,36,1
-532824,Dan Langley,2000-12-28,Newcastle upon Tyne,England,England,Goalkeeper,left,201,2020-21,2020-21,0,0
-16716,Danny Guthrie,1987-04-18,Shrewsbury,England,England,Midfield - Central Midfield,right,176,2008-09,2011-12,104,9
-50174,Danny Rose,1990-07-02,Doncaster,England,England  Jamaica,Defender - Left-Back,left,173,2019-20,2019-20,13,0
-37442,Danny Simpson,1987-01-04,Eccles,England,England  Jamaica,Defender - Right-Back,right,176,2009-10,2012-13,138,2
-107099,Darren Peacock,1968-02-03,Bristol,England,England,Defender - Centre-Back,right,188,1993-94,1997-98,176,4
-31312,Daryl Murphy,1983-03-15,Waterford,Ireland,Ireland,Attack - Centre-Forward,left,189,2016-17,2016-17,18,6
-40885,Daryl Smylie,1985-09-10,Richhill,Northern Ireland,Northern Ireland,Midfield - Attacking Midfield,right,185,,,,
-12657,David Cowan,1982-03-05,Penrith,England,England,Defender - Right-Back,right,181,,,,
-44910,David Edgar,1987-05-19,"Kitchener, Ontario",Canada,Canada  England,Defender - Centre-Back,both,191,2006-07,2008-09,23,2
-104897,David Ginola,1967-01-25,Gassin,France,France,Attack - Left Winger,right,186,1995-96,1996-97,76,7
-9659,David Rozehnal,1980-07-05,Šternberk,Czech Republic,Czech Republic,Defender - Centre-Back,right,191,2007-08,2007-08,25,0
-5735,David Terrier,1973-08-04,Verdun,France,France,Defender - Centre-Back,right,180,1997-98,1997-98,0,0
-84344,Davide Santon,1991-01-02,Portomaggiore,Italy,Italy,Defender - Left-Back,right,187,2011-12,2014-15,94,1
-255916,DeAndre Yedlin,1993-07-09,"Seattle, Washington",United States,United States  Latvia,Defender - Right-Back,right,173,2016-17,2020-21,125,3
-40205,Demba Ba,1985-05-25,Sèvres,Senegal,Senegal  France,Attack - Centre-Forward,right,189,2011-12,2012-13,58,29
-3965,Didier Domi,1978-05-02,Sarcelles,France,France  Martinique,Defender - Left-Back,left,179,1998-99,2000-01,70,4
-4087,Diego Gavilán,1980-03-01,Asunción,Paraguay,Paraguay  Spain,Midfield - Central Midfield,right,177,1999-00,2001-02,8,1
-919,Dietmar Hamann,1973-08-27,Waldsassen,Germany,Germany,Midfield - Defensive Midfield,,,1998-99,1998-99,31,5
-196522,Dwight Gayle,1989-10-17,London,England,England  Jamaica,Attack - Centre-Forward,right,174,2016-17,2021-22,122,34
-422930,Elias Sørensen,1999-09-18,Sjunkeby,Denmark,Denmark,Attack - Left Winger,right,189,2019-20,2019-20,0,0
-567576,Elliot Anderson,2002-11-06,Whitley Bay,England,England  Scotland,Midfield - Central Midfield,right,179,2020-21,2023-24,55,0
-184528,Emil Krafth,1994-08-02,Ljungby,Sweden,Sweden,Defender - Right-Back,right,184,2019-20,2025-26,103,1
-61637,Emmanuel Rivière,1990-03-03,Le Lamentin,Martinique,Martinique  France,Attack - Centre-Forward,right,182,2014-15,2015-16,31,3
-5782,Emre Belözoğlu,1980-09-07,Istanbul,Türkiye,Türkiye,Midfield - Central Midfield,left,170,2005-06,2007-08,80,6
-135343,Fabian Schär,1991-12-20,Wil,Switzerland,Switzerland,Defender - Centre-Back,right,186,2018-19,2025-26,233,21
-6150,Fabricio Coloccini,1982-01-22,Córdoba,Argentina,Argentina  Italy,Defender - Centre-Back,right,184,2008-09,2015-16,275,7
-93795,Facundo Ferreyra,1991-03-14,Lomas de Zamora,Argentina,Argentina  Italy,Attack - Centre-Forward,right,185,2014-15,2014-15,0,0
-85475,Federico Fernández,1989-02-21,Tres Algarrobos,Argentina,Argentina  Italy,Defender - Centre-Back,right,189,2018-19,2022-23,89,2
-6580,Fitz Hall,1980-12-20,London,England,England,Defender - Centre-Back,right,193,2009-10,2009-10,7,0
-127108,Florian Lejeune,1991-05-20,Paris,France,France,Defender - Centre-Back,right,190,2017-18,2019-20,46,2
-184892,Florian Thauvin,1993-01-26,Orléans,France,France,Attack - Second Striker,left,181,2015-16,2015-16,16,1
-62097,Frank Wiafe,1989-10-04,Amsterdam,Netherlands,Netherlands  Ghana,Attack - Centre-Forward,right,185,2008-09,2008-09,0,0
-52570,Fraser Forster,1988-03-17,Hexham,England,England,Goalkeeper,right,201,2006-07,2011-12,0,0
-226049,Freddie Woodman,1997-03-04,London,England,England,Goalkeeper,right,188,2014-15,2021-22,9,0
-43261,Gabriel Obertan,1989-02-26,Pantin,France,France  Guadeloupe,Attack - Right Winger,right,186,2011-12,2015-16,77,3
-3791,Gary Caldwell,1982-04-12,Stirling,Scotland,Scotland,Defender - Centre-Back,right,185,2000-01,2001-02,0,0
-3459,Gary Speed,1969-09-08,Mancot,Wales,Wales,Midfield - Central Midfield,,,1997-98,2003-04,285,39
-49499,Georginio Wijnaldum,1990-11-11,Rotterdam,Netherlands,Netherlands  Suriname,Midfield - Central Midfield,right,175,2015-16,2015-16,40,11
-9678,Georgios Georgiadis,1972-03-08,Kavala,Greece,Greece,Attack - Right Winger,right,173,1998-99,1998-99,13,1
-19104,Giuseppe Rossi,1987-02-01,"Teaneck, New Jersey",Italy,Italy  United States,Attack - Centre-Forward,left,173,2006-07,2006-07,13,1
-121385,Grant Hanley,1991-11-20,Dumfries,Scotland,Scotland,Defender - Centre-Back,right,188,2016-17,2017-18,17,1
-3923,Habib Beye,1977-10-19,Suresnes,Senegal,Senegal  France,Defender - Right-Back,right,182,2007-08,2008-09,54,1
-76560,Haris Vuckic,1992-08-21,Ljubljana,Slovenia,Slovenia,Attack - Second Striker,left,188,2009-10,2014-15,19,1
-559130,Harrison Ashby,2001-11-14,Milton Keynes,Scotland,Scotland  England,Defender - Right-Back,right,179,2022-23,2022-23,0,0
-398065,Harvey Barnes,1997-12-09,Burnley,England,England  Scotland,Attack - Left Winger,right,182,2023-24,2025-26,66,14
-51540,Henri Saivet,1990-10-26,Dakar,Senegal,Senegal  France,Midfield - Attacking Midfield,right,175,2015-16,2017-18,8,1
-3299,Ian Bennett,1971-10-10,Worksop,England,England,Goalkeeper,,183,,,,
-206225,Isaac Hayden,1995-03-22,Chelmsford,Jamaica,Jamaica  England,Midfield - Defensive Midfield,right,187,2016-17,2021-22,171,7
-174915,Islam Slimani,1988-06-18,El Hammamet,Algeria,Algeria,Attack - Centre-Forward,right,188,2017-18,2017-18,4,0
-251664,Ivan Toney,1996-03-16,Northampton,England,England  Jamaica,Attack - Centre-Forward,right,185,2015-16,2015-16,4,0
-61644,Jack Colback,1989-10-24,Killingworth,England,England,Midfield - Defensive Midfield,left,177,2014-15,2016-17,102,5
-507235,Jack Young,2000-10-21,Morpeth,England,England,Midfield - Central Midfield,right,171,2019-20,2019-20,0,0
-199527,Jacob Murphy,1995-02-24,London,England,England  Ireland,Attack - Right Winger,right,179,2017-18,2025-26,220,21
-503749,Jacob Ramsey,2001-05-28,Birmingham,England,England,Midfield - Central Midfield,right,180,2025-26,2025-26,2,0
-128895,Jak Alnwick,1993-06-17,Prudhoe,England,England,Goalkeeper,left,187,2012-13,2014-15,8,0
-183318,Jamaal Lascelles,1993-11-11,Derby,England,England  Barbados,Defender - Centre-Back,right,188,2015-16,2025-26,251,15
-346018,Jamal Lewis,1998-01-25,Luton,Northern Ireland,Northern Ireland  England,Defender - Left-Back,left,178,2020-21,2022-23,36,0
-48959,James Coppinger,1981-01-18,Guisborough,England,England,Midfield - Right Midfield,right,170,2000-01,2000-01,1,0
-712115,James Huntley,2004-03-02,Ashington,England,England,Midfield - Central Midfield,,,2023-24,2023-24,0,0
-3333,James Milner,1986-01-04,Leeds,England,England,Midfield - Central Midfield,right,175,2004-05,2008-09,136,11
-49409,James Perch,1985-09-28,Mansfield,England,England  Jamaica,Defender - Centre-Back,right,180,2010-11,2012-13,81,1
-62094,James Tavernier,1991-10-31,Bradford,England,England,Defender - Right-Back,right,182,2009-10,2013-14,10,0
-52585,James Troisi,1988-07-03,Adelaide,Australia,Australia  Italy,Midfield - Attacking Midfield,left,176,2006-07,2007-08,0,0
-3565,Jamie McClen,1979-05-13,Newcastle upon Tyne,England,England,Midfield - Central Midfield,right,170,1998-99,2004-05,22,1
-162029,Javier Manquillo,1994-05-05,Madrid,Spain,Spain,Defender - Right-Back,right,178,2017-18,2023-24,110,1
-5418,Jean-Alain Boumsong,1979-12-14,Douala,France,France  Cameroon,Defender - Centre-Back,right,190,2004-05,2005-06,59,0
-148262,Jeff Hendrick,1992-01-31,Dublin,Ireland,Ireland,Midfield - Central Midfield,right,185,2020-21,2021-22,27,3
-3461,Jermaine Jenas,1983-02-18,Nottingham,England,England,Midfield - Central Midfield,right,181,2001-02,2005-06,152,12
-29055,Jesús Gámez,1985-04-10,Fuengirola,Spain,Spain,Defender - Right-Back,right,177,2016-17,2017-18,10,0
-146258,Jetro Willems,1994-03-30,Willemstad,Netherlands,Netherlands  Curacao,Defender - Centre-Back,left,177,2019-20,2019-20,20,2
-614811,Joe White,2002-10-01,Carlisle,England,England,Midfield - Attacking Midfield,left,186,2021-22,2023-24,4,0
-340329,Joe Willock,1999-08-20,London,England,England  Montserrat,Midfield - Central Midfield,right,186,2020-21,2025-26,143,18
-333241,Joelinton,1996-08-14,Aliança,Brazil,Brazil,Midfield - Central Midfield,right,186,2019-20,2025-26,223,29
-29712,John Ruddy,1986-10-24,St Ives,England,England,Goalkeeper,right,192,2024-25,2024-25,0,0
-4169,Jon Dahl Tomasson,1976-08-29,København,Denmark,Denmark,Attack - Centre-Forward,right,182,1997-98,1997-98,35,4
-3224,Jonathan Woodgate,1980-01-22,Nunthorpe,England,England,Defender - Centre-Back,right,188,2002-03,2003-04,37,0
-71292,Jonjo Shelvey,1992-02-27,Romford,England,England  Ireland,Midfield - Central Midfield,right,184,2015-16,2022-23,202,18
-67372,Jonny Brain,1983-02-11,Carlisle,England,England,Goalkeeper,,193,,,,
-81999,Joselu,1990-03-27,Stuttgart,Spain,Spain  Germany,Attack - Centre-Forward,right,191,2017-18,2018-19,52,7
-35571,José Enrique,1986-01-23,Valencia,Spain,Spain,Defender - Left-Back,left,184,2007-08,2010-11,129,1
-99397,Karl Darlow,1990-10-08,Northampton,Wales,Wales  England,Goalkeeper,right,190,2015-16,2022-23,100,0
-52576,Kazenga LuaLua,1990-12-10,Kinshasa,DR Congo,DR Congo  England,Attack - Left Winger,right,180,2006-07,2010-11,15,0
-3827,Keith Gillespie,1975-02-18,Larne,Northern Ireland,Northern Ireland,Midfield - Right Midfield,right,177,1994-95,1998-99,148,15
-484389,Kell Watts,1999-11-03,Alnwick,England,England,Defender - Centre-Back,left,192,2018-19,2019-20,1,0
-281404,Kenedy,1996-02-08,Santa Rita do Sapucaí,Brazil,Brazil,Attack - Left Winger,left,180,2017-18,2018-19,41,3
-48625,Kevin Gall,1982-02-04,Merthyr,Wales,Wales,Attack - Centre-Forward,right,175,,,,
-183321,Kevin Mbabu,1995-04-19,Chêne-Bougeries,Switzerland,Switzerland  DR Congo,Defender - Right-Back,right,184,2015-16,2015-16,5,0
-3950,Kevin Nolan,1982-06-24,Liverpool,England,England,Midfield - Attacking Midfield,right,183,2008-09,2010-11,91,30
-95810,Kieran Trippier,1990-09-19,Bury,England,England,Defender - Right-Back,right,173,2021-22,2025-26,126,4
-3118,Kieron Dyer,1978-12-29,Ipswich,England,England  Antigua and Barbuda,Midfield - Right Midfield,right,170,1999-00,2006-07,250,36
-3907,Lamine Diatta,1975-07-02,Dakar,Senegal,Senegal  France,Defender - Centre-Back,right,184,2007-08,2007-08,2,0
-3316,Laurent Robert,1975-05-21,Saint-Benoît,France,France,Attack - Left Winger,both,176,2001-02,2004-05,181,32
-13331,Lee Makel,1973-01-11,Sunderland,England,England,Midfield - Central Midfield,,,1990-91,1991-92,13,1
-940858,Leo Shahar,2007-03-18,,,England,Defender - Right-Back,right,,2024-25,2024-25,0,0
-28244,Leon Best,1986-09-19,Nottingham,Ireland,Ireland  England,Attack - Centre-Forward,right,187,2009-10,2011-12,46,10
-474382,Lewis Cass,2000-02-27,North Shields,England,England,Defender - Centre-Back,right,185,2018-19,2019-20,0,0
-28800,Lewis Guy,1985-08-22,Penrith,England,England,Attack - Centre-Forward,right,175,2004-05,2004-05,1,0
-670858,Lewis Hall,2004-09-08,Slough,England,England,Defender - Left-Back,left,179,2023-24,2025-26,58,2
-922769,Lewis Miley,2006-05-01,Stanley,England,England,Midfield - Central Midfield,right,189,2022-23,2025-26,49,3
-312553,Liam Gibson,1997-04-25,Stanley,England,England,Defender - Left-Back,left,186,2015-16,2019-20,0,0
-223246,Lionel Perez,1967-04-24,Bagnols-sur-Cèze,France,France,Goalkeeper,,183,1998-99,1999-00,0,0
-480116,Lloyd Kelly,1998-10-06,Bristol,England,England  Jamaica,Defender - Centre-Back,left,189,2024-25,2024-25,14,0
-3458,Lomana LuaLua,1980-12-28,Kinshasa,DR Congo,DR Congo  England,Attack - Centre-Forward,right,180,2000-01,2003-04,88,9
-85864,Loris Karius,1993-06-22,Biberach an der Riß,Germany,Germany,Goalkeeper,right,191,2022-23,2023-24,2,0
-4015,Louis Saha,1978-08-08,Paris,France,France  Guadeloupe,Attack - Centre-Forward,left,182,1998-99,1998-99,12,2
-45121,Loïc Rémy,1987-01-02,Rillieux-la-Pape,France,France  Martinique,Attack - Centre-Forward,right,185,2013-14,2013-14,27,14
-168408,Lubomir Satka,1995-12-02,Ilava,Slovakia,Slovakia,Defender - Centre-Back,right,188,2013-14,2014-15,1,0
-626291,Lucas De Bolle,2002-10-22,Edinburgh,Scotland,Scotland  Belgium,Midfield - Central Midfield,right,,2021-22,2023-24,0,0
-72522,Luuk de Jong,1990-08-27,Aigle,Netherlands,Netherlands,Attack - Centre-Forward,right,188,2013-14,2013-14,12,0
-521964,Malick Thiaw,2001-08-08,Düsseldorf,Germany,Germany  Finland,Defender - Centre-Back,right,194,2025-26,2025-26,1,0
-57480,Mapou Yanga-Mbiwa,1989-05-15,Bangui,France,France  Central African Republic,Defender - Centre-Back,right,184,2012-13,2013-14,46,0
-28045,Mark Boyd,1981-10-22,Carlisle,England,England,Midfield,,178,,,,
-142389,Mark Gillespie,1992-03-27,Newcastle upon Tyne,England,England,Goalkeeper,right,191,2020-21,2023-24,3,0
-10011,Marlon Harewood,1979-08-25,London,England,England  Barbados,Attack - Centre-Forward,right,185,2009-10,2009-10,15,5
-74960,Martin Dúbravka,1989-01-15,Žilina,Slovakia,Slovakia,Goalkeeper,right,191,2017-18,2024-25,179,0
-170929,Massadio Haïdara,1992-12-02,Trappes,Mali,Mali  France,Defender - Left-Back,left,179,2012-13,2017-18,54,0
-27306,Mathieu Debuchy,1985-07-28,Fretin,France,France,Defender - Right-Back,right,177,2012-13,2013-14,46,1
-92469,Matt Ritchie,1989-09-10,Gosport,Scotland,Scotland  England,Midfield - Right Midfield,left,173,2016-17,2023-24,215,25
-250478,Matt Targett,1995-09-18,Eastleigh,England,England  Scotland,Defender - Left-Back,left,183,2021-22,2024-25,47,0
-195172,Matty Appleby,1972-04-16,Middlesbrough,England,England,Midfield - Central Midfield,right,178,1990-91,1993-94,25,0
-484387,Matty Longstaff,2000-03-21,Rotherham,England,England,Midfield - Central Midfield,right,171,2019-20,2021-22,20,3
-127202,Matz Sels,1992-02-26,Lint,Belgium,Belgium,Goalkeeper,right,188,2016-17,2016-17,14,0
-698151,Michael Ndiweni,2003-12-02,Leeds,England,England  Zimbabwe,Attack - Centre-Forward,right,,2023-24,2023-24,1,0
-1397,Michael Owen,1979-12-14,Chester,England,England,Attack - Centre-Forward,both,173,2005-06,2008-09,79,30
-272999,Miguel Almirón,1994-02-10,Asunción,Paraguay,Paraguay,Attack - Right Winger,left,174,2018-19,2024-25,223,30
-10642,Mike Williamson,1983-11-08,Stoke-on-Trent,England,England,Defender - Centre-Back,right,194,2009-10,2015-16,171,2
-338424,Mikel Merino,1996-06-22,Pamplona,Spain,Spain,Midfield - Central Midfield,left,189,2017-18,2017-18,25,1
-70950,Mohamed Diamé,1987-06-14,Créteil,Senegal,Senegal  France,Midfield - Central Midfield,right,184,2016-17,2018-19,103,8
-46001,Moussa Sissoko,1989-08-16,Le Blanc-Mesnil,France,France  Mali,Midfield - Central Midfield,right,187,2012-13,2015-16,133,12
-245537,Nabil Bentaleb,1994-11-24,Lille,Algeria,Algeria  France,Midfield - Defensive Midfield,left,187,2019-20,2019-20,15,0
-353129,Nathan Harker,1998-11-05,Northampton,England,England,Goalkeeper,left,193,2018-19,2018-19,0,0
-192080,Nick Pope,1992-04-19,Soham,England,England,Goalkeeper,right,198,2022-23,2025-26,98,0
-455661,Nick Woltemade,2002-02-14,Bremen,Germany,Germany,Attack - Second Striker,right,198,,,,
-3543,Nicky Butt,1975-01-21,Manchester,England,England,Midfield - Defensive Midfield,right,178,2004-05,2009-10,171,5
-3374,Njitap Geremi,1978-12-20,Bafoussam,Cameroon,Cameroon,Midfield - Right Midfield,right,180,2007-08,2009-10,54,3
-3460,Nolberto Solano,1974-12-12,Callao,Peru,Peru,Midfield - Right Midfield,right,176,1998-99,2007-08,315,48
-5794,Obafemi Martins,1984-10-28,Lagos,Nigeria,Nigeria  Italy,Attack - Centre-Forward,,,2006-07,2008-09,104,35
-124419,Odysseas Vlachodimos,1994-04-26,Stuttgart,Greece,Greece  Germany,Goalkeeper,right,191,2024-25,2024-25,1,0
-12517,Oguchi Onyewu,1982-05-13,"Washington, D.C.",United States,United States  Belgium,Defender - Centre-Back,right,193,2006-07,2006-07,11,0
-62145,Ole Söderberg,1990-07-20,Norrköping,Sweden,Sweden,Goalkeeper,right,194,2009-10,2011-12,0,0
-33952,Papiss Demba Cissé,1985-06-03,Dakar,Senegal,Senegal  France,Attack - Centre-Forward,right,180,2011-12,2015-16,131,44
-52119,Patrick van Aanholt,1990-08-29,'s-Hertogenbosch,Netherlands,Netherlands  Curacao,Defender - Left-Back,left,176,2009-10,2009-10,7,0
-16150,Paul Arnison,1977-09-18,Hartlepool,England,England,Defender - Right-Back,right,178,,,,
-170321,Paul Dummett,1991-09-26,Newcastle upon Tyne,Wales,Wales  England,Defender - Left-Back,left,183,2011-12,2023-24,213,4
-45516,Paul Huntington,1987-09-17,Carlisle,England,England,Defender - Centre-Back,right,191,2005-06,2007-08,16,1
-107813,Paul Kitson,1971-01-09,Murton,England,England,Attack - Centre-Forward,,180,1994-95,1996-97,49,14
-107101,Paul Robinson,1978-11-20,Sunderland,England,England,Attack - Centre-Forward,,180,1999-00,1999-00,16,1
-481132,Paul Stephenson,1968-01-02,Wallsend,England,England,Defender - Right-Back,right,178,1985-86,1988-89,67,1
-5963,Pavel Srnicek,1968-03-10,Bohumín,Czech Republic,Czech Republic  France,Goalkeeper,,188,1990-91,2006-07,184,0
-9620,Peter Løvenkrands,1980-01-29,Hørsholm,Denmark,Denmark,Attack - Centre-Forward,left,179,2008-09,2011-12,85,29
-20902,Richard Offiong,1983-12-17,South Shields,England,England  Ghana,Attack - Centre-Forward,right,185,,,,
-277693,Ritchie Appleby,1975-09-18,Middlesbrough,England,England,Midfield - Central Midfield,,,,,,
-39037,Rob Elliot,1986-04-30,London,Ireland,Ireland  England,Goalkeeper,left,190,2011-12,2019-20,68,0
-43171,Robert Middleby,1975-08-09,"Newcastle, New South Wales",Australia,Australia,Defender - Right-Back,,,,,,
-20972,Robin Hulbert,1980-03-14,Plymouth,England,England,Midfield - Defensive Midfield,left,175,,,,
-258188,Rolando Aarons,1995-11-16,Kingston,Jamaica,Jamaica  England,Attack - Left Winger,left,178,2014-15,2017-18,27,4
-137841,Romain Amalfitano,1989-08-27,Nizza,France,France,Midfield - Central Midfield,right,175,2012-13,2012-13,5,0
-3578,Ronny Johnsen,1969-06-10,Sandefjord,Norway,Norway,Defender - Centre-Back,right,190,2004-05,2004-05,5,0
-104904,Ruel Fox,1968-01-14,Ipswich,Montserrat,Montserrat  England,Midfield - Central Midfield,right,168,1993-94,1995-96,70,14
-61569,Ryan Donaldson,1991-05-01,Newcastle upon Tyne,England,England,Attack - Right Winger,right,193,2008-09,2011-12,6,0
-146795,Ryan Fraser,1994-02-24,Aberdeen,Scotland,Scotland,Attack - Left Winger,right,163,2020-21,2022-23,59,3
-33785,Ryan Taylor,1984-08-19,Liverpool,England,England,Defender - Right-Back,right,179,2008-09,2014-15,106,10
-113707,Rémy Cabella,1990-03-08,Ajaccio,France,France  Italy,Midfield - Attacking Midfield,right,172,2014-15,2014-15,34,1
-80197,Salomón Rondón,1989-09-16,Caracas,Venezuela,Venezuela,Attack - Centre-Forward,right,189,2018-19,2018-19,33,12
-92381,Sammy Ameobi,1992-05-01,Newcastle upon Tyne,England,England  Nigeria,Attack - Left Winger,left,190,2010-11,2016-17,70,4
-397033,Sandro Tonali,2000-05-08,Lodi,Italy,Italy,Midfield - Central Midfield,right,181,2023-24,2025-26,60,7
-3785,Scott Parker,1980-10-13,London,England,England,Midfield - Central Midfield,right,180,2005-06,2006-07,73,6
-346707,Sean Longstaff,1997-10-30,Newcastle upon Tyne,England,England,Midfield - Central Midfield,right,187,2018-19,2024-25,214,16
-1071818,Sean Neave,2007-05-27,Newcastle upon Tyne,England,England,Attack - Centre-Forward,,184,2024-25,2024-25,0,0
-1134717,Seung-soo Park,2007-03-17,Seoul,"Korea, South","Korea, South",Attack - Left Winger,right,184,2025-26,2025-26,0,0
-4175,Shaka Hislop,1969-02-22,London,Trinidad and Tobago,Trinidad and Tobago  England,Goalkeeper,right,193,1995-96,1997-98,71,0
-62052,Shane Ferguson,1991-07-12,Derry,Northern Ireland,Northern Ireland,Midfield - Left Midfield,left,175,2009-10,2012-13,32,0
-3146,Shay Given,1976-04-20,Lifford,Ireland,Ireland,Goalkeeper,right,185,1997-98,2008-09,463,0
-12398,Shefki Kuqi,1976-11-10,Vučitrn,Finland,Finland  Kosovo,Attack - Centre-Forward,right,188,2010-11,2010-11,6,0
-45509,Siem de Jong,1989-01-28,Aigle,Netherlands,Netherlands,Midfield - Attacking Midfield,right,185,2014-15,2015-16,26,2
-3198,Sol Campbell,1974-09-18,London,England,England  Jamaica,Defender - Centre-Back,,,2010-11,2010-11,8,0
-34838,Stephen Ireland,1986-08-22,Cobh,Ireland,Ireland,Midfield - Attacking Midfield,right,173,2010-11,2010-11,2,0
-9497,Steve Guppy,1969-03-29,Winchester,England,England,Midfield - Left Midfield,left,181,1994-95,1994-95,1,0
-3462,Steven Caldwell,1980-09-12,Stirling,Scotland,Scotland,Defender - Centre-Back,right,183,1999-00,2003-04,37,2
-165334,Stuart Findlay,1995-09-14,Rutherglen,Scotland,Scotland,Defender - Centre-Back,left,191,2016-17,2016-17,1,0
-36865,Stuart Green,1981-06-15,Whitehaven,England,England,Attack - Right Winger,right,178,1999-00,2001-02,0,0
-101317,Stuart Pearce,1962-04-24,London,England,England,Defender - Left-Back,,,1997-98,1998-99,52,1
-81796,Sung-yueng Ki,1989-01-24,Gwangju,"Korea, South","Korea, South",Midfield - Defensive Midfield,right,188,2018-19,2019-20,23,0
-361093,Sven Botman,2000-01-12,Badhoevedorp,Netherlands,Netherlands,Defender - Centre-Back,left,193,2022-23,2025-26,77,2
-3356,Sylvain Distin,1977-12-16,Bagnolet,France,France  Guadeloupe,Defender - Centre-Back,left,192,2001-02,2001-02,35,0
-39909,Sylvain Marveaux,1986-04-15,Vannes,France,France  Martinique,Midfield - Attacking Midfield,left,172,2011-12,2015-16,57,2
-33951,Sébastien Bassong,1986-07-09,Paris,Cameroon,Cameroon  France,Defender - Centre-Back,left,187,2008-09,2008-09,34,0
-64313,Tamás Kádár,1990-03-14,Veszprém,Hungary,Hungary,Defender - Centre-Back,left,188,2008-09,2011-12,18,0
-33027,Tim Krul,1988-04-03,Den Haag,Netherlands,Netherlands,Goalkeeper,left,193,2006-07,2015-16,185,0
-503981,Tino Livramento,2002-11-12,London,England,England  Scotland,Defender - Right-Back,right,182,2023-24,2025-26,83,1
-484390,Tom Allan,1999-09-23,Newcastle upon Tyne,England,England,Attack - Right Winger,right,173,2019-20,2019-20,1,0
-13308,Tom English,1983-12-25,,,England,Midfield - Left Midfield,left,,,,,
-3563,Tony Caig,1974-04-11,Cleator Moor,England,England,Goalkeeper,,183,2002-03,2005-06,0,0
-868612,Tony Lormor,1970-10-29,Ashington,England,England,Attack - Centre-Forward,,183,1987-88,1988-89,8,3
-1053908,Travis Hernes,2005-11-04,Heradsbygda,Norway,Norway  Jamaica,Midfield - Central Midfield,right,179,2023-24,2023-24,0,0
-1011152,Trevan Sanusi,2007-04-25,,,England  Nigeria,Attack - Left Winger,right,,2024-25,2024-25,1,0
-186368,Valentino Lazaro,1996-03-24,Graz,Austria,Austria,Defender - Right-Back,right,181,2019-20,2019-20,15,2
-30670,Vurnon Anita,1989-04-04,Willemstad,Curacao,Curacao  Netherlands,Midfield - Defensive Midfield,right,169,2012-13,2016-17,155,3
-13238,Warren Barton,1969-03-19,London,England,England,Defender - Right-Back,right,177,1995-96,2001-02,219,5
-14066,Wayne Routledge,1985-01-07,London,England,England  Jamaica,Attack - Left Winger,right,170,2009-10,2010-11,36,3
-69035,Wesley Ngo Baheng,1989-09-23,Paris,France,France  Cameroon,Attack - Centre-Forward,right,193,2009-10,2009-10,0,0
-609556,William Osula,2003-08-04,Aarhus,Denmark,Denmark  England,Attack - Centre-Forward,right,191,2024-25,2025-26,22,3
-34564,Xisco,1986-06-26,Santa Ponça,Spain,Spain,Attack - Centre-Forward,right,188,2008-09,2010-11,11,1
-1012534,Yankuba Minteh,2004-07-22,Bakoteh,The Gambia,The Gambia,Attack - Right Winger,left,180,,,,
-388165,Yoane Wissa,1996-09-03,Villeneuve-Saint-George,DR Congo,DR Congo  France,Attack - Centre-Forward,right,176,,,,
-29434,Yohan Cabaye,1986-01-14,Tourcoing,France,France,Midfield - Central Midfield,right,173,2011-12,2013-14,93,18
-230541,Yoshinori Muto,1992-07-15,"Setagaya, Tokyo",Japan,Japan,Attack - Centre-Forward,right,179,2018-19,2019-20,28,2
-9621,Zurab Khizanishvili,1981-10-06,Tiflis,Georgia,Georgia,Defender - Centre-Back,right,186,2009-10,2009-10,7,0
-22165,,1986-05-28,Harfleur,France,France  DR Congo,Attack - Right Winger,left,171,2004-05,2008-09,154,10
-3260,,,,,,,,,,,,
-3269,,,,,,,,,,,,
-3276,,,,,,,,,,,,
-3292,,,,,,,,,,,,
-3463,,,,,,,,,,,,
-4086,,,,,,,,,,,,
-10384,,,,,,,,,,,,
-12696,,,,,,,,,,,,
-15351,,,,,,,,,,,,
-17273,,,,,,,,,,,,
-18900,,,,,,,,,,,,
-19960,,,,,,,,,,,,
-21380,,,,,,,,,,,,
-22221,,,,,,,,,,,,
-23825,,,,,,,,,,,,
-28801,,,,,,,,,,,,
-30918,,,,,,,,,,,,
-36357,,,,,,,,,,,,
-60744,,,,,,,,,,,,
-75287,,,,,,,,,,,,
-88750,,,,,,,,,,,,
-92574,,,,,,,,,,,,
-175987,,,,,,,,,,,,
-225604,,,,,,,,,,,,
+player_id,name,date_of_birth,date_of_death,birth_place,birth_country,national_team,position,foot,height_cm,from_year,to_year,league_appearances,league_goals,total_appearances,total_goals,transfermarkt_id,wikipedia_url
+Q302130,Aaron Hughes,1979-11-08,,Cookstown,Northern Ireland,Northern Ireland,Defender - Centre-Back,right,183,1997,2005,205,4,278,7,3580,https://en.wikipedia.org/wiki/Aaron_Hughes
+Q27967807,Aaron Ramsdale,1998-05-14,,Stoke-on-Trent,England,England,Goalkeeper,right,190,2025,,0,0,,,427568,https://en.wikipedia.org/wiki/Aaron_Ramsdale
+Q308394,Abdoulaye Faye,1978-02-26,,Dakar,Senegal,,Defender - Centre-Back,right,187,2007,2008,22,1,,,6107,https://en.wikipedia.org/wiki/Abdoulaye_Faye
+Q15984451,Achraf Lazaar,1992-01-22,,Casablanca,Morocco,,Midfield - Left Midfield,left,184,2016,,10,0,,,139173,https://en.wikipedia.org/wiki/Achraf_Lazaar
+Q16023869,Adam Armstrong,1997-02-10,,Newcastle upon Tyne,England,England,Attack - Centre-Forward,right,173,2014,2015,9,0,,,250426,https://en.wikipedia.org/wiki/Adam_Armstrong_(footballer)
+Q4202937,Adam Campbell,1995-01-01,,North Shields,England,England,Attack - Left Winger,right,169,2012,2015,3,0,,,204354,"https://en.wikipedia.org/wiki/Adam_Campbell_(footballer,_born_1995)"
+Q4678884,Adam Collin,1984-12-09,,Penrith,,,,,,2002,2004,0,0,,,3564,https://en.wikipedia.org/wiki/Adam_Collin
+tm1019169,Adam Harrison,2006-10-20,,,,,Goalkeeper,,,,,,,,,1019169,
+tm1019170,Aidan Harris,2006-12-16,,Sunderland,England,,Goalkeeper,left,,,,,,,,1019170,
+Q4696713,Aidan McCaffery,1957-08-30,,Jarrow,,,,,,1974,1978,59,4,,,498203,https://en.wikipedia.org/wiki/Aidan_McCaffery
+Q135891358,Aladji Bamba,2006-07-14,,Blois,France,France,Midfield - Defensive Midfield,right,181,2026,,0,0,,,975347,https://en.wikipedia.org/wiki/Aladji_Bamba
+Q2298554,Alain Goma,1972-10-05,,Sault,,France,,,,1999,2001,33,1,,,4011,https://en.wikipedia.org/wiki/Alain_Goma
+Q47546087,Alan Brown,1959-05-22,,Easington,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Alan_Brown_(footballer,_born_1959)"
+Q528966,Alan Davies,1961-12-05,1992-02-04,London,,Wales,,,,1985,1987,21,1,,,164493,https://en.wikipedia.org/wiki/Alan_Davies_(footballer)
+Q4706539,Alan Duffy,1949-12-20,,Stanley,,,,,,1968,1970,2,0,,,,https://en.wikipedia.org/wiki/Alan_Duffy_(footballer)
+Q23421,Alan Foggon,1950-02-23,,Pelton,,,FW,,,1967,1971,61,14,61,14,176398,https://en.wikipedia.org/wiki/Alan_Foggon
+Q10397380,Alan Gowling,1949-03-16,,Stockport,,,FW,,,1975,1978,92,30,92,30,,https://en.wikipedia.org/wiki/Alan_Gowling
+Q4706890,Alan Hopper,1937-07-17,,Newcastle upon Tyne,,,,,,1959,1960,0,0,,,,https://en.wikipedia.org/wiki/Alan_Hopper
+Q958330,Alan Kennedy,1954-08-31,,Sunderland,,England,LB,,,1972,1978,158,9,158,9,176117,https://en.wikipedia.org/wiki/Alan_Kennedy
+Q4707066,Alan Kirkman,1936-06-21,2011-01-14,Bolton,,,,,,1964,1964,5,1,,,,https://en.wikipedia.org/wiki/Alan_Kirkman
+Q4707113,Alan Lamb,1970-01-30,,Gateshead,,,,,,1991,1991,0,0,,,,"https://en.wikipedia.org/wiki/Alan_Lamb_(footballer,_born_1970)"
+Q4707347,Alan Monkhouse,1930-10-23,1992-01-01,Stockton-on-Tees,,,,,,1953,1956,21,9,,,,https://en.wikipedia.org/wiki/Alan_Monkhouse
+Q2636793,Alan Neilson,1972-09-26,,Wegberg,,Wales,,,,1991,1995,42,1,,,175987,https://en.wikipedia.org/wiki/Alan_Neilson
+Q1388586,Alan O'Brien,1985-02-20,,Dublin,,Republic of Ireland,,,,2004,2007,5,0,,,37543,https://en.wikipedia.org/wiki/Alan_O%27Brien
+Q483583,Alan Shearer,1970-08-13,,Newcastle upon Tyne,,England,ST,,,1996,2006,303,148,405,206,3110,https://en.wikipedia.org/wiki/Alan_Shearer
+Q4707759,Alan Shoulder,1953-02-04,2025-02-02,Bishop Auckland,,England,FW,,,1978,1982,107,35,117,38,978423,https://en.wikipedia.org/wiki/Alan_Shoulder
+Q216614,Alan Smith,1980-10-28,,Rothwell,England,England,Midfield - Central Midfield,,,2007,2012,84,0,,,3768,"https://en.wikipedia.org/wiki/Alan_Smith_(footballer,_born_1980)"
+Q3437933,Alan Suddick,1944-05-02,2009-03-16,Chester-le-Street,,,FW,,,1961,1966,144,41,144,41,,https://en.wikipedia.org/wiki/Alan_Suddick
+Q63365354,Alan Swinburne,1946-05-18,,Houghton-le-Spring,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Alan_Swinburne
+Q1179806,Alan Thompson,1973-12-22,,Newcastle upon Tyne,England,England,Midfield - Left Midfield,left,183,1991,1993,16,0,,,3485,"https://en.wikipedia.org/wiki/Alan_Thompson_(footballer,_born_1973)"
+Q4709736,Albert Bennett,1944-07-16,2016-12-21,Chester-le-Street,,,,,,1965,1969,90,23,,,,https://en.wikipedia.org/wiki/Albert_Bennett_(footballer)
+Q4709980,Albert Craig,1962-01-03,,Glasgow,,,,,,1987,1989,10,0,,,365998,https://en.wikipedia.org/wiki/Albert_Craig_(footballer)
+Q4710232,Albert Franks,1936-04-13,2017-06-18,The Boldons,,,,,,1956,1960,72,4,,,,https://en.wikipedia.org/wiki/Albert_Franks
+wpalbert-gosnell,Albert Gosnell,,,,,,LW,,,1904,1909,,,106,15,,
+Q19282255,Albert Harris,1912-09-16,1995-01-01,Horden,,,,,,1935,1936,12,4,,,,https://en.wikipedia.org/wiki/Albert_Harris_(footballer)
+Q4710622,Albert Keating,1902-06-28,1984-10-18,Swillington,,,,,,1922,1925,12,3,,,,https://en.wikipedia.org/wiki/Albert_Keating
+Q311372,Albert Luque,1978-03-11,,Terrassa,Spain,Spain,Attack - Left Winger,left,183,2005,2007,21,1,,,7506,https://en.wikipedia.org/wiki/Albert_Luque
+Q4710824,Albert McInroy,1901-04-23,1985-01-07,Walton-le-Dale,,,,,,1929,1934,143,0,,,,https://en.wikipedia.org/wiki/Albert_McInroy
+Q981695,Albert Scanlon,1935-10-10,2009-12-22,Manchester,,,,,,1960,1962,22,5,,,289631,https://en.wikipedia.org/wiki/Albert_Scanlon
+Q1996373,Albert Shepherd,1885-09-10,1929-11-08,Bolton,,England,FW,,,1908,1914,132,94,123,92,,https://en.wikipedia.org/wiki/Albert_Shepherd_(footballer)
+Q2558440,Albert Stubbins,1920-07-13,2002-12-28,Wallsend,,England,,,,1937,1946,27,5,,,,https://en.wikipedia.org/wiki/Albert_Stubbins
+Q23014843,Alec Fraser,1883-01-01,,Inverness,,,,,,1903,1904,0,0,,,,https://en.wikipedia.org/wiki/Alec_Fraser_(footballer)
+Q4714144,Alec Gaskell,1932-07-30,2014-03-14,Leigh,,,,,,1953,1954,1,0,,,,https://en.wikipedia.org/wiki/Alec_Gaskell
+Q84086,Aleksandar Mitrovic,1994-09-16,,Smederevo,Serbia,Serbia,Attack - Centre-Forward,right,189,2015,2018,65,14,72,17,51152,https://en.wikipedia.org/wiki/Aleksandar_Mitrovi%C4%87
+Q945678,Alessandro Pistone,1975-07-27,,Milan,,,,,,1997,2000,46,1,,,3588,https://en.wikipedia.org/wiki/Alessandro_Pistone
+Q4716749,Alex Bruce,1952-12-23,,Dundee,,Scotland,,,,1974,1975,20,3,,,643297,"https://en.wikipedia.org/wiki/Alex_Bruce_(footballer,_born_1952)"
+Q20807101,Alex Caie,1877-06-25,1912-01-01,Nigg,,,,,,1901,1902,31,1,,,,https://en.wikipedia.org/wiki/Alex_Caie
+Q2832927,Alex Cropley,1951-01-16,2026-03-27,Aldershot,,Scotland,,,,1979,1980,3,0,,,328260,https://en.wikipedia.org/wiki/Alex_Cropley
+Q4717036,Alex Gardner,1877-01-01,1952-01-01,Leith,,,RW,,,1899,1910,279,22,314,26,,https://en.wikipedia.org/wiki/Alex_Gardner_(footballer)
+Q21012270,Alex Gilliead,1996-02-11,,Shotley Bridge,,,,,,2015,,,,,,221687,https://en.wikipedia.org/wiki/Alex_Gilliead
+Q4717440,Alex Mathie,1968-12-20,,Bathgate,,,,,,1993,1995,25,4,,,170394,https://en.wikipedia.org/wiki/Alex_Mathie
+Q4717455,Alex McCulloch,1886-01-01,1962-12-05,Edinburgh,,,,,,1907,1907,1,0,,,,https://en.wikipedia.org/wiki/Alex_McCulloch_(footballer)
+Q120868357,Alex Murphy,2004-06-25,,Galway,Ireland,Republic of Ireland,Defender - Left-Back,left,188,2022,,4,0,,,900601,https://en.wikipedia.org/wiki/Alex_Murphy_(footballer)
+Q18351007,Alex Rainnie,1891-06-22,1965-01-01,Banffshire,,,,,,1919,1920,1,0,,,,https://en.wikipedia.org/wiki/Alex_Rainnie
+Q72584575,Alex Ramsay,1899-01-01,1957-01-01,Gateshead,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Alex_Ramsay
+Q4717673,Alex Reid,1947-03-02,1998-01-01,Glasgow,,,,,,1971,1973,23,0,,,,"https://en.wikipedia.org/wiki/Alex_Reid_(footballer,_born_1947)"
+Q4717869,Alex Tait,1933-11-28,2018-12-01,Bedlington,,,,,,1952,1960,32,8,,,,https://en.wikipedia.org/wiki/Alex_Tait_(footballer)
+Q522801,Alexander Hall,1880-12-03,1943-09-25,Aberdeen,,Canada,,,,,,,,,,,"https://en.wikipedia.org/wiki/Alexander_Hall_(footballer,_born_1880)"
+Q23759917,Alexander Isak,1999-09-21,,Stockholm,Sweden,Sweden,Attack - Centre-Forward,right,192,2022,2025,86,54,109,58,349066,https://en.wikipedia.org/wiki/Alexander_Isak
+Q4721653,Alf Dark,1893-08-21,1964-08-03,Keynsham,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Alf_Dark
+wpalf-maitland,Alf Maitland,,,,,,FB,,,1924,1930,,,163,0,,
+Q505407,Alf McMichael,1927-10-01,2006-01-07,Belfast,,Northern Ireland,LB,,,1949,1963,433,1,433,1,247112,https://en.wikipedia.org/wiki/Alf_McMichael
+Q57778911,Alfie Hagan,1895-11-10,1980-01-01,Washington,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Alfie_Hagan
+Q17626606,Alfred Douglas,1899-03-26,,Hebburn,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Alfred_Douglas_(footballer)
+Q15044053,Allan Saint-Maximin,1997-03-12,,Châtenay-Malabry,France,France,Attack - Left Winger,right,173,2019,2023,111,12,124,13,272642,https://en.wikipedia.org/wiki/Allan_Saint-Maximin
+Q4730999,Allan Taylor,1905-12-01,1981-01-01,North Shields,,,,,,1925,1925,1,,,,,https://en.wikipedia.org/wiki/Allan_Taylor_(footballer)
+Q4737482,Alun Armstrong,1975-02-22,,Gateshead,,,,,,1993,1994,0,0,,,13237,https://en.wikipedia.org/wiki/Alun_Armstrong_(footballer)
+Q123408318,Amadou Diallo,2003-02-15,,Canning Town,England,,Attack - Left Winger,right,166,,,,,,,533086,"https://en.wikipedia.org/wiki/Amadou_Diallo_(footballer,_born_2003)"
+Q65948595,Amar Dedić,2002-08-18,,Zell am See,Bosnia-Herzegovina,Bosnia and Herzegovina,Defender - Right-Back,right,180,2026,,0,0,,,519184,https://en.wikipedia.org/wiki/Amar_Dedi%C4%87
+Q460512,Amdy Faye,1977-03-12,,Dakar,Senegal,Senegal,Midfield - Defensive Midfield,right,184,2005,2006,31,0,,,5428,https://en.wikipedia.org/wiki/Amdy_Faye
+Q495810,Andreas Andersson,1974-04-10,,Stockholm,,Sweden,,,,1998,1999,27,4,,,15351,"https://en.wikipedia.org/wiki/Andreas_Andersson_(footballer,_born_1974)"
+Q4755366,Andreas Arestidou,1989-12-06,,Lambeth,,,,,,2008,2008,0,0,,,120570,https://en.wikipedia.org/wiki/Andreas_Arestidou
+Q4758211,Andrew Parkinson,1959-05-05,,Johannesburg,,United States,,,,1977,1979,3,0,,,,https://en.wikipedia.org/wiki/Andrew_Parkinson_(soccer)
+Q59064,Andros Townsend,1991-07-16,,Leytonstone,England,England,Attack - Right Winger,left,181,2016,2016,,,,,61842,https://en.wikipedia.org/wiki/Andros_Townsend
+Q4760346,Andy Aitken,1877-04-27,1955-02-15,Ayr,,Scotland,HB,,,1895,1906,316,33,349,42,,"https://en.wikipedia.org/wiki/Andy_Aitken_(footballer,_born_1877)"
+Q159159,Andy Carroll,1989-01-06,,Gateshead,England,England,Attack - Centre-Forward,left,194,2006,2021,117,32,134,34,48066,https://en.wikipedia.org/wiki/Andy_Carroll
+Q216928,Andy Cole,1971-10-15,,Nottingham,England,England,Attack - Centre-Forward,right,175,1993,1995,70,55,85,68,3238,https://en.wikipedia.org/wiki/Andy_Cole
+Q4760570,Andy Cunningham,1890-01-30,1973-05-08,Galston,,Scotland,,,,1928,1931,15,1,,,,https://en.wikipedia.org/wiki/Andy_Cunningham_(footballer)
+Q4760662,Andy Fensome,1969-02-18,,Northampton,,,,,,1988,1988,0,0,,,,https://en.wikipedia.org/wiki/Andy_Fensome
+Q16066891,Andy Gardner,1877-04-17,,Oban,,,,,,1902,1903,9,3,,,,"https://en.wikipedia.org/wiki/Andy_Gardner_(footballer,_born_1877)"
+Q4760734,Andy Graver,1927-09-12,2014-01-18,Craghead,,,,,,1949,1950,1,0,,,,https://en.wikipedia.org/wiki/Andy_Graver
+Q526031,Andy Griffin,1979-03-17,,Wigan,England,England,Defender - Right-Back,right,173,1998,2004,76,2,104,3,3579,https://en.wikipedia.org/wiki/Andy_Griffin
+Q526203,Andy Hunt,1970-06-09,,West Thurrock,,,,,,1991,1993,43,11,,,202555,https://en.wikipedia.org/wiki/Andy_Hunt_(footballer)
+Q4275787,Andy McCombie,1876-06-30,1952-03-28,Inverness,,Scotland,FB,,,1904,1910,113,0,132,0,,https://en.wikipedia.org/wiki/Andy_McCombie
+Q254410,Andy O'Brien,1979-06-29,,Harrogate,,Republic of Ireland,CB,,,2001,2005,120,6,162,7,3228,https://en.wikipedia.org/wiki/Andy_O%27Brien_(footballer)
+Q4761323,Andy Smailes,1896-05-21,1978-01-01,Radcliffe,,,,,,1919,1922,73,30,,,,https://en.wikipedia.org/wiki/Andy_Smailes
+Q4761388,Andy Thomas,1962-12-16,,Oxford,,,,,,1986,1988,31,9,,,466670,"https://en.wikipedia.org/wiki/Andy_Thomas_(footballer,_born_1962)"
+Q4761406,Andy Thorn,1966-11-12,,Carshalton,,,,,,1988,1989,36,2,,,222309,https://en.wikipedia.org/wiki/Andy_Thorn_(footballer)
+Q2849185,Andy Walker,1965-04-06,,Glasgow,,Scotland,,,,1991,1991,2,0,,,120516,"https://en.wikipedia.org/wiki/Andy_Walker_(footballer,_born_1965)"
+Q106805131,Anthony Elanga,2002-04-27,,Hyllie,Sweden,Sweden,Attack - Right Winger,right,178,2025,,,,,,583189,https://en.wikipedia.org/wiki/Anthony_Elanga
+Q45179405,Anthony Gordon,2001-02-24,,Liverpool,England,England,Attack - Left Winger,right,183,2023,2026,111,24,152,32,503733,https://en.wikipedia.org/wiki/Anthony_Gordon_(footballer)
+Q516985,Antoine Sibierski,1974-08-05,,Lille,,France,,,,2006,2007,26,3,,,5489,https://en.wikipedia.org/wiki/Antoine_Sibierski
+tm241889,Antonio Barreca,1995-03-18,,Torino,Italy,,Defender - Left-Back,left,180,,,,,,,241889,
+Q129257493,Antonio José Cordero Campillo,2006-11-14,,Jerez de la Frontera,Spain,Spain,Attack - Left Winger,right,178,2025,,,,,,1178393,https://en.wikipedia.org/wiki/Antonio_Cordero
+Q4786815,Archie Turner,1877-06-01,1925-04-04,Hartley Wintney,,England,,,,1903,1904,13,1,,,,https://en.wikipedia.org/wiki/Archie_Turner_(footballer)
+Q140494655,Arnold Woollard,1930-08-24,2023-10-01,Pembroke Parish,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Arnold_Woollard
+Q4797996,Arthur Betts,1886-01-02,1967-01-01,Scunthorpe,,,,,,1911,1911,,,,,,"https://en.wikipedia.org/wiki/Arthur_Betts_(footballer,_born_1886)"
+Q4798049,Arthur Bottom,1930-02-28,2012-04-18,Sheffield,,,,,,1958,1959,11,10,,,959826,https://en.wikipedia.org/wiki/Arthur_Bottom
+Q4798760,Arthur Frost,1915-12-01,1998-10-01,,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Arthur_Frost_(footballer)
+Q4799129,Arthur Horsfield,1946-07-05,,Newcastle upon Tyne,,,,,,1969,1969,9,3,,,,https://en.wikipedia.org/wiki/Arthur_Horsfield
+Q4799716,Arthur Metcalf,1889-04-08,1936-02-09,Sunderland,,,,,,1909,1912,12,2,,,,https://en.wikipedia.org/wiki/Arthur_Metcalf
+Q15427728,Ayoze Pérez,1993-07-29,,Santa Cruz de Tenerife,Spain,Spain,Attack - Centre-Forward,right,178,2014,2019,179,42,179,42,246968,https://en.wikipedia.org/wiki/Ayoze_P%C3%A9rez
+Q4861760,Barney Mole,1879-01-01,1950-01-01,Stockton-on-Tees,,,,,,1900,1900,1,1,,,,https://en.wikipedia.org/wiki/Barney_Mole
+Q4863561,Barrie Thomas,1937-05-19,2025-08-30,Measham,,,,,,1962,1964,73,48,,,,https://en.wikipedia.org/wiki/Barrie_Thomas
+Q276157,Barry Venison,1964-08-16,,Consett,,,FB,,,1992,1995,109,1,109,1,176215,https://en.wikipedia.org/wiki/Barry_Venison
+Q125805788,Bazoumana Touré,2006-03-02,,Bouaké,Cote d'Ivoire,Ivory Coast,Attack - Left Winger,left,175,2026,,0,0,,,1067904,https://en.wikipedia.org/wiki/Bazoumana_Tour%C3%A9
+Q123408375,Ben Parkinson,2005-03-10,,Durham,England,England,Attack - Centre-Forward,right,183,,,,,,,922764,https://en.wikipedia.org/wiki/Ben_Parkinson_(footballer)
+Q4886579,Ben Tozer,1990-03-01,,Plymouth,England,,Defender - Centre-Back,right,185,2008,2011,1,0,,,65927,https://en.wikipedia.org/wiki/Ben_Tozer
+Q10421816,Benny Craig,1915-12-06,1982-01-20,Leadgate,,,,,,1938,1950,66,0,,,,https://en.wikipedia.org/wiki/Benny_Craig
+Q4895088,Bert Gosnell,1880-02-10,1972-01-06,Colchester,,England,,,,1904,1910,106,15,,,,https://en.wikipedia.org/wiki/Bert_Gosnell
+wpbert-mcintosh,Bert McIntosh,,,,,,MF,,,1920,1924,,,103,2,,
+wpbill-appleyard,Bill Appleyard,,,,,,FW,,,1903,1908,,,145,88,,
+Q4908644,Bill Curry,1935-10-12,1990-08-20,Longbenton,,,,,,1953,1959,80,36,,,,https://en.wikipedia.org/wiki/Bill_Curry_(English_footballer)
+Q18715765,Bill Inglis,1899-09-04,1977-01-12,Cramlington,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Bill_Inglis_(footballer,_born_1899)"
+Q4910149,Bill McPhillips,1910-07-06,1992-01-01,Musselburgh,,,,,,1930,,,,,,,https://en.wikipedia.org/wiki/Bill_McPhillips
+Q4910435,Bill Paterson,1930-02-25,2002-11-09,Kinlochleven,,Scotland,,,,1955,1955,22,1,,,250946,"https://en.wikipedia.org/wiki/Bill_Paterson_(footballer,_born_1930)"
+Q4910560,Bill Punton,1934-05-09,,Ormiston,,,,,,1954,1958,23,1,,,,"https://en.wikipedia.org/wiki/Bill_Punton_(footballer,_born_1934)"
+Q19578072,Bill Thompson,1940-01-05,2011-09-30,Bedlington,,,,,,1957,1967,80,1,,,,"https://en.wikipedia.org/wiki/Bill_Thompson_(footballer,_born_1940)"
+Q16095289,Bill Tulip,1933-05-03,2013-12-01,Gateshead,,,,,,1951,1956,0,0,,,,https://en.wikipedia.org/wiki/Bill_Tulip
+Q4912129,Billy Askew,1959-10-02,,Great Lumley,,,,,,1990,1991,6,0,,,,https://en.wikipedia.org/wiki/Billy_Askew
+Q4912311,Billy Cairns,1912-10-07,1988-05-25,Newcastle upon Tyne,,,FW,,,1934,1939,87,51,90,53,,https://en.wikipedia.org/wiki/Billy_Cairns
+Q4912396,Billy Cowan,1896-08-09,1965-01-24,Edinburgh,,Scotland,,,,1923,1925,87,23,,,961344,https://en.wikipedia.org/wiki/Billy_Cowan_(footballer)
+Q4912441,Billy Day,1936-12-27,2018-01-21,Middlesbrough,,,,,,1961,1963,13,1,,,,https://en.wikipedia.org/wiki/Billy_Day
+Q4912558,Billy Foulkes,1926-05-29,1979-02-07,Merthyr Tydfil,,Wales,,,,1951,1954,58,8,,,769125,https://en.wikipedia.org/wiki/Billy_Foulkes
+Q10418209,Billy Hibbert,1884-09-21,1949-03-16,Golborne,,England,,,,1911,1920,139,46,,,,https://en.wikipedia.org/wiki/Billy_Hibbert
+Q30609165,Billy Hughes,1920-10-02,1995-03-30,Cardiff,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Billy_Hughes_(footballer,_born_1920)"
+Q4912744,Billy Hughes,1929-03-03,2003-10-17,Glasgow,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Billy_Hughes_(footballer,_born_March_1929)"
+Q16009630,Billy Leighton,1914-12-08,1981-01-01,Walker,,,,,,1932,1938,39,8,,,,https://en.wikipedia.org/wiki/Billy_Leighton
+Q4912906,Billy Lindsay,1872-12-10,1933-02-27,Stockton-on-Tees,,,,,,1898,1900,,,,,,https://en.wikipedia.org/wiki/Billy_Lindsay
+Q1997827,Billy McCracken,1883-01-29,1979-01-20,Belfast,,,HB,,,1904,1924,432,8,432,8,,https://en.wikipedia.org/wiki/Bill_McCracken
+Q4913196,Billy Rafferty,1950-12-30,,Glasgow,,,,,,1979,1980,39,6,,,,https://en.wikipedia.org/wiki/Billy_Rafferty
+Q4913460,Billy Whitehurst,1959-06-10,,Thurnscoe,,,,,,1985,1986,28,7,,,466671,https://en.wikipedia.org/wiki/Billy_Whitehurst
+Q18129419,Billy Yeats,1951-02-04,2013-12-01,Hebburn,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Billy_Yeats
+Q447128,Bjarni Guðjónsson,1979-02-26,,Akranes,,Iceland,,,,1997,1998,0,0,,,4186,https://en.wikipedia.org/wiki/Bjarni_Gu%C3%B0j%C3%B3nsson
+Q2481584,Bjørn Kristensen,1963-10-10,,Malling,,Denmark,,,,1989,1993,80,4,,,118347,"https://en.wikipedia.org/wiki/Bj%C3%B8rn_Kristensen_(footballer,_born_1963)"
+Q887808,Bob Benson,1883-02-09,1916-02-19,Whitehaven,,England,,,,1902,1903,1,0,,,,https://en.wikipedia.org/wiki/Bob_Benson_(footballer)
+Q18736909,Bob Foyers,1868-06-22,1942-08-16,Hamilton,,Scotland,,,,1895,1897,,,,,,https://en.wikipedia.org/wiki/Bob_Foyers
+Q4932782,Bob Hewison,1889-03-25,1964-01-01,Backworth,,,,,,1910,1920,67,0,,,,https://en.wikipedia.org/wiki/Bob_Hewison
+Q4932884,Bob Hutchinson,1894-12-22,1971-08-03,Blyth,,,,,,1919,1920,0,0,,,,https://en.wikipedia.org/wiki/Bob_Hutchinson_(footballer)
+Q4933580,Bob Pailor,1887-07-07,1976-01-24,Stockton-on-Tees,,,,,,1914,1915,,,,,,https://en.wikipedia.org/wiki/Bob_Pailor
+Q4933851,Bob Rutherford,1878-01-01,,Gateshead,,,,,,1905,1906,1,0,,,,https://en.wikipedia.org/wiki/Bob_Rutherford_(footballer)
+Q4934106,Bob Stokoe,1930-09-21,2004-02-01,Mickley,,,CB,,,1950,1960,261,4,261,4,831469,https://en.wikipedia.org/wiki/Bob_Stokoe
+Q4934718,Bobby Ancell,1911-06-16,1987-07-05,Dumfries,,Scotland,LB,,,1936,1939,97,1,102,1,,https://en.wikipedia.org/wiki/Bobby_Ancell
+Q10485867,Bobby Corbett,1922-03-16,1988-10-01,Newcastle upon Tyne,,,,,,1946,1951,46,1,,,,https://en.wikipedia.org/wiki/Bobby_Corbett
+Q4934884,Bobby Cowell,1922-12-05,1996-01-11,Trimdon,,,RB,,,1943,1955,289,0,289,0,,https://en.wikipedia.org/wiki/Bobby_Cowell
+Q4934903,Bobby Cummings,1935-11-17,2008-08-26,Ashington,,,,,,1954,1965,44,14,,,,https://en.wikipedia.org/wiki/Bobby_Cummings
+Q289930,Bobby Ferguson,1938-01-08,2018-03-28,Dudley,,,,,,1955,1962,11,0,,,745822,"https://en.wikipedia.org/wiki/Bobby_Ferguson_(footballer,_born_1938)"
+Q1923350,Bobby Gilfillan,1938-06-29,2012-11-08,Cowdenbeath,,,,,,1959,1960,7,2,,,,"https://en.wikipedia.org/wiki/Bobby_Gilfillan_(footballer,_born_1938)"
+Q4935355,Bobby McKay,1900-09-02,1977-05-24,Glasgow,,Scotland,,,,1926,,,,,,,https://en.wikipedia.org/wiki/Bobby_McKay
+Q2907983,Bobby Mitchell,1924-07-19,1993-04-08,Glasgow,,Scotland,FW,,,1949,1961,367,95,412,113,831438,"https://en.wikipedia.org/wiki/Bobby_Mitchell_(footballer,_born_1924)"
+Q4935386,Bobby Moncur,1945-01-19,,Perth,,Scotland,CB,,,1962,1974,296,3,356,8,296943,https://en.wikipedia.org/wiki/Bobby_Moncur
+Q4935420,Bobby Noble,1949-05-25,2005-05-15,Gosforth,,,,,,1967,1970,0,0,,,,"https://en.wikipedia.org/wiki/Bobby_Noble_(footballer,_born_1949)"
+Q50365705,Bobby Robinson,1921-06-23,1975-01-01,Ashington,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Bobby_Robinson_(footballer,_born_1921)"
+Q4935565,Bobby Shinton,1952-01-06,,West Bromwich,,,,,,1980,1982,42,10,,,747683,https://en.wikipedia.org/wiki/Bobby_Shinton
+Q4935623,Bobby Templeton,1880-03-29,1919-11-02,Coylton,,Scotland,,,,1903,1904,,,,,,"https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+Q19666862,Bobby Whitehead,1936-09-22,2019-03-06,Ashington,,,,,,1954,1960,20,0,,,,https://en.wikipedia.org/wiki/Bobby_Whitehead
+Q241378,Brad Friedel,1971-05-18,,Lakewood,United States,United States,Goalkeeper,right,191,1994,1994,0,0,,,3476,https://en.wikipedia.org/wiki/Brad_Friedel
+Q2447346,Bradden Inman,1991-12-10,,Adelaide,,Scotland,,,,2009,2013,0,0,,,100349,https://en.wikipedia.org/wiki/Brad_Inman_(footballer)
+Q614091,Bradley Orr,1982-11-01,,Liverpool,England,England,Defender - Right-Back,right,182,2002,2004,0,0,,,16091,https://en.wikipedia.org/wiki/Bradley_Orr
+Q60287078,Brandon Miele,1998-08-28,,Tallaght,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Brandon_Miele
+Q2924937,Brian Kerr,1981-10-12,,Bellshill,,Scotland,,,,2001,2004,9,0,,,3260,https://en.wikipedia.org/wiki/Brian_Kerr_(Scottish_footballer)
+Q4964350,Brian Kilcline,1962-05-07,,Nottingham,,,,,,1992,1994,32,0,,,224179,https://en.wikipedia.org/wiki/Brian_Kilcline
+Q2408324,Brian Pinas,1978-12-29,,Rotterdam,Netherlands,,Attack - Left Winger,left,177,1997,1998,0,0,,,4381,https://en.wikipedia.org/wiki/Brian_Pinas
+Q4965117,Brian Reid,1970-06-15,,Paisley,,Scotland,,,,1994,1994,0,0,,,14808,https://en.wikipedia.org/wiki/Brian_Reid_(footballer)
+Q251895,Brian Tinnion,1968-02-23,,Stanley,,,,,,1986,1989,32,2,,,,https://en.wikipedia.org/wiki/Brian_Tinnion
+Q4965656,Brian Wilson,1947-04-14,,Newcastle upon Tyne,,,,,,1976,1979,31,6,,,,"https://en.wikipedia.org/wiki/Brian_Wilson_(footballer,_born_1957)"
+Q58323172,Bruno Guimarães,1997-11-16,,Rio de Janeiro,Brazil,Brazil,Midfield - Defensive Midfield,right,182,2022,2026,153,30,194,20,520624,https://en.wikipedia.org/wiki/Bruno_Guimar%C3%A3es
+Q4980028,Bryan Conlon,1943-01-14,2000-10-11,Shildon,,,,,,1961,1962,0,0,,,,https://en.wikipedia.org/wiki/Bryan_Conlon
+Q19668554,Callum Roberts,1997-04-14,,South Shields,,England,,,,2014,,,,,,288952,https://en.wikipedia.org/wiki/Callum_Roberts_(footballer)
+Q5022998,Callum Wilson,1992-02-27,,Coventry,England,England,Attack - Centre-Forward,right,180,2020,2025,113,47,130,49,123682,https://en.wikipedia.org/wiki/Callum_Wilson
+Q5024536,Calvin Zola,1984-12-31,,Kinshasa,,,,,,2003,2004,0,0,,,3269,https://en.wikipedia.org/wiki/Calvin_Zola
+Q1037408,Carl Cort,1977-11-01,,Southwark,,Guyana,,,,2000,2004,22,7,,,3093,https://en.wikipedia.org/wiki/Carl_Cort
+Q5040139,Carl Finnigan,1986-10-01,,Jarrow,England,,Attack - Centre-Forward,right,178,2003,2007,0,0,,,51665,https://en.wikipedia.org/wiki/Carl_Finnigan
+Q5040796,Carl Serrant,1975-09-12,,Bradford,,,,,,1998,2001,6,0,,,225606,https://en.wikipedia.org/wiki/Carl_Serrant
+Q221141,Caçapa,1976-05-29,,Lavras,,Brazil,CB,,,2007,2009,29,1,29,2,5340,https://en.wikipedia.org/wiki/Cl%C3%A1udio_Ca%C3%A7apa
+Q312354,Celestine Babayaro,1978-08-29,,Kaduna,Nigeria,Nigeria,Defender - Left-Back,left,175,2005,2008,47,1,,,3153,https://en.wikipedia.org/wiki/Celestine_Babayaro
+Q3196721,Chancel Mbemba,1994-08-08,,Kisangani,DR Congo,Democratic Republic of the Congo,Defender - Centre-Back,right,182,2015,2018,,,,,203348,https://en.wikipedia.org/wiki/Chancel_Mbemba
+Q2958643,"Charles Bunyan, Sr.",1869-01-26,1922-08-03,Campton,,,,,,1899,1902,0,0,,,,https://en.wikipedia.org/wiki/Charles_Bunyan_Sr.
+Q10557281,Charles Laverick,1881-01-01,,,,,,,,1901,1902,0,0,,,,https://en.wikipedia.org/wiki/Charles_Laverick
+Q19561487,Charles McGuigan,1901-01-01,1949-03-01,Thornley,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Charles_McGuigan
+Q72702946,Charles Murdoch,,,Scotland,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Charles_Murdoch_(footballer)
+Q113872,Charles N'Zogbia,1986-05-28,,Harfleur,France,France,Attack - Right Winger,left,171,2004,2009,118,9,157,9,22165,https://en.wikipedia.org/wiki/Charles_N%27Zogbia
+Q22097966,Charles Randall,1884-01-01,1916-09-27,Bearpark,,,,,,1908,1911,18,6,,,,https://en.wikipedia.org/wiki/Charles_Randall_(footballer)
+Q5084744,Charlie Crowe,1924-10-12,2010-02-27,Newcastle upon Tyne,,,LF,,,1944,1956,178,5,178,5,,https://en.wikipedia.org/wiki/Charlie_Crowe
+Q5085548,Charlie Spencer,1899-12-04,1953-02-09,Washington,,England,DF,,,1921,1928,161,8,175,1,,https://en.wikipedia.org/wiki/Charlie_Spencer
+Q437105,Charlie Wayman,1922-05-16,2006-02-26,Bishop Auckland,,,,,,1946,1947,47,32,,,1011087,https://en.wikipedia.org/wiki/Charlie_Wayman
+Q5085725,Charlie Woods,1941-03-18,,Whitehaven,,,,,,1960,1962,26,7,,,,https://en.wikipedia.org/wiki/Charlie_Woods_(footballer)
+Q5085726,Charlie Woollett,1920-11-25,2011-07-16,Dawdon,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Charlie_Woollett
+Q310668,Cheick Tioté,1986-06-21,2017-06-05,Yamoussoukro,,Ivory Coast,MF,,,2010,2017,,,141,1,33478,https://en.wikipedia.org/wiki/Cheick_Tiot%C3%A9
+Q20807409,Chris Duffy,1884-01-24,1971-09-01,Jarrow,,,,,,1906,1907,16,1,,,,"https://en.wikipedia.org/wiki/Chris_Duffy_(footballer,_born_1884)"
+Q2044857,Chris Guthrie,1953-09-07,,Hexham,,,,,,1971,1972,3,0,,,227251,https://en.wikipedia.org/wiki/Chris_Guthrie
+Q16194107,Chris Hedworth,1961-01-05,,Wallsend,,,,,,1982,1986,9,0,,,,https://en.wikipedia.org/wiki/Chris_Hedworth
+Q5106900,Chris Holland,1975-09-11,,Whalley,,,,,,1994,1996,3,0,,,34608,https://en.wikipedia.org/wiki/Chris_Holland
+Q110633710,Chris Swan,1900-12-04,1979-01-01,Byker,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Chris_Swan_(footballer)
+Q352878,Chris Waddle,1960-12-14,,"Felling, Tyne and Wear",,England,LW,,,1982,1985,,,191,52,101385,https://en.wikipedia.org/wiki/Chris_Waddle
+Q5108503,Chris Withe,1962-09-25,,Liverpool,,,,,,1980,1983,2,0,,,,https://en.wikipedia.org/wiki/Chris_Withe
+Q74548,Chris Wood,1991-12-07,,Auckland,New Zealand,New Zealand,Attack - Centre-Forward,right,191,2022,2023,35,4,,,108725,"https://en.wikipedia.org/wiki/Chris_Wood_(footballer,_born_1991)"
+Q919182,Christian Atsu,1992-01-10,2023-02-18,Ada Foah,,Ghana,MF,,,2016,2021,107,8,122,8,186997,https://en.wikipedia.org/wiki/Christian_Atsu
+Q548328,Christian Bassedas,1973-02-16,,Buenos Aires,,Argentina,,,,2000,2003,24,1,,,3294,https://en.wikipedia.org/wiki/Christian_Bassedas
+Q1775690,Christian Mouritsen,1988-12-03,,Tórshavn,,Faroe Islands,,,,2010,2010,,,,,61626,https://en.wikipedia.org/wiki/Christian_Mouritsen
+Q350976,Ciaran Clark,1989-09-26,,Harrow,Ireland,Republic of Ireland,Defender - Centre-Back,left,185,2016,2023,114,11,129,11,98240,https://en.wikipedia.org/wiki/Ciaran_Clark
+Q2603260,Clarence Acuña,1975-02-08,,Rancagua,,Chile,,,,2000,2003,46,6,,,3262,https://en.wikipedia.org/wiki/Clarence_Acu%C3%B1a
+Q5131194,Clem Rigg,1899-02-07,1966-01-01,Cornholme,,,,,,1929,1930,0,0,,,,https://en.wikipedia.org/wiki/Clem_Rigg
+Q61994443,Cliff Winter,1884-01-01,1918-10-27,Gateshead,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Cliff_Winter
+Q5144853,Colin Ayre,1956-03-14,2023-09-10,Ashington,,England,,,,1973,1975,0,0,,,291255,https://en.wikipedia.org/wiki/Colin_Ayre
+Q16012782,Colin Gibson,1923-09-16,1992-03-27,Normanby,,,,,,1948,1949,23,5,,,,"https://en.wikipedia.org/wiki/Colin_Gibson_(footballer,_born_1923)"
+Q2982639,Colin McMenamin,1981-02-12,,Glasgow,Scotland,,Attack - Centre-Forward,right,178,2000,2002,0,0,,,13942,https://en.wikipedia.org/wiki/Colin_McMenamin
+Q5145612,Colin Taylor,1940-08-24,2005-06-01,Stourbridge,,,,,,1963,1964,33,7,,,,"https://en.wikipedia.org/wiki/Colin_Taylor_(footballer,_born_1940)"
+Q5145639,Colin Veitch,1881-05-22,1938-08-26,Heaton,,England,CB,,,1899,1914,322,49,322,49,,https://en.wikipedia.org/wiki/Colin_Veitch
+Q5162275,Conor Newton,1991-10-17,,Newcastle upon Tyne,,,,,,2008,2014,0,0,,,222148,https://en.wikipedia.org/wiki/Conor_Newton
+Q190515,Craig Bellamy,1979-07-13,,Cardiff,Wales,Wales,Attack - Left Winger,right,173,2001,2005,93,28,128,42,3297,https://en.wikipedia.org/wiki/Craig_Bellamy
+Q177472,Craig Moore,1975-12-12,,Sydney,Australia,Australia,Defender - Centre-Back,,,2005,2007,31,0,,,11367,https://en.wikipedia.org/wiki/Craig_Moore
+Q5188036,Crosby Henderson,1885-05-12,1970-04-27,South Hylton,,,,,,1906,1908,0,0,,,,https://en.wikipedia.org/wiki/Crosby_Henderson
+Q3007795,Curtis Booth,1891-10-12,1949-10-29,Gateshead,,,,,,1913,,,,,,,https://en.wikipedia.org/wiki/Curtis_Booth
+Q902358,Curtis Good,1993-03-23,,Melbourne,,Australia,,,,2012,2018,,,,,179471,https://en.wikipedia.org/wiki/Curtis_Good
+Q18715764,Cyril Hunter,1898-02-08,1962-01-01,Pelaw,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Cyril_Hunter
+Q192971,Damien Duff,1979-03-02,,Ballyboden,Ireland,Republic of Ireland,Attack - Right Winger,left,177,2006,2009,69,5,86,6,3259,https://en.wikipedia.org/wiki/Damien_Duff
+Q5213217,Dan Burn,1992-05-09,,Blyth,England,England,Defender - Centre-Back,left,201,2022,,124,4,192,9,134270,https://en.wikipedia.org/wiki/Dan_Burn
+Q317756,Dan Gosling,1990-02-01,,Brixham,England,England,Midfield - Central Midfield,right,180,2010,2014,24,1,,,44983,https://en.wikipedia.org/wiki/Dan_Gosling
+tm532824,Dan Langley,2000-12-28,,Newcastle upon Tyne,England,,Goalkeeper,left,201,,,,,,,532824,
+Q5214484,Dan Taylor,1993-03-17,,Newcastle upon Tyne,,,,,,2011,2012,0,0,,,198588,"https://en.wikipedia.org/wiki/Dan_Taylor_(footballer,_born_1993)"
+Q23883938,Daniel Barlaser,1997-01-18,,Gateshead,England,England,Midfield - Defensive Midfield,right,184,2015,,,,,,256773,https://en.wikipedia.org/wiki/Daniel_Barlaser
+Q16543170,Daniel Cordone,1974-01-06,,General Rodríguez,,,,,,2000,2001,21,2,,,19960,https://en.wikipedia.org/wiki/Daniel_Cordone
+Q316721,Danny Guthrie,1987-04-18,,Shrewsbury,England,England,Midfield - Central Midfield,right,176,2008,2012,92,7,104,9,16716,https://en.wikipedia.org/wiki/Danny_Guthrie
+Q83498,Danny Rose,1990-07-02,,Doncaster,England,England,Defender - Left-Back,left,173,2020,2020,11,0,,,50174,"https://en.wikipedia.org/wiki/Danny_Rose_(footballer,_born_1990)"
+Q315294,Danny Simpson,1987-01-04,,Eccles,England,,Defender - Right-Back,right,176,2009,2013,123,1,137,2,37442,https://en.wikipedia.org/wiki/Danny_Simpson
+Q2533579,Darren Ambrose,1984-02-29,,Harlow,,,,,,2003,2005,37,5,,,4086,https://en.wikipedia.org/wiki/Darren_Ambrose
+Q5224807,Darren Bradshaw,1967-03-19,,Sheffield,,,,,,1989,1992,38,0,,,,https://en.wikipedia.org/wiki/Darren_Bradshaw_(English_footballer)
+Q716642,Darren Huckerby,1976-04-23,,Nottingham,,England,,,,1995,1996,1,0,,,3136,https://en.wikipedia.org/wiki/Darren_Huckerby
+Q2538027,Darren Jackson,1966-07-25,,Edinburgh,,Scotland,,,,1986,1988,69,7,,,103643,https://en.wikipedia.org/wiki/Darren_Jackson_(Scottish_footballer)
+Q11964777,Darren Lough,1989-09-23,,,,,,,,,,,,,,62075,
+Q3379996,Darren Peacock,1968-02-03,,Bristol,England,,Defender - Centre-Back,right,188,1994,1998,133,2,178,4,107099,https://en.wikipedia.org/wiki/Darren_Peacock
+Q5225324,Darron McDonough,1962-11-07,,Antwerp,,,,,,1991,1992,3,0,,,373502,https://en.wikipedia.org/wiki/Darron_McDonough
+Q196069,Daryl Janmaat,1989-07-22,,Leidschendam,,Netherlands,,,,2014,2016,71,3,,,60744,https://en.wikipedia.org/wiki/Daryl_Janmaat
+Q2447742,Daryl Murphy,1983-03-15,,Waterford,Ireland,Republic of Ireland,Attack - Centre-Forward,left,189,2016,2017,15,5,,,31312,https://en.wikipedia.org/wiki/Daryl_Murphy
+Q5226242,Daryl Smylie,1985-09-10,,Richhill,Northern Ireland,,Midfield - Attacking Midfield,right,185,2005,2006,0,0,,,40885,https://en.wikipedia.org/wiki/Daryl_Smylie
+Q282812,Dave Beasant,1959-03-20,,Willesden,,England,,,,1988,1989,20,0,,,10384,https://en.wikipedia.org/wiki/Dave_Beasant
+Q5228320,Dave Bell,1909-12-24,1986-04-16,Gorebridge,,,,,,1930,,,,,,,https://en.wikipedia.org/wiki/Dave_Bell
+Q18763965,Dave Clarke,1949-07-24,,Newcastle upon Tyne,,,,,,1967,1969,0,0,,,,https://en.wikipedia.org/wiki/Dave_Clarke_(English_footballer)
+Q5228641,Dave Davidson,1905-06-04,1969-05-30,Aberdeen,,,,,,1930,1937,128,0,,,,https://en.wikipedia.org/wiki/Dave_Davidson_(footballer)
+wpdave-elliott,Dave Elliott,,,,,,MF,,,1966,1971,,,90,4,,
+Q16029908,Dave Gardner,1873-03-31,1931-11-05,Glasgow,,Scotland,,,,1899,1902,76,2,,,,https://en.wikipedia.org/wiki/Dave_Gardner_(footballer)
+Q5228960,Dave Hilley,1938-12-20,,Glasgow,,Scotland,IF,,,1962,1967,194,31,194,31,,https://en.wikipedia.org/wiki/Dave_Hilley
+Q5228986,Dave Hollins,1938-02-04,,Bangor,,Wales,GK,,,1960,1966,112,0,112,0,324436,https://en.wikipedia.org/wiki/Dave_Hollins_(footballer)
+Q1175706,Dave Mitchell,1962-06-13,,Glasgow,,Australia,,,,1990,1991,4,2,,,110321,https://en.wikipedia.org/wiki/Dave_Mitchell_(soccer)
+Q56253655,Dave Turner,1943-09-07,,Retford,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Dave_Turner_(footballer,_born_1943)"
+Q1173381,Dave Watson,1961-11-20,,Liverpool,,England,,,,,,,,,,135911,https://en.wikipedia.org/wiki/Dave_Watson
+Q19560044,David Barton,1959-05-09,,Bishop Auckland,,,CB,,,1977,1983,102,5,110,6,,https://en.wikipedia.org/wiki/David_Barton_(footballer)
+Q362555,David Batty,1968-12-02,,Leeds,,England,MF,,,1996,1998,83,3,113,4,3295,https://en.wikipedia.org/wiki/David_Batty
+Q5231262,David Beharall,1979-03-08,,Newcastle upon Tyne,,,,,,1998,2002,6,0,,,225604,https://en.wikipedia.org/wiki/David_Beharall
+Q10514151,David Boyle,1929-04-24,2009-11-16,North Shields,,,,,,1947,1949,0,0,,,,https://en.wikipedia.org/wiki/David_Boyle_(footballer)
+tm12657,David Cowan,1982-03-05,,Penrith,England,,Defender - Right-Back,right,181,,,,,,,12657,
+Q5232633,David Craig,1944-06-08,,Belfast,,Northern Ireland,RB,,,1962,1978,351,8,412,12,253804,https://en.wikipedia.org/wiki/David_Craig_(Northern_Irish_footballer)
+Q16151679,David Crosson,1952-11-24,,Bishop Auckland,,,,,,1973,1975,6,0,,,,https://en.wikipedia.org/wiki/David_Crosson
+Q902611,David Edgar,1987-05-19,,Kitchener,Canada,Canada,Defender - Centre-Back,both,191,2005,2009,19,2,,,44910,"https://en.wikipedia.org/wiki/David_Edgar_(soccer,_born_1987)"
+Q5233533,David Fairhurst,1906-07-20,1972-10-26,Blyth,,England,FB,,,1929,1946,266,2,285,2,418212,https://en.wikipedia.org/wiki/David_Fairhurst
+Q42601,David Ginola,1967-01-25,,Gassin,France,France,Attack - Left Winger,right,186,1995,1997,58,6,75,7,104897,https://en.wikipedia.org/wiki/David_Ginola
+Q2606601,David Kelly,1965-11-25,,Birmingham,,Republic of Ireland,FW,,,1991,1993,70,35,70,35,102499,https://en.wikipedia.org/wiki/David_Kelly_(association_footballer)
+Q5236381,David Lawson,1947-12-22,,Wallsend,,,,,,1966,1967,0,0,,,255147,https://en.wikipedia.org/wiki/David_Lawson_(footballer)
+Q1175594,David McCreery,1957-09-16,,Belfast,,Northern Ireland,DM,,,1982,1989,272,2,243,2,117757,https://en.wikipedia.org/wiki/David_McCreery
+Q18736923,David McKellar,1956-05-22,,Irvine,,,,,,1986,1986,10,0,,,,https://en.wikipedia.org/wiki/David_McKellar
+Q5237422,David McLean,1957-11-24,,Newcastle upon Tyne,,,,,,1975,1978,9,0,,,774827,"https://en.wikipedia.org/wiki/David_McLean_(footballer,_born_1957)"
+Q18350634,David McMahon,1981-01-17,,Dublin,,,,,,2000,2001,0,0,,,548739,https://en.wikipedia.org/wiki/David_McMahon_(association_footballer)
+Q5237585,David Mills,1951-12-06,,Whitby,,,,,,1981,1984,39,9,,,479844,https://en.wikipedia.org/wiki/David_Mills_(footballer)
+Q5239135,David Robinson,1969-11-27,,Newcastle upon Tyne,,,,,,1988,1992,8,0,,,,"https://en.wikipedia.org/wiki/David_Robinson_(footballer,_born_1969)"
+Q298484,David Rozehnal,1980-07-05,,Šternberk,Czech Republic,Czech Republic,Defender - Centre-Back,right,191,2007,2008,21,0,,,9659,https://en.wikipedia.org/wiki/David_Rozehnal
+Q18350669,David Smyth,1914-01-01,,Clydebank,,,,,,1936,1937,0,0,,,,https://en.wikipedia.org/wiki/David_Smyth_(footballer)
+Q3018876,David Terrier,1973-08-04,,Verdun,France,,Defender - Centre-Back,right,180,1998,1999,0,0,,,5735,https://en.wikipedia.org/wiki/David_Terrier
+Q5241170,David Willis,1881-07-16,1949-05-26,Byker,,,,,,1907,1913,95,3,,,,https://en.wikipedia.org/wiki/David_Willis_(English_footballer)
+Q5241375,David Young,1945-11-12,2026-01-18,Newcastle upon Tyne,,,,,,1964,1973,43,2,,,,"https://en.wikipedia.org/wiki/David_Young_(footballer,_born_1945)"
+Q296033,Davide Santon,1991-01-02,,Portomaggiore,Italy,Italy,Defender - Left-Back,right,187,2011,2015,82,1,,,84344,https://en.wikipedia.org/wiki/Davide_Santon
+Q6381120,DeAndre Yedlin,1993-07-09,,Seattle,United States,United States,Defender - Right-Back,right,173,2016,2021,,,125,5,255916,https://en.wikipedia.org/wiki/DeAndre_Yedlin
+Q296341,Demba Ba,1985-05-25,,Sèvres,Senegal,Senegal,Attack - Centre-Forward,right,189,2011,2013,54,29,58,29,40205,https://en.wikipedia.org/wiki/Demba_Ba
+Q27929710,Derek Bell,1963-12-19,,Newcastle upon Tyne,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Derek_Bell_(footballer,_born_1963)"
+Q5261897,Derek Craig,1952-07-28,,Hexham,,,,,,1969,1975,2,0,,,,https://en.wikipedia.org/wiki/Derek_Craig
+Q19578226,Derek Weddle,1935-12-27,2023-03-11,Newcastle upon Tyne,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Derek_Weddle
+Q5263458,Des Hamilton,1976-08-15,,Bradford,,,,,,1997,2001,12,0,,,107087,https://en.wikipedia.org/wiki/Des_Hamilton
+Q5272725,Dick Burke,1920-10-28,2004-01-01,Ashton-under-Lyne,,,,,,1946,1946,15,0,,,,"https://en.wikipedia.org/wiki/Dick_Burke_(footballer,_born_1920)"
+Q5272782,Dick Conner,1931-08-13,1999-05-01,Jarrow,,,,,,1950,1951,0,0,,,,https://en.wikipedia.org/wiki/Dick_Conner
+Q122170,Dick Keith,1933-05-15,1967-02-28,Belfast,,Northern Ireland,RB,,,1957,1964,223,2,223,4,247093,https://en.wikipedia.org/wiki/Dick_Keith
+Q5273292,Dick Pudan,1881-01-01,1957-01-01,West Ham,,,,,,1907,1909,24,0,,,,https://en.wikipedia.org/wiki/Dick_Pudan
+Q5273318,Dick Roberts,1878-03-30,1931-03-05,Redditch,,,,,,1901,1904,54,18,,,,"https://en.wikipedia.org/wiki/Dick_Roberts_(footballer,_born_1878)"
+Q927760,Didier Domi,1978-05-02,,Sarcelles,France,France,Defender - Left-Back,left,179,1998,2001,55,3,,,3965,https://en.wikipedia.org/wiki/Didier_Domi
+Q463146,Diego Gavilán,1980-03-01,,Asunción,Paraguay,Paraguay,Midfield - Central Midfield,right,177,2000,2003,7,1,,,4087,https://en.wikipedia.org/wiki/Diego_Gavil%C3%A1n
+Q155903,Dietmar Hamann,1973-08-27,,Waldsassen,Germany,Germany,Midfield - Defensive Midfield,,,1998,1999,23,4,,,919,https://en.wikipedia.org/wiki/Dietmar_Hamann
+Q20635162,Don Harnby,1923-07-20,2009-10-24,Hurworth-on-Tees,,,,,,1945,1947,0,0,,,,https://en.wikipedia.org/wiki/Don_Harnby
+Q18352269,Don Toase,1929-12-31,1992-01-01,Darlington,,,,,,1948,1951,0,0,,,,https://en.wikipedia.org/wiki/Don_Toase
+Q5301033,Doug Wright,1917-04-29,1992-12-28,Rochford,,,,,,1938,1946,74,1,,,,https://en.wikipedia.org/wiki/Doug_Wright_(footballer)
+Q465623,Duncan Ferguson,1971-12-27,,Stirling,,Scotland,,,,1998,2000,30,8,,,3239,https://en.wikipedia.org/wiki/Duncan_Ferguson
+Q16007411,Duncan Hutchison,1904-03-03,1973-01-01,Kelty,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Duncan_Hutchison
+Q5314546,Duncan Neale,1939-10-01,,Worthing,,,,,,1960,1963,88,8,,,,https://en.wikipedia.org/wiki/Duncan_Neale
+tm196522,Dwight Gayle,1989-10-17,,London,England,,Attack - Centre-Forward,right,174,,,,,122,34,196522,
+Q59588499,Ebor Reed,1899-11-30,1971-01-01,Spennymoor,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Ebor_Reed
+Q5335997,Eddie Edgar,1956-10-31,,Jarrow,,,,,,1974,1976,1,0,,,,https://en.wikipedia.org/wiki/Eddie_Edgar
+Q5339931,Edmund Wood,1903-02-10,1986-06-01,Kings Norton,,,,,,1928,1930,9,0,,,,https://en.wikipedia.org/wiki/Edmund_Wood_(footballer)
+Q16015113,Edward Copeland,1921-05-19,2001-07-12,Hetton-le-Hole,,,,,,1939,1944,20,3,,,,https://en.wikipedia.org/wiki/Edward_Copeland
+Q23688953,Edward Ward,1895-06-14,1971-01-01,Whitehaven,,,,,,1920,,,,,,,https://en.wikipedia.org/wiki/Edward_Ward_(footballer)
+Q318918,Edwin Dutton,1890-04-08,1972-05-24,Międzylesie,,Germany,,,,1918,1924,,,,,495139,https://en.wikipedia.org/wiki/Edwin_Dutton
+Q61594873,Elias Sørensen,1999-09-18,,Sjunkeby,Denmark,Denmark,Attack - Left Winger,right,189,,,,,,,422930,https://en.wikipedia.org/wiki/Elias_S%C3%B8rensen
+Q104762954,Elliot Anderson,2002-11-06,,Whitley Bay,England,England,Midfield - Central Midfield,right,179,2019,2024,44,0,,,567576,https://en.wikipedia.org/wiki/Elliot_Anderson
+Q5371332,Emil Krafth,1994-08-02,,Ljungby,Sweden,Sweden,Defender - Right-Back,right,184,2019,2026,84,1,105,1,184528,https://en.wikipedia.org/wiki/Emil_Krafth
+Q60596,Emmanuel Rivière,1990-03-03,,Le Lamentin,Martinique,Martinique,Attack - Centre-Forward,right,182,2014,2017,26,1,,,61637,https://en.wikipedia.org/wiki/Emmanuel_Rivi%C3%A8re
+Q202569,Emre Belözoğlu,1980-09-07,,Zeytinburnu,Türkiye,Turkey,Midfield - Central Midfield,left,170,2005,2008,58,5,80,6,5782,https://en.wikipedia.org/wiki/Emre_Bel%C3%B6zo%C4%9Flu
+Q1781828,Eric Keen,1910-10-04,1984-07-01,Newcastle upon Tyne,,,,,,1926,1930,1,0,,,776164,https://en.wikipedia.org/wiki/Eric_Keen
+Q5393198,Ernest Hall,1916-08-06,1944-07-07,Crawcrook,,,,,,1935,1935,2,0,,,,https://en.wikipedia.org/wiki/Ernest_Hall_(footballer)
+Q1179019,Ernie Taylor,1925-09-02,1985-04-09,Sunderland,,,IF,,,1942,1951,107,19,107,19,290214,"https://en.wikipedia.org/wiki/Ernie_Taylor_(footballer,_born_1925)"
+Q5394806,Ernie Whittle,1925-11-25,1998-01-01,Lanchester,,,,,,1944,,,,,,,https://en.wikipedia.org/wiki/Ernie_Whittle
+Q133248014,Ewen Jaouen,2005-12-29,,Paris,,France,,,,2026,,0,0,,,923757,https://en.wikipedia.org/wiki/Ewen_Jaouen
+Q673691,Fabian Schär,1991-12-20,,Wil,Switzerland,Switzerland,Defender - Centre-Back,right,186,2018,,211,18,251,22,135343,https://en.wikipedia.org/wiki/Fabian_Sch%C3%A4r
+Q920749,Fabrice Pancrate,1980-05-02,,14th arrondissement of Paris,,France,,,,2009,2010,16,1,,,6267,https://en.wikipedia.org/wiki/Fabrice_Pancrate
+Q215831,Fabricio Coloccini,1982-01-22,,Alta Gracia,Argentina,Argentina,Defender - Centre-Back,right,184,2008,2016,,,263,7,6150,https://en.wikipedia.org/wiki/Fabricio_Coloccini
+Q1257196,Facundo Ferreyra,1991-03-14,,Lomas de Zamora,Argentina,Argentina,Attack - Centre-Forward,right,185,2014,2015,0,0,,,93795,https://en.wikipedia.org/wiki/Facundo_Ferreyra
+Q361409,Faustino Asprilla,1969-11-10,,Tuluá,,Colombia,FW,,,1996,1998,48,9,48,12,102150,https://en.wikipedia.org/wiki/Faustino_Asprilla
+Q713501,Federico Fernández,1989-02-21,,Tres Algarrobos,Argentina,Argentina,Defender - Centre-Back,right,189,2018,2022,,,89,2,85475,https://en.wikipedia.org/wiki/Federico_Fern%C3%A1ndez_(footballer)
+Q5450548,Finlay Speedie,1880-08-18,1953-02-05,Dumbarton,,Scotland,,,,1906,1908,52,13,,,,https://en.wikipedia.org/wiki/Finlay_Speedie
+Q10668,Fitz Hall,1980-12-20,,Walthamstow,England,,Defender - Centre-Back,right,193,2010,2010,7,0,,,6580,https://en.wikipedia.org/wiki/Fitz_Hall
+tm127108,Florian Lejeune,1991-05-20,,Paris,France,,Defender - Centre-Back,right,190,,,,,,,127108,
+Q27476,Florian Thauvin,1993-01-26,,Orléans,France,France,Attack - Second Striker,left,181,2015,2016,13,0,,,184892,https://en.wikipedia.org/wiki/Florian_Thauvin
+Q47660,Francisco Ernandi Lima da Silva,1959-07-02,,Chaval,,Brazil,,,,1987,1989,54,20,,,481134,"https://en.wikipedia.org/wiki/Mirandinha_(footballer,_born_1959)"
+Q1442441,Franck Dumas,1968-01-09,,Bayeux,,,,,,1999,2000,12,0,,,149391,https://en.wikipedia.org/wiki/Franck_Dumas
+Q5485465,Frank Brennan,1924-04-23,1997-03-05,Annathill,,Scotland,DF,,,1946,1956,318,3,349,3,768967,https://en.wikipedia.org/wiki/Frank_Brennan_(footballer)
+Q961718,Frank Clark,1943-09-09,,Rowlands Gill,,,LB,,,1962,1975,389,0,464,2,244554,https://en.wikipedia.org/wiki/Frank_Clark_(footballer)
+Q3751836,Frank Hudspeth,1890-04-20,1963-02-05,Percy Main,,England,CB,,,1910,1929,472,37,472,37,,https://en.wikipedia.org/wiki/Frank_Hudspeth
+Q562658,Frank Pingel,1964-05-09,,Aarhus,,Denmark,,,,1988,1989,28,2,,,6729,https://en.wikipedia.org/wiki/Frank_Pingel
+Q1003541,Frank Wiafe Danquah,1989-10-14,,Amsterdam,Netherlands,,Attack - Centre-Forward,right,185,2008,2010,0,0,,,62097,https://en.wikipedia.org/wiki/Frank_Wiafe_Danquah
+Q3752126,Franz Carr,1966-09-24,,Preston,,,,,,1991,1993,25,3,,,222286,https://en.wikipedia.org/wiki/Franz_Carr
+Q348813,Fraser Forster,1988-03-17,,Hexham,England,England,Goalkeeper,right,201,2006,2012,0,0,,,52570,https://en.wikipedia.org/wiki/Fraser_Forster
+Q5495023,Fred Dunmore,1911-01-01,1991-01-01,South Shields,,,,,,1929,1930,0,0,,,,https://en.wikipedia.org/wiki/Fred_Dunmore
+Q5495885,Fred Mavin,1884-01-01,1957-01-01,Newcastle upon Tyne,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Fred_Mavin
+Q5495938,Fred Middleton,1930-02-02,2016-04-08,West Hartlepool,,,,,,1948,1954,0,0,,,,https://en.wikipedia.org/wiki/Fred_Middleton
+Q5496283,Fred Smallwood,1910-09-16,1965-12-01,Brynteg,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Fred_Smallwood
+Q5496431,Fred Turnbull,1888-01-01,1959-01-01,Wallsend,,,,,,1909,1911,0,0,,,,"https://en.wikipedia.org/wiki/Fred_Turnbull_(footballer,_born_1888)"
+Q20127322,Freddie Woodman,1997-03-04,,Croydon,England,England,Goalkeeper,right,188,2014,,0,0,,,226049,https://en.wikipedia.org/wiki/Freddie_Woodman
+Q5498383,Frederick Mearns,1879-03-31,1931-01-22,Sunderland,,,,,,1913,1913,,,,,,https://en.wikipedia.org/wiki/Frederick_Mearns
+Q1708981,Fumaça,1976-07-15,,Belém,,Brazil,,,,1999,2000,5,0,,,37844,"https://en.wikipedia.org/wiki/Fuma%C3%A7a_(footballer,_born_1976)"
+Q298713,Gabriel Obertan,1989-02-26,,Paris,France,France,Attack - Right Winger,right,186,2011,2016,58,2,,,43261,https://en.wikipedia.org/wiki/Gabriel_Obertan
+Q2881765,Garry Brady,1976-09-07,,Glasgow,,,,,,1998,2001,9,0,,,12822,https://en.wikipedia.org/wiki/Garry_Brady
+Q5524749,Gary Brazil,1962-09-19,,Royal Tunbridge Wells,,,,,,1989,1990,23,2,,,224064,https://en.wikipedia.org/wiki/Gary_Brazil
+Q334628,Gary Caldwell,1982-04-12,,Stirling,Scotland,Scotland,Defender - Centre-Back,right,185,2001,2004,0,0,,,3791,https://en.wikipedia.org/wiki/Gary_Caldwell
+Q5525352,Gary Kelly,1966-08-03,,Preston,,,,,,1984,1989,53,0,,,305993,"https://en.wikipedia.org/wiki/Gary_Kelly_(footballer,_born_1966)"
+Q1337010,Gary Megson,1959-05-02,,Manchester,,England,,,,1984,1985,24,1,,,177126,https://en.wikipedia.org/wiki/Gary_Megson
+Q18737037,Gary Nicholson,1960-11-04,,Hexham,,,,,,1978,1981,12,0,,,,https://en.wikipedia.org/wiki/Gary_Nicholson_(footballer)
+Q202153,Gary Speed,1969-09-08,2011-11-27,Mancot,Wales,Wales,Midfield - Central Midfield,,,1998,2004,213,29,284,40,3459,https://en.wikipedia.org/wiki/Gary_Speed
+Q5528209,Gavin Maguire,1967-11-24,,Hammersmith,,Wales,,,,1992,1992,3,0,,,181600,https://en.wikipedia.org/wiki/Gavin_Maguire
+Q3380736,Gavin Peacock,1967-11-18,,Eltham,,,AM/FW,,,1990,1993,105,35,119,42,175582,https://en.wikipedia.org/wiki/Gavin_Peacock
+Q26343,Gaël Bigirimana,1993-10-22,,Bujumbura,,Burundi,,,,2012,2016,13,1,,,158697,https://en.wikipedia.org/wiki/Ga%C3%ABl_Bigirimana
+Q27333463,Geoff Allen,1946-11-10,,Newcastle upon Tyne,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Geoff_Allen_(footballer)
+Q5534252,Geoff Nulty,1949-02-13,,Prescot,,,MF,,,1974,1978,101,11,101,11,177224,https://en.wikipedia.org/wiki/Geoff_Nulty
+Q23071388,George Adams,1850-01-01,2000-01-01,Ayrshire,,,,,,1896,1897,13,1,,,,
+Q56824820,George Dalton,1941-09-04,,,,,,,,,,,,,,,https://en.wikipedia.org/wiki/George_Dalton
+Q709041,George Eastham,1936-09-23,2024-12-20,Blackpool,,,FW,,,1956,1960,124,29,129,34,176525,https://en.wikipedia.org/wiki/George_Eastham
+Q5540217,George Hannah,1928-12-11,1990-05-05,Liverpool,,,FW,,,1949,1957,167,41,175,43,,"https://en.wikipedia.org/wiki/George_Hannah_(footballer,_born_1928)"
+Q5540568,George Heslop,1940-07-01,2006-09-17,Dudley,,,,,,1960,1962,27,0,,,251251,https://en.wikipedia.org/wiki/George_Heslop
+Q5540718,George Hope,1954-04-04,,Haltwhistle,,,,,,1973,1974,6,1,,,,"https://en.wikipedia.org/wiki/George_Hope_(footballer,_born_1954)"
+Q4587827,George Jobey,1885-07-13,1962-05-09,Newcastle upon Tyne,,,,,,1906,1913,,,,,,https://en.wikipedia.org/wiki/George_Jobey
+Q5541344,George King,1923-01-05,2009-01-01,Warkworth,,,,,,1946,1947,2,0,,,,"https://en.wikipedia.org/wiki/George_King_(footballer,_born_1923)"
+Q5541851,George Lowrie,1919-12-19,1989-05-03,Tonypandy,,Wales,,,,1948,1949,12,5,,,,https://en.wikipedia.org/wiki/George_Lowrie
+Q2067043,George Luke,1933-12-17,2010-03-24,Newcastle upon Tyne,,,,,,1950,1961,27,4,,,,"https://en.wikipedia.org/wiki/George_Luke_(footballer,_born_1933)"
+Q16012288,George Mathison,1909-11-24,1989-04-19,Walker,,,,,,1926,1933,20,0,,,,https://en.wikipedia.org/wiki/George_Mathison
+Q26212409,George Moses,1920-09-11,1987-06-20,High Spen,,,,,,,,,,,,,https://en.wikipedia.org/wiki/George_Moses
+Q5542847,George Nevin,1907-12-16,1973-01-01,Lintz,,,,,,1928,1930,6,0,,,,https://en.wikipedia.org/wiki/George_Nevin
+Q924959,George Robledo,1926-04-14,1989-04-01,Iquique,,Chile,FW,,,1949,1953,146,82,166,91,249421,https://en.wikipedia.org/wiki/George_Robledo
+Q18127561,George Robson,1908-06-17,1982-01-01,Newcastle upon Tyne,,,,,,1925,1928,0,0,,,,"https://en.wikipedia.org/wiki/George_Robson_(footballer,_born_1905)"
+Q5544368,George Scott,1904-08-14,1976-01-01,Consett,,,,,,1929,1930,7,2,,,,"https://en.wikipedia.org/wiki/George_Scott_(footballer,_born_1904)"
+Q5544646,George Smith,1945-10-07,,Newcastle upon Tyne,,,,,,1963,1965,0,0,,,,"https://en.wikipedia.org/wiki/George_Smith_(footballer,_born_1945)"
+Q5544866,George Stobbart,1921-01-09,1995-01-23,Morpeth,,,,,,1946,1949,66,21,,,,https://en.wikipedia.org/wiki/George_Stobbart_(footballer)
+Q5545179,George Thompson,1884-03-23,1950-01-01,South Shields,,,,,,1910,1911,0,0,,,,"https://en.wikipedia.org/wiki/George_Thompson_(footballer,_born_1884)"
+Q5546069,George Watkin,1944-04-14,,Chopwell,,,,,,1962,1963,1,0,,,,https://en.wikipedia.org/wiki/George_Watkin
+Q5546408,George Wilson,1882-09-16,1960-06-02,Lochgelly,,,LW,,,,,,,218,33,,"https://en.wikipedia.org/wiki/George_Wilson_(footballer,_born_1883)"
+Q22019269,George Woolston Pyke,1893-08-28,1977-01-01,Gateshead,,,,,,1913,1922,13,3,,,,https://en.wikipedia.org/wiki/George_Woolston_Pyke
+Q372379,Georginio Wijnaldum,1990-11-11,,Rotterdam,Netherlands,Netherlands,Midfield - Central Midfield,right,175,2015,2016,38,11,40,11,49499,https://en.wikipedia.org/wiki/Georginio_Wijnaldum
+Q204230,Geremi,1978-12-20,,Bafoussam,Cameroon,Cameroon,Midfield - Right Midfield,right,180,2007,2009,49,2,54,3,3374,https://en.wikipedia.org/wiki/Geremi
+Q180283,Giorgos Georgiadis,1972-03-08,,Kavala,Greece,Greece,Attack - Right Winger,right,173,1998,1999,10,1,,,9678,"https://en.wikipedia.org/wiki/Georgios_Georgiadis_(footballer,_born_1972)"
+Q221216,Giuseppe Rossi,1987-02-01,,Teaneck,Italy,Italy,Attack - Centre-Forward,left,173,2006,2007,22,0,,,19104,https://en.wikipedia.org/wiki/Giuseppe_Rossi
+Q16016637,Glen Wilson,1929-07-02,2005-11-08,Winlaton,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Glen_Wilson_(footballer)
+Q5568917,Glenn Keeley,1954-09-01,,Barking,,,,,,1974,1976,44,2,,,222953,https://en.wikipedia.org/wiki/Glenn_Keeley_(footballer)
+Q725416,Glenn Roeder,1955-12-13,2021-02-28,Woodford,,England,CB,,,1983,1989,193,8,216,10,480740,https://en.wikipedia.org/wiki/Glenn_Roeder
+Q684371,Glyn Hodges,1963-04-30,,Streatham,,Wales,,,,1987,1987,7,0,,,221987,https://en.wikipedia.org/wiki/Glyn_Hodges
+Q5585300,Gordon Hodgson,1952-10-13,1999-04-01,Newcastle upon Tyne,,,,,,1971,1974,9,0,,,,"https://en.wikipedia.org/wiki/Gordon_Hodgson_(footballer,_born_1952)"
+Q10553865,Gordon Hughes,1936-06-19,,Washington,,,FW,,,1956,1963,133,18,133,18,,https://en.wikipedia.org/wiki/Gordon_Hughes
+Q5585510,Gordon Marshall,1939-07-02,2025-02-06,Farnham,,,GK,,,1963,1968,177,0,187,0,298938,"https://en.wikipedia.org/wiki/Gordon_Marshall_(footballer,_born_1939)"
+Q134961593,Grace Boyes,,,South Shields,,England,,,,2022,,,,,,,
+Q5592718,Graham Clapham,1947-09-23,,Lincoln,,,,,,1965,1967,0,0,,,,https://en.wikipedia.org/wiki/Graham_Clapham
+Q5593115,Graham Oates,1949-03-14,,Bradford,,,,,,1976,1978,35,3,,,498206,"https://en.wikipedia.org/wiki/Graham_Oates_(footballer,_born_1949)"
+Q56249765,Graham Winstanley,1948-01-20,,Croxdale,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Graham_Winstanley
+Q1362064,Grant Hanley,1991-11-20,,Dumfries,Scotland,Scotland,Defender - Centre-Back,right,188,2016,2017,10,1,,,121385,https://en.wikipedia.org/wiki/Grant_Hanley
+Q5622073,Guy Bates,1985-10-31,,Newcastle upon Tyne,,,,,,2004,2005,0,0,,,41915,https://en.wikipedia.org/wiki/Guy_Bates
+Q314643,Habib Beye,1977-10-19,,Suresnes,Senegal,Senegal,Defender - Right-Back,right,182,2007,2009,52,1,,,3923,https://en.wikipedia.org/wiki/Habib_Beye
+Q917958,Haris Vučkić,1992-08-21,,Ljubljana,Slovenia,Slovenia,Attack - Second Striker,left,188,2009,2015,7,0,,,76560,https://en.wikipedia.org/wiki/Haris_Vu%C4%8Dki%C4%87
+tm559130,Harrison Ashby,2001-11-14,,Milton Keynes,Scotland,,Defender - Right-Back,right,179,,,,,,,559130,
+Q5667236,Harry Bedford,1899-10-15,1976-06-24,Chesterfield,,England,,,,1930,1932,30,17,,,,https://en.wikipedia.org/wiki/Harry_Bedford_(footballer)
+Q5667545,Harry Brown,1883-11-11,1934-02-09,Northampton,,,,,,1906,1907,24,8,,,,"https://en.wikipedia.org/wiki/Harry_Brown_(footballer,_born_1883)"
+Q30610596,Harry Harrison,1893-11-21,1975-10-30,Redcar,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Harry_Harrison_(English_footballer)
+Q18160625,Harry Houlahan,1930-02-14,2018-03-05,Coundon,,,,,,1951,1952,0,0,,,,https://en.wikipedia.org/wiki/Harry_Houlahan
+Q5670090,Harry Johnson,1913-08-08,1976-01-01,Walker,,,,,,1933,1937,5,0,,,,"https://en.wikipedia.org/wiki/Harry_Johnson_(footballer,_born_1913)"
+Q5670563,Harry Leonard,1886-07-01,1951-11-03,Sunderland,,,,,,1907,1908,0,0,,,,"https://en.wikipedia.org/wiki/Harry_Leonard_(footballer,_born_1886)"
+Q5671008,Harry McMenemy,1912-03-26,1997-01-01,Glasgow,,,FW,,,1931,1937,138,34,149,37,,https://en.wikipedia.org/wiki/Harry_McMenemy
+Q5672763,Harry Taylor,1889-08-07,1960-01-01,Stoke-on-Trent,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Harry_Taylor_(footballer,_born_1892)"
+Q28208501,Harry Taylor,1935-10-06,2017-01-05,Gateshead,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Harry_Taylor_(footballer,_born_1935)"
+Q5672956,Harry Tyrer,1868-07-26,1935-01-01,Halsall,,,,,,1898,1899,0,0,,,,"https://en.wikipedia.org/wiki/Harry_Tyrer_(footballer,_born_1868)"
+Q10429587,Harry Wake,1901-01-21,1981-01-01,Seaton Delaval,,,,,,1919,1923,3,0,,,,https://en.wikipedia.org/wiki/Harry_Wake
+Q5673202,Harry Ware,1911-10-22,1970-10-28,Birmingham,,,,,,1935,1936,44,9,,,,https://en.wikipedia.org/wiki/Harry_Ware
+Q27974879,Harvey Barnes,1997-12-09,,Burnley,England,England,Attack - Left Winger,right,182,2023,,54,14,119,26,398065,https://en.wikipedia.org/wiki/Harvey_Barnes
+Q1928,Hatem Ben Arfa,1987-03-07,,Clamart,,France,FW,,,2010,2015,76,13,86,14,18900,https://en.wikipedia.org/wiki/Hatem_Ben_Arfa
+Q32091,Henri Saivet,1990-10-26,,Dakar,Senegal,Senegal,Midfield - Attacking Midfield,right,175,2016,2021,,,,,51540,https://en.wikipedia.org/wiki/Henri_Saivet
+Q3787223,Howard Gayle,1958-05-18,,Toxteth,,,,,,1982,1983,8,2,,,176088,https://en.wikipedia.org/wiki/Howard_Gayle
+Q958040,Hughie Gallacher,1903-02-02,1957-06-11,Bellshill,,Scotland,FW,,,1925,1930,160,133,174,143,776712,https://en.wikipedia.org/wiki/Hughie_Gallacher
+Q294963,Hugo Viana,1983-01-15,,Barcelos,,Portugal,,,,2002,2005,39,2,,,3480,https://en.wikipedia.org/wiki/Hugo_Viana
+Q667306,Hélder Cristóvão,1971-03-21,,Luanda,,Portugal,,,,1999,2000,8,1,,,13214,"https://en.wikipedia.org/wiki/H%C3%A9lder_(footballer,_born_1971)"
+Q5564310,Ian Baird,1964-04-01,,Rotherham,,,,,,1984,1984,5,1,,,203622,https://en.wikipedia.org/wiki/Ian_Baird
+Q3791464,Ian Bennett,1971-10-10,,Worksop,England,,Goalkeeper,,183,1989,1991,0,0,,,3299,https://en.wikipedia.org/wiki/Ian_Bennett_(footballer)
+Q5980951,Ian Bogie,1967-12-06,,Newcastle upon Tyne,,,,,,1985,1989,14,0,,,481136,https://en.wikipedia.org/wiki/Ian_Bogie
+Q5981378,Ian Davies,1957-03-29,,Bristol,,,,,,1979,1982,75,3,,,,https://en.wikipedia.org/wiki/Ian_Davies_(footballer)
+Q2468456,Ian Mitchell,1946-05-09,1996-04-02,Falkirk,,Scotland,,,,1970,,,,,,,https://en.wikipedia.org/wiki/Ian_Mitchell_(footballer)
+Q219354,Ian Rush,1961-10-20,,Flint,,Wales,,,,1997,1998,10,0,,,145743,https://en.wikipedia.org/wiki/Ian_Rush
+Q1985230,Ian Stewart,1961-09-10,,Belfast,,Northern Ireland,,,,1985,1987,43,3,,,117765,https://en.wikipedia.org/wiki/Ian_Stewart_(Northern_Irish_footballer)
+Q315653,Ignacio María González,1982-05-14,,Montevideo,,Uruguay,,,,2008,2009,2,0,,,67648,"https://en.wikipedia.org/wiki/Nacho_Gonz%C3%A1lez_(footballer,_born_1982)"
+Q5995687,Ike Tate,1906-07-28,1986-01-01,Gateshead,,,,,,1924,1924,4,0,,,,https://en.wikipedia.org/wiki/Ike_Tate
+Q1660518,Imre Varadi,1959-07-08,,Paddington,,,,,,1981,1983,81,39,,,223256,https://en.wikipedia.org/wiki/Imre_Varadi
+Q6074703,Irving Nattrass,1952-12-20,,Fishburn,,,RB/CB/DM,,,1970,1979,238,16,304,20,253810,https://en.wikipedia.org/wiki/Irving_Nattrass
+Q14946538,Isaac Hayden,1995-03-22,,Chelmsford,Jamaica,England,Midfield - Defensive Midfield,right,187,2016,2025,151,6,169,7,206225,https://en.wikipedia.org/wiki/Isaac_Hayden
+Q1347269,Islam Slimani,1988-06-18,,Algiers,Algeria,Algeria,Attack - Centre-Forward,right,188,2018,2018,4,0,,,174915,https://en.wikipedia.org/wiki/Islam_Slimani
+Q16239819,Ivan Toney,1996-03-16,,Northampton,England,England,Attack - Centre-Forward,right,185,2015,2018,2,0,,,251664,https://en.wikipedia.org/wiki/Ivan_Toney
+Q944231,Ivor Allchurch,1929-10-16,1997-07-10,Swansea,,Wales,IF,,,1958,1962,143,46,154,51,247015,https://en.wikipedia.org/wiki/Ivor_Allchurch
+Q1775704,Ivor Broadis,1922-12-18,2019-04-12,Isle of Dogs,,England,FW,,,1953,1955,42,15,51,18,215275,https://en.wikipedia.org/wiki/Ivor_Broadis
+Q16202283,JJ Hooper,1993-10-09,,Greenwich,England,,Attack - Centre-Forward,right,185,2012,2013,0,0,,,203461,https://en.wikipedia.org/wiki/JJ_Hooper
+Q1990898,Jack Alderson,1891-11-28,1972-02-17,Crook,,England,,,,1912,1918,1,0,,,699434,https://en.wikipedia.org/wiki/Jack_Alderson
+Q1676954,Jack Allen,1903-01-31,1957-11-19,Newcastle upon Tyne,,,FW,,,1931,1934,81,34,90,41,,"https://en.wikipedia.org/wiki/Jack_Allen_(footballer,_born_1903)"
+Q1180068,Jack Carr,1878-10-07,1948-03-17,Seaton Burn,,England,LB,,,1899,1912,279,5,278,5,,"https://en.wikipedia.org/wiki/Jack_Carr_(footballer,_born_1878)"
+Q126466,Jack Colback,1989-10-24,,Newcastle upon Tyne,England,England,Midfield - Defensive Midfield,left,177,2014,2020,93,5,102,5,61644,https://en.wikipedia.org/wiki/Jack_Colback
+Q22017845,Jack Dodds,1885-01-01,1940-01-01,Hexham,,,,,,1905,1906,5,0,,,,https://en.wikipedia.org/wiki/Jack_Dodds
+Q47533030,Jack Dowsey,1905-05-01,1942-10-27,Willington,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Jack_Dowsey
+Q6112408,Jack Fairbrother,1917-08-16,1999-10-01,,,,GK,,,,,,,161,0,,https://en.wikipedia.org/wiki/Jack_Fairbrother
+Q10402170,Jack Hill,1897-03-02,1972-04-01,Hetton-le-Hole,,England,,,,1928,1931,74,2,,,419394,"https://en.wikipedia.org/wiki/Jack_Hill_(footballer,_born_1897)"
+Q6113435,Jack Kelly,1913-03-02,2000-01-01,Hetton-le-Hole,,,,,,1933,1935,5,1,,,,https://en.wikipedia.org/wiki/Jack_Kelly_(English_footballer)
+Q6114047,Jack McNee,1867-01-01,,Renton,,,,,,1894,1895,21,4,,,,https://en.wikipedia.org/wiki/Jack_McNee
+Q6114541,Jack Pattison,1887-04-10,1970-01-01,Durham,,,,,,1920,1920,,,,,,https://en.wikipedia.org/wiki/Jack_Pattison
+Q6114550,Jack Peart,1888-10-03,1948-09-03,South Shields,,,,,,1912,1913,17,6,,,,https://en.wikipedia.org/wiki/Jack_Peart
+Q3306011,Jack Peddie,1876-03-03,1928-10-20,Glasgow,,,,,,1897,1902,135,78,,,,https://en.wikipedia.org/wiki/Jack_Peddie
+Q8989776,Jack Smith,1915-02-07,1975-04-21,Batley,,England,,,,1935,1938,112,73,,,,"https://en.wikipedia.org/wiki/Jack_Smith_(footballer,_born_1915)"
+Q6260441,Jack Tennant,1907-08-03,1978-01-01,Newcastle upon Tyne,,,,,,1926,1926,0,0,,,,https://en.wikipedia.org/wiki/Jack_Tennant
+Q27830759,Jack Thomas,1890-09-30,1947-01-01,Sacriston,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Jack_Thomas_(footballer,_born_1890)"
+Q10557254,Jack Wilkinson,1902-06-13,1979-04-01,Wath upon Dearne,,,,,,1930,1932,30,7,,,,"https://en.wikipedia.org/wiki/Jack_Wilkinson_(footballer,_born_1902)"
+Q6115821,Jack Wilson,1897-03-08,,Leadgate,,,,,,1919,1920,17,2,,,,https://en.wikipedia.org/wiki/Jack_Wilson_(footballer)
+tm507235,Jack Young,2000-10-21,,Morpeth,England,,Midfield - Central Midfield,right,171,,,,,,,507235,
+Q6116225,Jackie Bell,1939-10-17,1991-01-01,,,,RB,,,1957,1962,111,8,117,8,,https://en.wikipedia.org/wiki/Jackie_Bell
+Q726085,Jackie Milburn,1924-05-11,1988-10-09,Ashington,,England,FW,,,1943,1957,353,177,397,200,241877,https://en.wikipedia.org/wiki/Jackie_Milburn
+Q10396721,Jackie Milburn,1920-09-15,2006-05-18,Crook,,,,,,1939,1945,0,0,,,,"https://en.wikipedia.org/wiki/Jackie_Milburn_(footballer,_born_1921)"
+Q2453337,Jackie Newton,1925-05-25,2010-01-30,Bishop Auckland,,,,,,1944,1946,0,0,,,,https://en.wikipedia.org/wiki/Jackie_Newton
+Q1677300,Jackie Sinclair,1943-07-21,2010-09-02,Culross,,Scotland,,,,1968,1969,43,6,,,623889,https://en.wikipedia.org/wiki/Jackie_Sinclair
+Q15622117,Jacob Murphy,1995-02-24,,Wembley,England,England,Attack - Right Winger,right,179,2017,,185,19,263,25,199527,https://en.wikipedia.org/wiki/Jacob_Murphy
+Q63228677,Jacob Ramsey,2001-05-28,,Birmingham,England,England,Midfield - Central Midfield,right,180,2025,,,,,,503749,https://en.wikipedia.org/wiki/Jacob_Ramsey
+Q17711612,Jak Alnwick,1993-06-17,,Hexham,England,England,Goalkeeper,left,187,2011,2015,6,0,,,128895,https://en.wikipedia.org/wiki/Jak_Alnwick
+Q1679812,Jamaal Lascelles,1993-11-11,,Derby,England,England,Defender - Centre-Back,right,188,2014,2026,220,13,251,15,183318,https://en.wikipedia.org/wiki/Jamaal_Lascelles
+Q46996227,Jamal Lewis,1998-01-25,,Luton,Northern Ireland,Northern Ireland,Defender - Left-Back,left,178,2020,2025,31,0,,,346018,https://en.wikipedia.org/wiki/Jamal_Lewis_(footballer)
+Q6129555,James Beaumont,1984-11-11,,Stockton-on-Tees,,,,,,2003,2003,0,0,,,11955,https://en.wikipedia.org/wiki/James_Beaumont
+Q773562,James Coppinger,1981-01-18,,Guisborough,England,,Midfield - Right Midfield,right,170,1998,2002,1,0,,,48959,https://en.wikipedia.org/wiki/James_Coppinger
+Q3806570,James Gibson,1940-09-04,,,,Northern Ireland,,,,,,,,,,954694,
+Q6136323,James Howie,1878-03-19,1963-01-01,Galston,,Scotland,FW,,,1903,1910,,,237,83,,https://en.wikipedia.org/wiki/James_Howie_(footballer)
+tm712115,James Huntley,2004-03-02,,Ashington,England,,Midfield - Central Midfield,,,,,,,,,712115,
+Q16071578,James Low,1894-03-09,1960-03-05,Kilbirnie,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/James_Low_(footballer,_born_1894)"
+Q191136,James Milner,1986-01-04,,Leeds,England,England,Midfield - Central Midfield,right,175,2004,2008,94,6,139,12,3333,https://en.wikipedia.org/wiki/James_Milner
+Q6140321,James Nelson,1901-01-07,1965-10-08,Greenock,,Scotland,,,,1930,1935,146,21,,,959154,https://en.wikipedia.org/wiki/Jimmy_Nelson_(footballer)
+Q716175,James Perch,1985-09-28,,Mansfield,England,,Defender - Centre-Back,right,180,2010,2013,65,1,85,1,49409,https://en.wikipedia.org/wiki/James_Perch
+Q27824265,James Raine,1886-03-03,1928-09-04,Winlaton,,England,,,,,,,,,,294739,https://en.wikipedia.org/wiki/James_Raine_(footballer)
+Q6142281,James Robinson,,,Ryton,,,,,,1931,1931,1,0,,,,https://en.wikipedia.org/wiki/James_Robinson_(Doncaster_Rovers)
+Q6143660,James Stewart,1883-01-15,1957-05-23,Gateshead,,England,FW,,,1908,1913,121,49,138,51,,"https://en.wikipedia.org/wiki/James_Stewart_(footballer,_born_1883)"
+Q4443190,James Stott,1870-11-06,1908-10-08,Darlington,,England,,,,1895,1899,117,9,,,,https://en.wikipedia.org/wiki/Jimmy_Stott
+Q93666,James Tavernier,1991-10-31,,Bradford,England,England,Defender - Right-Back,right,182,2009,2014,2,0,,,62094,https://en.wikipedia.org/wiki/James_Tavernier
+Q557329,James Troisi,1988-07-03,,Adelaide,Australia,Australia,Midfield - Attacking Midfield,left,176,2007,2008,0,0,,,52585,https://en.wikipedia.org/wiki/James_Troisi
+Q6147189,Jamie McClen,1979-05-13,,Cramlington,England,England,Midfield - Central Midfield,right,170,1997,2005,14,0,,,3565,https://en.wikipedia.org/wiki/Jamie_McClen
+tm250431,Jamie Sterry,,,,,,,,,,,,,,,250431,
+Q134961488,Jasmine McQuade,2002-09-18,,,,England,,,,2023,,,,,,,
+Q6162406,Jason Drysdale,1970-11-17,,Bristol,,,,,,1994,1995,0,0,,,,https://en.wikipedia.org/wiki/Jason_Drysdale
+Q3163157,Javier Manquillo,1994-05-05,,Madrid,Spain,Spain,Defender - Right-Back,right,178,2017,2024,44,0,110,1,162029,https://en.wikipedia.org/wiki/Javier_Manquillo
+Q282463,Jean-Alain Boumsong,1979-12-14,,Douala,France,France,Defender - Centre-Back,right,190,2005,2006,47,0,,,5418,https://en.wikipedia.org/wiki/Jean-Alain_Boumsong
+Q951316,Jeff Clarke,1954-01-18,,Hemsworth,,,CD,,,1982,1987,124,4,124,4,380805,https://en.wikipedia.org/wiki/Jeff_Clarke_(English_footballer)
+Q390793,Jeff Hendrick,1992-01-31,,Dublin,Ireland,Republic of Ireland,Midfield - Central Midfield,right,185,2020,2024,25,3,,,148262,https://en.wikipedia.org/wiki/Jeff_Hendrick
+Q6175299,Jeff Wrightson,1968-05-18,,Newcastle upon Tyne,,,,,,1986,1987,4,0,,,,https://en.wikipedia.org/wiki/Jeff_Wrightson
+Q296621,Jermaine Jenas,1983-02-18,,Nottingham,England,England,Midfield - Central Midfield,right,181,2002,2005,110,9,152,12,3461,https://en.wikipedia.org/wiki/Jermaine_Jenas
+Q6183259,Jerry Best,1901-01-23,1975-03-18,Mickley,,,,,,1919,1920,2,0,,,,"https://en.wikipedia.org/wiki/Jerry_Best_(footballer,_born_1901)"
+Q16017827,Jerry Lowery,1924-10-19,2007-01-01,Newcastle upon Tyne,,,,,,1947,1952,6,0,,,,https://en.wikipedia.org/wiki/Jerry_Lowery
+Q654036,Jesse Carver,1911-07-07,2003-11-29,Liverpool,,,,,,1936,1939,70,0,,,1157585,https://en.wikipedia.org/wiki/Jesse_Carver
+Q720908,Jesús Gámez,1985-04-10,,Fuengirola,Spain,Spain,Defender - Right-Back,right,177,2016,2018,,,,,29055,https://en.wikipedia.org/wiki/Jes%C3%BAs_G%C3%A1mez
+Q296194,Jetro Willems,1994-03-30,,Rotterdam,Netherlands,Netherlands,Defender - Centre-Back,left,177,2019,2020,0,0,,,146258,https://en.wikipedia.org/wiki/Jetro_Willems
+Q6194417,Jim Crawford,1973-05-01,,Chicago,,,,,,1995,1998,2,0,,,24551,https://en.wikipedia.org/wiki/Jim_Crawford_(footballer)
+Q6195003,Jim Fleming,1884-03-08,1917-08-18,Musselburgh,,,,,,1912,1912,4,0,,,,
+wpjim-iley,Jim Iley,,,,,,RB,,,1962,1969,,,249,16,,
+Q6196117,Jim Kerray,1935-12-02,2021-11-06,Stirling,,,,,,1961,1962,38,10,,,,https://en.wikipedia.org/wiki/Jim_Kerray
+Q6197433,Jim Pearson,1953-03-24,,Falkirk,,Scotland,,,,1978,1980,11,3,,,255149,https://en.wikipedia.org/wiki/Jim_Pearson
+Q6198007,Jim Scott,1940-08-21,,Falkirk,,Scotland,,,,1967,1969,74,6,,,297168,https://en.wikipedia.org/wiki/Jim_Scott_(footballer)
+Q18737050,Jim Storey,1929-12-30,2025-01-01,Rowlands Gill,,,,,,1948,1953,0,0,,,,https://en.wikipedia.org/wiki/Jim_Storey
+wpjimmy-boyd,Jimmy Boyd,,,,,,RW,,,1925,1935,,,214,57,,
+Q85236517,Jimmy Collins,1872-01-01,1900-01-01,Glasgow,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Jimmy_Collins_(footballer,_born_1872)"
+Q6200096,Jimmy Fell,1936-01-04,2011-02-02,Cleethorpes,,,,,,1961,1963,49,16,,,,https://en.wikipedia.org/wiki/Jimmy_Fell
+Q16013630,Jimmy Gordon,1915-10-23,1996-08-29,Fauldhouse,,,,,,1935,1945,144,3,,,,"https://en.wikipedia.org/wiki/Jimmy_Gordon_(footballer,_born_1915)"
+Q6135640,Jimmy Harrower,1935-08-18,2006-11-28,Alva,,Scotland,,,,1961,1962,5,0,,,,"https://en.wikipedia.org/wiki/Jimmy_Harrower_(footballer,_born_1935)"
+Q6200322,Jimmy Hay,1881-02-09,1940-04-04,Tarbolton,,Scotland,,,,1911,1915,217,17,,,,https://en.wikipedia.org/wiki/Jimmy_Hay
+Q6200358,Jimmy Hill,1935-10-31,,Carrickfergus,,Northern Ireland,,,,1957,1959,11,2,,,177200,"https://en.wikipedia.org/wiki/Jimmy_Hill_(footballer,_born_1935)"
+Q723521,Jimmy Jackson,1875-09-15,2000-01-01,Cambuslang,,,,,,1897,1899,58,0,,,,"https://en.wikipedia.org/wiki/Jimmy_Jackson_(footballer,_born_1875)"
+Q959170,Jimmy Lawrence,1885-02-16,1934-11-21,Glasgow,,Scotland,GK,,,1904,1922,432,,496,0,,https://en.wikipedia.org/wiki/Jimmy_Lawrence
+Q6200647,Jimmy Lindsay,1880-08-28,1925-01-01,Stockton-on-Tees,,,,,,1899,1900,2,0,,,,"https://en.wikipedia.org/wiki/Jimmy_Lindsay_(footballer,_born_1880)"
+Q10422574,Jimmy Naylor,1901-03-02,1983-08-31,High Crompton,,,,,,1930,1932,32,0,,,,https://en.wikipedia.org/wiki/Jimmy_Naylor
+Q726064,Jimmy Richardson,1911-02-08,1964-08-28,Ashington,,,,,,1929,1934,136,42,,,324265,https://en.wikipedia.org/wiki/Jimmy_Richardson
+Q6201244,Jimmy Scoular,1925-01-11,1998-03-19,Livingston,,Scotland,RW,,,1953,1960,247,6,273,6,295534,https://en.wikipedia.org/wiki/Jimmy_Scoular
+Q6201315,Jimmy Smith,1947-01-20,,Glasgow,,Scotland,MF,,,1969,1975,129,13,167,13,296951,"https://en.wikipedia.org/wiki/Jimmy_Smith_(footballer,_born_1947)"
+Q6201334,Jimmy Soye,1885-04-14,1974-01-01,Govan,,,,,,1906,1909,7,2,,,,https://en.wikipedia.org/wiki/Jimmy_Soye
+Q22162767,Jimmy Stevenson,1877-01-01,1916-07-03,Paisley,,,,,,1898,1899,33,12,,,,https://en.wikipedia.org/wiki/Jimmy_Stevenson
+Q6201594,Jimmy Wilson,1942-04-20,,Newmains,,,,,,1960,1962,12,2,,,601276,"https://en.wikipedia.org/wiki/Jimmy_Wilson_(footballer,_born_1942)"
+Q16008481,Jimmy Woodburn,1917-01-29,1978-01-01,Rutherglen,,,,,,1938,1948,44,4,,,,https://en.wikipedia.org/wiki/Jimmy_Woodburn
+Q6207275,Jock Archibald,1895-08-25,1967-01-01,Strathaven,,,,,,1921,1922,1,0,,,,https://en.wikipedia.org/wiki/Jock_Archibald
+wpjock-finlay,Jock Finlay,,,,,,HB,,,1909,1924,,,161,8,,
+Q1380490,Jock Rutherford,1884-10-12,1963-04-21,Northumberland,,England,RW,,,1902,1913,290,78,334,92,376201,https://en.wikipedia.org/wiki/Jock_Rutherford
+Q18129154,Jock Watson,1883-11-28,1946-05-06,Newarthill,,,,,,1902,1902,3,0,,,,https://en.wikipedia.org/wiki/Jock_Watson
+Q3179964,Joe Allon,1966-11-12,,Gateshead,,,,,,1984,1987,9,2,,,176776,https://en.wikipedia.org/wiki/Joe_Allon
+Q6208903,Joe Butler,1943-02-07,,Newcastle upon Tyne,,,,,,1962,1965,3,0,,,,"https://en.wikipedia.org/wiki/Joe_Butler_(footballer,_born_1943)"
+Q6209485,Joe Devine,1905-09-08,1980-01-01,Motherwell,,,,,,1930,1931,22,11,,,,https://en.wikipedia.org/wiki/Joe_Devine
+Q6209558,Joe Donnachie,1885-01-01,1966-12-31,Kilwinning,,Scotland,,,,1905,1905,2,0,,,,https://en.wikipedia.org/wiki/Joe_Donnachie
+Q19560696,Joe Harris,1896-03-19,1933-10-29,Glasgow,,Scotland,HB,,,1925,1931,149,2,157,2,,https://en.wikipedia.org/wiki/Joe_Harris_(footballer)
+Q6210231,Joe Harvey,1918-06-11,1989-02-24,Edlington,,England,HB,,,1945,1953,224,12,247,12,905783,https://en.wikipedia.org/wiki/Joe_Harvey_(footballer)
+Q10383384,"Joe Kendrick, Jr.",1983-06-26,,Dublin,,,,,,2002,2003,0,0,,,4017,"https://en.wikipedia.org/wiki/Joe_Kendrick_(footballer,_born_1983)"
+Q6211997,Joe Richardson,1908-08-24,1977-01-01,Birmingham,,,,,,1929,1938,208,1,,,,"https://en.wikipedia.org/wiki/Joe_Richardson_(footballer,_born_1908)"
+Q6212056,Joe Rogers,1874-11-05,1955-01-01,Macclesfield,,,,,,1898,1901,54,10,,,,"https://en.wikipedia.org/wiki/Joe_Rogers_(footballer,_born_1876)"
+Q20643753,Joe Scott,1930-01-09,2018-01-30,Fatfield,,,,,,1949,,,,,,,"https://en.wikipedia.org/wiki/Joe_Scott_(footballer,_born_1930)"
+Q18379393,Joe West,1910-01-01,1965-01-01,Walker,,,,,,1932,1933,0,0,,,,https://en.wikipedia.org/wiki/Joe_West_(footballer)
+tm614811,Joe White,2002-10-01,,Carlisle,England,,Midfield - Attacking Midfield,left,186,,,,,,,614811,
+Q40471152,Joe Willock,1999-08-20,,London Borough of Waltham Forest,England,England,Midfield - Central Midfield,right,186,2021,2021,148,16,181,18,340329,https://en.wikipedia.org/wiki/Joe_Willock
+Q18737085,Joe Wilson,1911-09-29,1996-04-03,Butsfield,,,,,,1927,1930,1,0,,,,"https://en.wikipedia.org/wiki/Joe_Wilson_(footballer,_born_1911)"
+Q20047360,Joelinton,1996-08-14,,Aliança,Brazil,Brazil,Midfield - Central Midfield,right,186,2019,,185,22,263,35,333241,https://en.wikipedia.org/wiki/Joelinton
+Q202329,Joey Barton,1982-09-02,,Huyton,,England,MF,,,2007,2011,81,7,84,8,3292,https://en.wikipedia.org/wiki/Joey_Barton
+Q2399086,John Anderson,1959-11-07,,Dublin,,Republic of Ireland,RB/CB,,,1982,1992,299,14,333,15,118338,"https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1959)"
+Q1667047,John Bailey,1957-04-01,,Liverpool,,,,,,1986,1988,40,0,,,177177,"https://en.wikipedia.org/wiki/John_Bailey_(footballer,_born_1957)"
+Q10536,John Barnes,1963-11-07,,Kingston,,England,,,,1997,1999,27,6,,,87436,https://en.wikipedia.org/wiki/John_Barnes
+Q6221631,John Beresford,1966-09-04,,Sheffield,,England,LB,,,1992,1998,179,3,229,8,109487,https://en.wikipedia.org/wiki/John_Beresford_(footballer)
+Q10389652,John Bird,1948-06-09,,Doncaster,,,,,,1975,1980,87,5,,,,"https://en.wikipedia.org/wiki/John_Bird_(footballer,_born_1948)"
+Q2635022,John Blackley,1948-05-12,,Falkirk,,Scotland,,,,1978,1979,46,0,,,184418,https://en.wikipedia.org/wiki/John_Blackley
+Q6223615,John Brownlie,1952-03-11,,Caldercruix,,Scotland,RB,,,1978,1982,124,2,136,3,334635,https://en.wikipedia.org/wiki/John_Brownlie
+Q6224012,John Burridge,1951-12-03,,Workington,,,,,,1989,1994,67,0,,,228060,https://en.wikipedia.org/wiki/John_Burridge
+Q1702304,John Campbell,1869-02-19,1906-06-08,Renton,,,,,,1897,1899,23,9,,,,"https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1869)"
+Q1330261,John Carver,1965-01-16,,Newcastle upon Tyne,,England,,,,1983,1985,0,0,,,994612,https://en.wikipedia.org/wiki/John_Carver_(footballer)
+Q6226328,John Clements,1867-11-03,1945-01-01,Nottingham,,,,,,1895,1895,0,0,,,,https://en.wikipedia.org/wiki/John_Clements_(footballer)
+Q6226892,John Connolly,1950-06-13,,Barrhead,,Scotland,,,,1978,1980,49,10,,,177183,https://en.wikipedia.org/wiki/John_Connolly_(Scottish_footballer)
+Q6227174,John Cornwell,1964-10-13,,Bethnal Green,,,,,,1987,1988,33,1,,,481135,https://en.wikipedia.org/wiki/John_Cornwell_(footballer)
+Q19276601,John Cowan,1949-01-08,,Belfast,,,,,,1967,1973,9,0,,,,"https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1949)"
+Q6227462,John Craggs,1946-10-31,,Flint Hill,,,,,,1966,1983,64,1,,,,https://en.wikipedia.org/wiki/John_Craggs_(footballer)
+Q10481278,John Dryden,1908-08-21,1975-01-01,Broomhill,,,,,,1932,1934,5,1,,,,https://en.wikipedia.org/wiki/Jack_Dryden
+Q21997513,John Findlay,,1916-09-25,Kilmaurs,,,,,,1905,1906,2,0,,,,https://en.wikipedia.org/wiki/John_Findlay_(footballer)
+Q21997515,John Fleming,1890-01-01,1916-03-21,Slamannan,,,,,,1912,1913,4,0,,,,"https://en.wikipedia.org/wiki/John_Fleming_(footballer,_born_1889)"
+Q6234045,John Fraser,1876-11-10,1952-10-01,Dumbarton,,Scotland,,,,1899,1901,49,9,,,,"https://en.wikipedia.org/wiki/John_Fraser_(footballer,_born_1876)"
+Q6238138,John Harvey,,,Scotland,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/John_Harvey_(footballer,_fl._1890%E2%80%931900)"
+Q6238651,John Hendrie,1963-10-24,,Lennoxtown,,,,,,1988,1989,34,4,,,195175,https://en.wikipedia.org/wiki/John_Hendrie_(Scottish_footballer)
+Q21091736,John Hope,1949-03-30,2016-07-18,Shildon,,,,,,1969,1971,1,0,,,,https://en.wikipedia.org/wiki/John_Hope_(footballer)
+Q2516361,John Karelse,1970-05-17,,Wemeldinge,,,,,,1999,2003,3,0,,,3561,https://en.wikipedia.org/wiki/John_Karelse
+Q20641150,John Markie,1944-12-16,2026-02-27,Bo'ness,,,,,,1963,1964,2,0,,,,https://en.wikipedia.org/wiki/John_Markie
+Q6247828,John McGrath,1938-08-23,1998-12-25,Manchester,,,CB,,,1961,1968,170,2,179,2,,"https://en.wikipedia.org/wiki/John_McGrath_(footballer,_born_1938)"
+Q18619411,John McGuigan,1932-10-29,2004-08-12,Motherwell,,,,,,1958,1962,50,15,,,,https://en.wikipedia.org/wiki/John_McGuigan
+Q6248207,John McNamee,1941-06-11,2024-11-28,Coatbridge,,,CB,,,1966,1971,117,8,117,8,,https://en.wikipedia.org/wiki/John_McNamee
+Q3182077,John McTavish,1885-06-07,1926-01-01,Glasgow,,Scotland,,,,1911,1912,34,6,,,,"https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885)"
+Q16105702,John Mitten,1941-03-30,,Manchester,,,,,,1958,1961,9,3,,,,https://en.wikipedia.org/wiki/John_Mitten
+Q10557131,John R. Graham,,,Newcastle upon Tyne,,,,,,1901,1903,6,0,,,,https://en.wikipedia.org/wiki/John_R._Graham_(footballer)
+Q2976664,John Robertson,1964-10-02,,Edinburgh,,Scotland,,,,1988,1988,12,0,,,131040,"https://en.wikipedia.org/wiki/John_Robertson_(footballer,_born_1964)"
+Q247312,John Ruddy,1986-10-24,,St Ives,England,England,Goalkeeper,right,192,2024,2025,0,0,,,29712,https://en.wikipedia.org/wiki/John_Ruddy
+Q6256092,John Ryan,1962-02-18,,Ashton-under-Lyne,,,,,,1983,1985,28,1,,,,"https://en.wikipedia.org/wiki/John_Ryan_(footballer,_born_1962)"
+Q6257673,John Shiel,1917-05-13,2013-11-30,Seahouses,,,,,,1936,1938,,,,,,https://en.wikipedia.org/wiki/John_Shiel
+Q6258336,John Smith,1866-01-01,1911-02-01,Ayrshire,,,,,,1894,1895,,,,,,"https://en.wikipedia.org/wiki/John_Smith_(footballer,_born_1865)"
+Q19578060,John Thain,1903-02-03,1977-12-01,Pelaw,,,,,,1921,1922,1,0,,,,https://en.wikipedia.org/wiki/John_Thain_(footballer)
+Q16017601,John Thompson,1932-07-04,2006-12-29,Newcastle upon Tyne,,,,,,1950,1957,8,0,,,,"https://en.wikipedia.org/wiki/John_Thompson_(footballer,_born_1932)"
+Q6261255,John Trewick,1957-06-03,,Bedlington,,,,,,1980,1984,78,8,,,466664,https://en.wikipedia.org/wiki/John_Trewick
+Q6261365,John Tudor,1946-06-25,2025-02-10,Ilkeston,,,FW,,,1970,1976,164,53,164,53,482946,https://en.wikipedia.org/wiki/John_Tudor_(footballer)
+Q6267264,Johnny McNichol,1925-08-20,2007-03-17,Kilmarnock,,,,,,1946,1948,0,0,,,,https://en.wikipedia.org/wiki/Johnny_McNichol
+Q203657,Jon Dahl Tomasson,1976-08-29,,Copenhagen,Denmark,Denmark,Attack - Centre-Forward,right,182,1997,1998,23,3,,,4169,https://en.wikipedia.org/wiki/Jon_Dahl_Tomasson
+Q6272845,Jonathan Cretney,1879-01-01,1956-01-01,Harrington,,,,,,1904,1905,0,0,,,,https://en.wikipedia.org/wiki/Jonathan_Cretney
+Q22006949,Jonathan Mitchell,1994-11-24,,Hartlepool,England,England,Goalkeeper,right,180,2012,2014,0,0,,,205326,https://en.wikipedia.org/wiki/Jonathan_Mitchell_(footballer)
+Q296635,Jonathan Woodgate,1980-01-22,,Middlesbrough,England,England,Defender - Centre-Back,right,188,2003,2004,28,0,,,3224,https://en.wikipedia.org/wiki/Jonathan_Woodgate
+Q314627,Jonjo Shelvey,1992-02-27,,Romford,England,England,Midfield - Central Midfield,right,184,2016,2023,186,16,202,17,71292,https://en.wikipedia.org/wiki/Jonjo_Shelvey
+Q6275715,Jonny Brain,1983-02-11,,Carlisle,England,,Goalkeeper,,193,1999,2002,0,0,,,67372,https://en.wikipedia.org/wiki/Jonny_Brain
+Q6275753,Jonny Godsmark,1989-09-03,,Guide Post,,,,,,2008,2010,0,0,,,62057,https://en.wikipedia.org/wiki/Jonny_Godsmark
+Q208087,Jonás Gutiérrez,1983-07-05,,Buenos Aires,,Argentina,MF/LB,,,2008,2015,205,12,205,12,26443,https://en.wikipedia.org/wiki/Jon%C3%A1s_Guti%C3%A9rrez
+Q6277041,Jordan Tait,1979-09-27,,Berwick-upon-Tweed,,,,,,1998,1999,0,0,,,14741,https://en.wikipedia.org/wiki/Jordan_Tait
+Q134729,Joselu,1990-03-27,,Stuttgart,Spain,Spain,Attack - Centre-Forward,right,191,2017,2019,46,6,,,81999,https://en.wikipedia.org/wiki/Joselu
+Q248890,José Enrique,1986-01-23,,Valencia,Spain,Spain,Defender - Left-Back,left,184,2007,2011,119,1,129,1,35571,"https://en.wikipedia.org/wiki/Jos%C3%A9_Enrique_(footballer,_born_1986)"
+Q181219,Justin Fashanu,1961-02-19,1998-05-02,London,,England,,,,1991,1991,0,0,,,230352,https://en.wikipedia.org/wiki/Justin_Fashanu
+Q717768,Jóan Símun Edmundsson,1991-07-26,,Toftir,Faroe Islands,Faroe Islands,Attack - Centre-Forward,left,185,2010,2012,0,0,,,123683,https://en.wikipedia.org/wiki/J%C3%B3an_S%C3%ADmun_Edmundsson
+Q1730695,Karl Darlow,1990-10-08,,Northampton,Wales,Wales,Goalkeeper,right,190,2014,2023,,,101,0,99397,https://en.wikipedia.org/wiki/Karl_Darlow
+Q513859,Kazenga LuaLua,1990-12-10,,Kinshasa,DR Congo,Democratic Republic of the Congo,Attack - Left Winger,right,180,2007,2011,8,0,,,52576,https://en.wikipedia.org/wiki/Kazenga_LuaLua
+Q6384297,Keith Dyson,1950-02-10,,Consett,,,,,,1968,1971,76,22,,,,https://en.wikipedia.org/wiki/Keith_Dyson
+Q1366485,Keith Gillespie,1975-02-18,,Larne,Northern Ireland,Northern Ireland,Midfield - Right Midfield,right,177,1995,1998,113,11,146,14,3827,https://en.wikipedia.org/wiki/Keith_Gillespie
+Q6384591,Keith Kennedy,1952-03-05,,Sunderland,,,,,,1971,1972,1,0,,,,https://en.wikipedia.org/wiki/Keith_Kennedy
+Q3223242,Keith Kettleborough,1935-06-29,2009-11-02,Rotherham,,,,,,1965,1966,30,0,,,,https://en.wikipedia.org/wiki/Keith_Kettleborough
+Q6384959,Keith Robson,1953-11-15,,Hetton-le-Hole,,,,,,1971,1974,14,3,,,251033,https://en.wikipedia.org/wiki/Keith_Robson
+Q18387446,Keith Webster,1945-11-06,,Stockton-on-Tees,,,,,,1962,1966,0,0,,,,https://en.wikipedia.org/wiki/Keith_Webster_(English_footballer)
+tm484389,Kell Watts,1999-11-03,,Alnwick,England,,Defender - Centre-Back,left,192,,,,,,,484389,
+Q10434252,Ken Hale,1939-09-18,2015-01-06,Blyth,,,,,,1957,1962,30,15,,,,https://en.wikipedia.org/wiki/Ken_Hale_(footballer)
+Q6387806,Ken Hodgson,1942-01-19,2007-10-23,Newcastle upon Tyne,,,,,,1960,1961,6,0,,,,https://en.wikipedia.org/wiki/Ken_Hodgson
+Q3814488,Ken Leek,1935-07-26,2007-11-19,Ynysybwl,,Wales,,,,1961,1961,13,6,,,626135,https://en.wikipedia.org/wiki/Ken_Leek
+Q6388706,Ken Wimshurst,1938-03-23,2017-07-06,South Shields,,,,,,1957,1958,0,0,,,,https://en.wikipedia.org/wiki/Ken_Wimshurst
+Q14755604,Kenedy,1996-02-08,,Santa Rita do Sapucaí,Brazil,Brazil,Attack - Left Winger,left,180,2018,2019,10,2,,,281404,https://en.wikipedia.org/wiki/Kenedy_(footballer)
+Q21116102,Kenny Mitchell,1957-05-26,2019-09-04,Sunderland,,England,,,,1975,1981,66,2,,,217385,https://en.wikipedia.org/wiki/Kenny_Mitchell_(footballer)
+Q286448,Kenny Sansom,1958-09-26,,Camberwell,,England,,,,1988,1989,20,0,,,117195,https://en.wikipedia.org/wiki/Kenny_Sansom
+Q6391248,Kenny Wharton,1960-11-28,,Newcastle upon Tyne,,,LM/LB,,,1978,1989,290,26,290,26,481131,https://en.wikipedia.org/wiki/Kenny_Wharton
+Q6395902,Kevin Brock,1962-09-09,,Bicester,,,RM,,,1989,1994,145,14,145,14,466667,https://en.wikipedia.org/wiki/Kevin_Brock_(footballer)
+Q17612805,Kevin Caizley,1968-12-02,,Jarrow,,,,,,1987,1988,0,0,,,,https://en.wikipedia.org/wiki/Kevin_Caizley
+Q10479077,Kevin Carr,1958-11-06,,Morpeth,,,GK,,,1976,1985,173,0,195,0,480736,https://en.wikipedia.org/wiki/Kevin_Carr
+Q6396152,Kevin Dillon,1959-12-18,,Sunderland,,,,,,1989,1991,62,0,,,339441,https://en.wikipedia.org/wiki/Kevin_Dillon_(English_footballer)
+tm48625,Kevin Gall,1982-02-04,,Merthyr,Wales,,Attack - Centre-Forward,right,175,,,,,,,48625,
+Q520644,Kevin Gallacher,1966-11-23,,Clydebank,,Scotland,,,,1999,2001,39,4,,,101134,https://en.wikipedia.org/wiki/Kevin_Gallacher
+Q152832,Kevin Keegan,1951-02-14,2026-07-20,Armthorpe,,England,FW,,,1982,1984,78,48,85,49,85458,https://en.wikipedia.org/wiki/Kevin_Keegan
+Q6396879,Kevin Mbabu,1995-04-19,,Carouge,Switzerland,Switzerland,Defender - Right-Back,right,184,2013,2017,3,0,,,183321,https://en.wikipedia.org/wiki/Kevin_Mbabu
+Q6396968,Kevin McMahon,1946-03-01,,Tantobie,,,,,,1967,1969,0,0,,,,"https://en.wikipedia.org/wiki/Kevin_McMahon_(footballer,_born_1946)"
+Q148699,Kevin Nolan,1982-06-24,,Liverpool,England,England,Midfield - Attacking Midfield,right,183,2009,2011,85,29,91,30,3950,https://en.wikipedia.org/wiki/Kevin_Nolan
+Q20128000,Kevin Pugh,1960-10-11,,Corbridge,,,,,,1978,1982,1,0,,,,https://en.wikipedia.org/wiki/Kevin_Pugh_(footballer)
+Q6397454,Kevin Scott,1966-12-17,,Easington,,,CB,,,1984,1994,227,8,227,8,222741,https://en.wikipedia.org/wiki/Kevin_Scott_(footballer)
+Q713720,Kevin Sheedy,1959-10-21,,Builth Wells,,Republic of Ireland,,,,1992,1993,37,4,,,104111,https://en.wikipedia.org/wiki/Kevin_Sheedy_(Irish_footballer)
+Q6397645,Kevin Todd,1958-02-28,,Sunderland,,,,,,1981,1983,7,3,,,217387,https://en.wikipedia.org/wiki/Kevin_Todd_(footballer)
+Q313083,Ki Sung-yueng,1989-01-24,,Gwangju,"Korea, South",South Korea,Midfield - Defensive Midfield,right,188,2018,2020,21,0,,,81796,https://en.wikipedia.org/wiki/Ki_Sung-yueng
+Q1083432,Kieran Trippier,1990-09-19,,Bury,England,England,Defender - Right-Back,right,173,2022,2026,118,4,160,4,95810,https://en.wikipedia.org/wiki/Kieran_Trippier
+Q299455,Kieron Dyer,1978-12-29,,Ipswich,England,England,Midfield - Right Midfield,right,170,1999,2007,190,23,250,36,3118,https://en.wikipedia.org/wiki/Kieron_Dyer
+Q6417469,Kit Napier,1943-09-26,2019-03-31,Dunblane,,,,,,1965,1966,8,0,,,,https://en.wikipedia.org/wiki/Kit_Napier
+Q22084560,Kyle Cameron,1997-01-15,,Hexham,Scotland,Scotland,Defender - Centre-Back,left,190,2015,2018,0,0,,,258881,https://en.wikipedia.org/wiki/Kyle_Cameron
+Q48967361,Kyle Scott,1997-12-22,,Bath,United States,United States,Midfield - Central Midfield,right,172,2019,2021,0,0,,,258888,https://en.wikipedia.org/wiki/Kyle_Scott
+Q462792,Lamine Diatta,1975-07-02,,Dakar,Senegal,Senegal,Defender - Centre-Back,right,184,2008,2008,2,0,,,3907,https://en.wikipedia.org/wiki/Lamine_Diatta
+Q6483531,Lance Robson,1939-12-27,1987-11-30,Newcastle upon Tyne,,,,,,1958,1960,0,0,,,,https://en.wikipedia.org/wiki/Lance_Robson
+Q768148,Laurent Charvet,1973-05-08,,Béziers,,,,,,1998,2000,40,1,,,107083,https://en.wikipedia.org/wiki/Laurent_Charvet
+Q454220,Laurent Robert,1975-05-21,,Saint-Benoît,France,France,Attack - Left Winger,both,176,2001,2006,129,30,181,32,3316,https://en.wikipedia.org/wiki/Laurent_Robert
+Q353520,Lee Bowyer,1977-01-03,,Canning Town,,England,MF,,,2003,2006,79,6,98,11,3877,https://en.wikipedia.org/wiki/Lee_Bowyer
+Q2608437,Lee Clark,1972-10-27,,Wallsend,,England,MF,,,1990,2006,217,24,257,27,3477,https://en.wikipedia.org/wiki/Lee_Clark_(footballer)
+Q5972919,Lee Makel,1973-01-11,,Sunderland,England,,Midfield - Central Midfield,,,1991,1992,12,1,,,13331,https://en.wikipedia.org/wiki/Lee_Makel
+Q6514702,Lee Payne,1966-12-12,,Luton,,,,,,1988,1989,7,0,,,,https://en.wikipedia.org/wiki/Lee_Payne
+Q591663,Len Shackleton,1922-05-03,2000-11-28,Bradford,,United Kingdom,,,,1946,1948,57,25,,,324551,https://en.wikipedia.org/wiki/Len_Shackleton
+Q6522008,Len Walker,1944-03-04,,Darlington,,,,,,1963,1964,1,0,,,,https://en.wikipedia.org/wiki/Len_Walker
+Q390604,Len White,1930-03-23,1994-06-17,Skellow,,,RW/FW,,,1952,1962,269,153,269,153,727782,https://en.wikipedia.org/wiki/Len_White
+tm940858,Leo Shahar,2007-03-18,,,,,Defender - Right-Back,right,,,,,,,,940858,
+Q1058697,Leon Best,1986-09-19,,Nottingham,Ireland,Republic of Ireland,Attack - Centre-Forward,right,187,2010,2012,42,10,,,28244,https://en.wikipedia.org/wiki/Leon_Best
+Q311709,Les Ferdinand,1966-12-08,,Acton,,England,FW,,,1995,1997,68,41,84,50,3645,https://en.wikipedia.org/wiki/Les_Ferdinand
+Q6529797,Les O'Neill,1943-12-04,2025-11-26,Blyth,,,,,,1963,1965,1,0,,,,https://en.wikipedia.org/wiki/Les_O%27Neill
+Q18737023,Les Porter,1923-05-05,2002-01-01,Gateshead,,,,,,1944,1949,0,0,,,,https://en.wikipedia.org/wiki/Les_Porter
+Q6534795,Levent Yalçın,1985-03-25,,Middlesbrough,,Turkey,,,,,,,,,,324102,https://en.wikipedia.org/wiki/Lev_Yalcin
+tm474382,Lewis Cass,2000-02-27,,North Shields,England,,Defender - Centre-Back,right,185,,,,,,,474382,
+Q6536629,Lewis Guy,1985-08-22,,Penrith,England,,Attack - Centre-Forward,right,175,2004,2005,0,0,,,28800,https://en.wikipedia.org/wiki/Lewis_Guy
+Q110487162,Lewis Hall,2004-09-08,,Slough,England,England,Defender - Left-Back,left,179,2023,2024,45,1,101,3,670858,https://en.wikipedia.org/wiki/Lewis_Hall_(footballer)
+Q118780753,Lewis Miley,2006-05-01,,Stanley,England,England,Midfield - Central Midfield,right,189,2023,,58,3,,,922769,https://en.wikipedia.org/wiki/Lewis_Miley
+tm312553,Liam Gibson,1997-04-25,,Stanley,England,,Defender - Left-Back,left,186,,,,,,,312553,
+Q1649821,Liam O'Brien,1964-09-05,,Dublin,,Republic of Ireland,MF,,,1988,1994,151,19,151,19,118342,"https://en.wikipedia.org/wiki/Liam_O%27Brien_(footballer,_born_1964)"
+Q23051120,Liam Smith,1995-09-28,,South Shields,,,,,,2015,2018,,,,,288959,"https://en.wikipedia.org/wiki/Liam_Smith_(footballer,_born_1995)"
+Q3237651,Liam Tuohy,1933-04-27,2016-08-13,East Wall,,Republic of Ireland,,,,1960,1963,38,9,,,293156,https://en.wikipedia.org/wiki/Liam_Tuohy_(footballer)
+Q3241923,Lionel Perez,1967-04-24,,Bagnols-sur-Cèze,France,,Goalkeeper,,183,1998,2000,0,0,,,223246,https://en.wikipedia.org/wiki/Lionel_Perez_(footballer)
+Q35851317,Lloyd Kelly,1998-10-06,,Bristol,England,England,Defender - Centre-Back,left,189,2024,2025,10,0,,,480116,https://en.wikipedia.org/wiki/Lloyd_Kelly
+Q316995,Lomana LuaLua,1980-12-28,,Kinshasa,DR Congo,Democratic Republic of the Congo,Attack - Centre-Forward,right,180,2000,2004,67,9,,,3458,https://en.wikipedia.org/wiki/Lomana_LuaLua
+Q339252,Loris Karius,1993-06-22,,Biberach an der Riß,Germany,Germany,Goalkeeper,right,191,2022,2024,1,0,,,85864,https://en.wikipedia.org/wiki/Loris_Karius
+Q484968,Louis Saha,1978-08-08,,13th arrondissement of Paris,France,France,Attack - Centre-Forward,left,182,1998,1999,22,2,,,4015,https://en.wikipedia.org/wiki/Louis_Saha
+Q114859,Loïc Rémy,1987-01-02,,Rillieux-la-Pape,France,France,Attack - Centre-Forward,right,185,2013,2014,26,14,,,45121,https://en.wikipedia.org/wiki/Lo%C3%AFc_R%C3%A9my
+Q66459270,Lucas Cominelli,1976-12-15,,Buenos Aires,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Lucas_Cominelli
+tm626291,Lucas De Bolle,2002-10-22,,Edinburgh,Scotland,,Midfield - Central Midfield,right,,,,,,,,626291,
+tm258912,Luke Amos,1997-02-23,,London,England,,Midfield - Central Midfield,right,179,,,,,,,258912,
+Q58495195,Luke Charman,1997-12-09,,Durham,England,,Attack - Centre-Forward,right,185,,,,,,,399393,https://en.wikipedia.org/wiki/Luke_Charman
+Q100271491,Lukáš Horníček,2002-07-13,,Vysoké Mýto,Czech Republic,Czech Republic,Goalkeeper,right,198,2026,,,,,,629773,https://en.wikipedia.org/wiki/Luk%C3%A1%C5%A1_Horn%C3%AD%C4%8Dek
+Q313911,Luuk de Jong,1990-08-27,,Aigle,Netherlands,Netherlands,Attack - Centre-Forward,right,188,2014,2014,12,0,,,72522,https://en.wikipedia.org/wiki/Luuk_de_Jong
+Q21621364,Macaulay Gillesphey,1995-11-24,,Ashington,,England,,,,2015,2018,0,0,,,267113,https://en.wikipedia.org/wiki/Macaulay_Gillesphey
+Q10388322,Malcolm Allen,1967-03-21,,Deiniolen,,Wales,,,,1993,1995,12,7,,,181599,https://en.wikipedia.org/wiki/Malcolm_Allen_(footballer)
+Q6742218,Malcolm Brown,1956-12-13,,Salford,,,,,,1983,1985,39,0,,,480737,https://en.wikipedia.org/wiki/Malcolm_Brown_(English_footballer)
+Q1144432,Malcolm Macdonald,1950-01-07,,Fulham,,England,FW,,,1971,1976,187,95,228,121,176707,https://en.wikipedia.org/wiki/Malcolm_Macdonald
+Q87268125,Malick Thiaw,2001-08-08,,Düsseldorf,Germany,Germany,Defender - Centre-Back,right,194,2025,,,,,,521964,https://en.wikipedia.org/wiki/Malick_Thiaw
+Q438796,Mapou Yanga-Mbiwa,1989-05-15,,Bangui,France,France,Defender - Centre-Back,right,184,2013,2014,37,0,,,57480,https://en.wikipedia.org/wiki/Mapou_Yanga-Mbiwa
+Q671196,Marc Hottiger,1967-11-07,,Lausanne,,Switzerland,,,,1994,1996,39,1,,,15520,https://en.wikipedia.org/wiki/Marc_Hottiger
+Q955830,Marcelino Elena,1971-09-26,,Gijón,,Spain,,,,1999,2003,17,0,,,171977,https://en.wikipedia.org/wiki/Marcelino_Elena
+Q17742143,Marcus Maddison,1993-09-26,,Durham,England,,Midfield - Attacking Midfield,left,180,2012,2013,0,0,,,221561,https://en.wikipedia.org/wiki/Marcus_Maddison
+tm28045,Mark Boyd,1981-10-22,,Carlisle,England,,Midfield,,178,,,,,,,28045,
+Q10555604,Mark Cook,1988-09-07,,North Shields,,,,,,2007,2008,0,0,,,62046,https://en.wikipedia.org/wiki/Mark_Cook_(footballer)
+Q6767750,Mark Gillespie,1992-03-27,,Newcastle upon Tyne,England,England,Goalkeeper,right,191,2020,,0,0,,,142389,https://en.wikipedia.org/wiki/Mark_Gillespie_(footballer)
+Q644909,Mark McGhee,1957-05-25,,Glasgow,,Scotland,FW,,,1977,1991,95,29,112,36,120510,https://en.wikipedia.org/wiki/Mark_McGhee
+Q6769476,Mark Robinson,1968-11-21,,Rochdale,,,,,,1993,1994,25,0,,,229833,"https://en.wikipedia.org/wiki/Mark_Robinson_(footballer,_born_1968)"
+Q6769861,Mark Stimson,1967-12-27,,Plaistow,,,,,,1989,1993,86,2,,,884504,https://en.wikipedia.org/wiki/Mark_Stimson
+Q239513,Mark Viduka,1975-10-09,,Melbourne,,Australia,,,,2007,2009,38,7,,,3242,https://en.wikipedia.org/wiki/Mark_Viduka
+Q226125,Marlon Harewood,1979-08-25,,Hampstead,England,England,Attack - Centre-Forward,right,185,2009,2009,15,5,,,10011,https://en.wikipedia.org/wiki/Marlon_Harewood
+Q6775062,Martin Brittain,1984-12-29,,Cramlington,,,,,,2004,2006,1,0,,,22221,https://en.wikipedia.org/wiki/Martin_Brittain
+Q16148107,Martin Burleigh,1951-02-02,2021-09-27,Willington,,England,,,,1968,1974,11,0,,,,https://en.wikipedia.org/wiki/Martin_Burleigh
+Q510401,Martin Dúbravka,1989-01-15,,Žilina,Slovakia,Slovakia,Goalkeeper,right,191,2018,2025,175,0,179,0,74960,https://en.wikipedia.org/wiki/Martin_D%C3%BAbravka
+Q6776739,Martin Thomas,1959-11-28,,Senghenydd,,Wales,GK,,,1983,1988,118,0,118,0,344645,"https://en.wikipedia.org/wiki/Martin_Thomas_(footballer,_born_1959)"
+Q970858,Massadio Haïdara,1992-12-02,,Trappes,Mali,Mali,Defender - Left-Back,left,179,2013,,,,,,170929,https://en.wikipedia.org/wiki/Massadio_Ha%C3%AFdara
+Q1908,Mathieu Debuchy,1985-07-28,,Fretin,France,France,Defender - Right-Back,right,177,2013,2014,43,1,,,27306,https://en.wikipedia.org/wiki/Mathieu_Debuchy
+Q117041294,Matias Fernandez-Pardo,2005-02-03,,Brussels,Spain,Belgium,Attack - Left Winger,right,188,2026,,0,0,,,724129,https://en.wikipedia.org/wiki/Matias_Fernandez-Pardo
+wpmatt-kingsley,Matt Kingsley,,,,,,GK,,,1898,1904,,,189,0,,
+Q3852031,Matt Ritchie,1989-09-10,,Gosport,Scotland,Scotland,Midfield - Right Midfield,left,173,2016,2024,187,20,213,24,92469,https://en.wikipedia.org/wiki/Matt_Ritchie
+Q18128628,Matt Targett,1995-09-18,,Winchester,England,England,Defender - Left-Back,left,183,2022,2026,22,0,,,250478,https://en.wikipedia.org/wiki/Matt_Targett
+Q6790596,Matthew Grieve,1990-11-08,,Ashington,,,,,,2009,2011,0,0,,,62058,https://en.wikipedia.org/wiki/Matthew_Grieve
+Q19975194,Matthew Scott,1872-07-11,1941-08-14,Airdrie,,Scotland,,,,1900,1901,5,0,,,,"https://en.wikipedia.org/wiki/Matthew_Scott_(footballer,_born_1872)"
+Q55367532,Matthew Scott,1867-01-01,1897-01-01,Newcastle upon Tyne,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Matthew_Scott_(footballer,_born_1867)"
+Q6791895,Matty Appleby,1972-04-16,,Middlesbrough,England,,Midfield - Central Midfield,right,178,1990,1994,20,0,,,195172,https://en.wikipedia.org/wiki/Matty_Appleby
+Q66311593,Matty Longstaff,2000-03-21,,Rotherham,England,England,Midfield - Central Midfield,right,171,2019,,3,1,,,484387,https://en.wikipedia.org/wiki/Matty_Longstaff
+Q2590956,Matty Pattison,1986-10-27,,Johannesburg,,,,,,2005,2008,10,0,,,38370,https://en.wikipedia.org/wiki/Matty_Pattison
+Q6792066,Matz Sels,1992-02-26,,Lint,Belgium,Belgium,Goalkeeper,right,188,2016,2018,9,0,,,127202,https://en.wikipedia.org/wiki/Matz_Sels
+Q97758147,Megan Borthwick,1996-03-22,,,,England,,,,,,,,,,,
+Q1059176,Mehdi Abeid,1992-08-06,,Montreuil,,Algeria,,,,2011,2015,13,0,,,111036,https://en.wikipedia.org/wiki/Mehdi_Abeid
+Q1028220,Michael Bridges,1978-08-05,,North Shields,,,,,,2004,2004,6,0,,,3767,https://en.wikipedia.org/wiki/Michael_Bridges
+Q547766,Michael Chopra,1983-12-23,,Newcastle upon Tyne,,England,,,,2000,2006,21,1,,,3463,https://en.wikipedia.org/wiki/Michael_Chopra
+Q2136108,Michael Jeffrey,1971-08-11,,Liverpool,,,,,,1993,1995,2,0,,,207269,https://en.wikipedia.org/wiki/Michael_Jeffrey
+tm698151,Michael Ndiweni,2003-12-02,,Leeds,England,,Attack - Centre-Forward,right,,,,,,,,698151,
+Q1778362,Michael O'Neill,1969-07-05,,Portadown,,Northern Ireland,,,,1987,1989,48,15,,,21798,https://en.wikipedia.org/wiki/Michael_O%27Neill_(footballer)
+Q128829,Michael Owen,1979-12-14,,Chester,England,England,Attack - Centre-Forward,both,173,2005,2009,71,26,,,1397,https://en.wikipedia.org/wiki/Michael_Owen
+Q10518879,Michael Richardson,1992-03-17,,Kingston Park,,,,,,2010,2014,0,0,,,177022,https://en.wikipedia.org/wiki/Michael_Richardson_(English_footballer)
+Q6838080,Mick Burns,1908-06-07,1982-09-05,Leeholme,,,GK,,,1927,,,,108,0,,https://en.wikipedia.org/wiki/Mick_Burns_(footballer)
+Q1399290,Mick Channon,1948-11-28,,Orcheston,,England,,,,1982,1982,4,1,,,176920,https://en.wikipedia.org/wiki/Mick_Channon
+Q6838221,Mick Harford,1959-02-12,,Sunderland,,England,,,,1980,1981,19,4,,,176806,https://en.wikipedia.org/wiki/Mick_Harford
+Q3856904,Mick Martin,1951-07-09,,Dublin,,Republic of Ireland,CM,,,1978,1984,147,5,163,6,176380,https://en.wikipedia.org/wiki/Mick_Martin
+Q6838578,Mickey Barker,1956-02-23,,,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Mickey_Barker
+Q10392313,Mickey Burns,1946-12-21,,Preston,,,RW/FW,,,1974,1978,145,39,184,48,498205,https://en.wikipedia.org/wiki/Micky_Burns
+Q3856930,Micky Quinn,1962-05-02,,Liverpool,,,ST,,,1989,1992,115,59,110,77,222530,https://en.wikipedia.org/wiki/Micky_Quinn
+Q16145667,Miguel Almirón,1994-02-10,,San Pablo,Paraguay,Paraguay,Attack - Right Winger,left,174,2019,2025,186,23,223,30,272999,https://en.wikipedia.org/wiki/Miguel_Almir%C3%B3n
+Q541805,Mike Hooper,1964-02-10,,Bristol,,,,,,1993,1996,25,0,,,175869,https://en.wikipedia.org/wiki/Mike_Hooper_(footballer)
+Q6847409,Mike Johnson,1933-10-04,2004-07-19,York,,,,,,1951,1952,0,0,,,,"https://en.wikipedia.org/wiki/Mike_Johnson_(footballer,_born_1933)"
+Q20640913,Mike Larnach,1952-11-09,2026-07-10,Lybster,,,,,,1977,1978,13,0,,,499938,https://en.wikipedia.org/wiki/Mike_Larnach
+Q6847764,Mike Mahoney,1950-10-25,,Bristol,,,GK,,,1975,1978,108,0,108,0,498201,https://en.wikipedia.org/wiki/Mike_Mahoney_(footballer)
+Q28810446,Mike Robinson,1968-10-30,,Sunderland,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Mike_Robinson_(footballer,_born_1968)"
+Q459959,Mike Williamson,1983-11-08,,Stoke-on-Trent,England,,Defender - Centre-Back,right,194,2010,2016,150,1,168,1,10642,https://en.wikipedia.org/wiki/Mike_Williamson_(footballer)
+Q17612631,Mikel Merino,1996-06-22,,Pamplona,Spain,Spain,Midfield - Central Midfield,left,189,2017,2018,24,1,,,338424,https://en.wikipedia.org/wiki/Mikel_Merino
+Q380128,Mohamed Diamé,1987-06-14,,Créteil,Senegal,Senegal,Midfield - Central Midfield,right,184,2016,2019,97,5,103,7,70950,https://en.wikipedia.org/wiki/Mohamed_Diam%C3%A9
+Q62554114,Mohammed Sangare,1998-12-28,,Monrovia,Liberia,,Midfield - Central Midfield,left,191,,,,,,,505198,https://en.wikipedia.org/wiki/Mohammed_Sangare
+Q60545,Moussa Sissoko,1989-08-16,,Le Blanc-Mesnil,France,France,Midfield - Central Midfield,right,187,2013,2016,118,11,133,12,46001,https://en.wikipedia.org/wiki/Moussa_Sissoko
+Q15410320,Nabil Bentaleb,1994-11-24,,Lille,Algeria,Algeria,Midfield - Defensive Midfield,left,187,2020,2020,,,,,245537,https://en.wikipedia.org/wiki/Nabil_Bentaleb
+tm353129,Nathan Harker,1998-11-05,,Northampton,England,,Goalkeeper,left,193,,,,,,,353129,
+Q6988709,Neil Harris,1894-10-30,1941-12-03,Tollcross,,Scotland,FW,,,1920,1925,174,87,194,101,961345,"https://en.wikipedia.org/wiki/Neil_Harris_(footballer,_born_1894)"
+Q6988972,Neil McDonald,1965-11-02,,Wallsend,,England,RB/MF,,,1983,1988,180,24,207,29,177251,https://en.wikipedia.org/wiki/Neil_McDonald_(footballer)
+Q3337838,Neil Simpson,1961-11-15,,London,,Scotland,,,,1990,1991,4,0,,,130170,https://en.wikipedia.org/wiki/Neil_Simpson
+Q15999945,Nick Pope,1992-04-19,,Soham,England,England,Goalkeeper,right,198,2022,,80,0,130,0,192080,https://en.wikipedia.org/wiki/Nick_Pope_(footballer)
+Q84158344,Nick Woltemade,2002-02-14,,Bremen,Germany,Germany,Attack - Second Striker,right,198,2025,,34,8,,,455661,https://en.wikipedia.org/wiki/Nick_Woltemade
+Q295506,Nicky Butt,1975-01-21,,Gorton,England,England,Midfield - Defensive Midfield,right,178,2004,2010,134,5,173,5,3543,https://en.wikipedia.org/wiki/Nicky_Butt
+Q106625792,Nicolás González Iglesias,2002-01-03,,A Coruña,Spain,Spain,Midfield - Central Midfield,right,188,2026,,,,,,466805,"https://en.wikipedia.org/wiki/Nico_Gonz%C3%A1lez_(footballer,_born_2002)"
+Q3876720,Nigel Boogaard,1986-08-14,,Sydney,,,Defender - Centre-Back,left,187,2002,2004,1,0,,,43116,https://en.wikipedia.org/wiki/Nigel_Boogaard
+Q7032698,Nigel Walker,1959-04-07,2014-02-02,Gateshead,,,,,,1977,1982,68,3,,,518853,https://en.wikipedia.org/wiki/Nigel_Walker_(footballer)
+Q3877002,Nikodimos Papavasiliou,1970-08-31,,Limassol,,Cyprus,,,,1993,1994,7,0,,,170797,https://en.wikipedia.org/wiki/Nikodimos_Papavasiliou
+Q2081532,Nikos Dabizas,1973-08-03,,Ptolemaida,,Greece,CB,,,1998,2004,130,11,176,13,3581,https://en.wikipedia.org/wiki/Nikos_Dabizas
+Q1321269,Nile Ranger,1991-04-11,,Wood Green,,,FW,,,2009,2013,51,2,62,3,88750,https://en.wikipedia.org/wiki/Nile_Ranger
+Q303795,Nils Middelboe,1887-10-05,1976-09-21,Brunnby kyrkby,,Denmark,,,,1913,1913,0,0,,,329612,https://en.wikipedia.org/wiki/Nils_Middelboe
+Q378005,Nolberto Solano,1974-12-12,,Callao,Peru,Peru,Midfield - Right Midfield,right,176,1998,2007,240,45,314,48,3460,https://en.wikipedia.org/wiki/Nolberto_Solano
+Q7052158,Norman Dodgin,1921-11-01,2000-08-01,Gateshead,,,,,,1947,1950,84,1,,,,https://en.wikipedia.org/wiki/Norman_Dodgin
+Q7052847,Norman Tapken,1913-02-21,1996-06-16,Wallsend,,,GK,,,1933,1943,115,0,113,0,,https://en.wikipedia.org/wiki/Norman_Tapken
+Q207548,Obafemi Martins,1984-10-28,,Lagos,Nigeria,Nigeria,Attack - Centre-Forward,,,2006,2009,88,28,104,35,5794,https://en.wikipedia.org/wiki/Obafemi_Martins
+Q91531,Odysseas Vlachodimos,1994-04-26,,Stuttgart,Greece,Greece,Goalkeeper,right,191,2024,,0,0,,,124419,https://en.wikipedia.org/wiki/Odysseas_Vlachodimos
+Q207464,Oguchi Onyewu,1982-05-13,,"Washington, D.C.",United States,United States,Defender - Centre-Back,right,193,2007,2007,11,0,,,12517,https://en.wikipedia.org/wiki/Oguchi_Onyewu
+Q4566026,Ole Söderberg,1990-07-20,,Norrköping,Sweden,,Goalkeeper,right,194,2011,2012,0,0,,,62145,https://en.wikipedia.org/wiki/Ole_S%C3%B6derberg
+Q2497888,Olivier Bernard,1979-10-14,,12th arrondissement of Paris,,,LB,,,2000,2007,102,6,145,6,3301,https://en.wikipedia.org/wiki/Olivier_Bernard
+Q7088315,Ollie Burton,1941-09-11,,Chepstow,,Wales,CD,,,1963,1972,188,6,188,6,324423,https://en.wikipedia.org/wiki/Ollie_Burton
+Q742296,Oskars Kļava,1983-08-08,,Liepāja,,Latvia,,,,2012,2013,30,3,,,22685,https://en.wikipedia.org/wiki/Oskars_K%C4%BCava
+Q7121622,Pablo Facundo Bonvín,1981-04-15,,Concepción del Uruguay,,,,,,2000,2001,0,0,,,,https://en.wikipedia.org/wiki/Pablo_Bonv%C3%ADn
+Q41256180,Paddy Kelly,1978-04-26,,Kirkcaldy,,Scotland,,,,,,,,,,,"https://en.wikipedia.org/wiki/Paddy_Kelly_(footballer,_born_1978)"
+Q10543925,Paddy McLaughlin,1991-01-14,,Larne,,Northern Ireland,,,,2008,2011,0,0,,,62079,"https://en.wikipedia.org/wiki/Paddy_McLaughlin_(footballer,_born_1991)"
+Q309628,Papiss Cissé,1985-06-03,,Dakar,Senegal,Senegal,Attack - Centre-Forward,right,180,2012,,,,151,44,33952,https://en.wikipedia.org/wiki/Papiss_Ciss%C3%A9
+Q610249,Pat Heard,1960-03-17,,Kingston upon Hull,,,,,,1984,1985,34,2,,,299193,https://en.wikipedia.org/wiki/Pat_Heard
+Q10456326,Pat Howard,1947-10-07,,Dodworth,,,CD,,,1971,1976,184,7,184,7,176697,https://en.wikipedia.org/wiki/Pat_Howard_(footballer)
+Q49021642,Pat Lowrey,1950-10-11,,Newcastle upon Tyne,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Pat_Lowrey
+Q189686,Patrick Kluivert,1976-07-01,,Amsterdam,,Netherlands,,,,2004,2005,25,6,,,4385,https://en.wikipedia.org/wiki/Patrick_Kluivert
+Q313961,Patrick van Aanholt,1990-08-29,,'s-Hertogenbosch,Netherlands,Netherlands,Defender - Left-Back,left,176,2010,2010,7,0,,,52119,https://en.wikipedia.org/wiki/Patrick_van_Aanholt
+Q10379784,Paul Arnison,1977-09-18,,Hartlepool,England,England,Defender - Right-Back,right,178,1998,2000,0,0,,,16150,https://en.wikipedia.org/wiki/Paul_Arnison
+Q16152088,Paul Barrett,1978-04-13,,Newcastle upon Tyne,,,,,,1996,1998,0,2,,,107082,https://en.wikipedia.org/wiki/Paul_Barrett_(footballer)
+Q2867035,Paul Bodin,1964-09-13,,Cardiff,,Wales,,,,1991,1991,6,0,,,186012,https://en.wikipedia.org/wiki/Paul_Bodin
+Q550487,Paul Bracewell,1962-07-19,,Heswall,,England,,,,1992,1995,73,3,,,175999,https://en.wikipedia.org/wiki/Paul_Bracewell
+Q7149504,Paul Brayson,1977-09-16,,Newcastle upon Tyne,,,,,,1995,1998,0,0,,,224845,https://en.wikipedia.org/wiki/Paul_Brayson
+Q7149705,Paul Cannell,1953-09-02,,Newcastle upon Tyne,,,,,,1973,1978,49,13,,,498204,https://en.wikipedia.org/wiki/Paul_Cannell
+Q5109480,Paul Dalglish,1977-02-18,,Glasgow,,Scotland,,,,1997,1999,11,1,,,36357,https://en.wikipedia.org/wiki/Paul_Dalglish
+Q7150395,Paul Dummett,1991-09-26,,Newcastle upon Tyne,Wales,Wales,Defender - Left-Back,left,183,2010,2024,196,3,213,4,170321,https://en.wikipedia.org/wiki/Paul_Dummett
+Q7150619,Paul Ferris,1965-07-10,,Lisburn,,,,,,1981,1985,7,2,,,480741,https://en.wikipedia.org/wiki/Paul_Ferris_(footballer)
+Q13002,Paul Gascoigne,1967-05-27,,Gateshead,,England,MF,,,1985,1988,92,21,107,25,3830,https://en.wikipedia.org/wiki/Paul_Gascoigne
+Q2005505,Paul Goddard,1959-10-12,,Harlington,,,,,,1986,1988,61,19,,,225319,https://en.wikipedia.org/wiki/Paul_Goddard_(footballer)
+Q2607437,Paul Huntington,1987-09-17,,Carlisle,England,,Defender - Centre-Back,right,191,2005,2007,,,,,45516,https://en.wikipedia.org/wiki/Paul_Huntington
+Q7151800,Paul Kitson,1971-01-09,,Murton,England,,Attack - Centre-Forward,,180,1994,1997,36,10,,,107813,https://en.wikipedia.org/wiki/Paul_Kitson
+Q7152589,Paul Moran,1968-05-23,,London Borough of Enfield,,,,,,1991,1991,1,0,,,229830,https://en.wikipedia.org/wiki/Paul_Moran_(English_footballer)
+Q7153285,Paul Robinson,1978-11-20,,Sunderland,England,,Attack - Centre-Forward,,180,1998,2000,11,0,,,107101,"https://en.wikipedia.org/wiki/Paul_Robinson_(footballer,_born_November_1978)"
+Q7153799,Paul Stephenson,1968-01-02,,Wallsend,England,,Defender - Right-Back,right,178,1986,1988,61,1,,,481132,https://en.wikipedia.org/wiki/Paul_Stephenson_(footballer)
+Q20650269,Paul Talbot,1979-08-11,,Gateshead,,,,,,1997,2000,0,0,,,14818,https://en.wikipedia.org/wiki/Paul_Talbot
+Q946679,Pavel Srniček,1968-03-10,2015-12-29,Karviná,Czech Republic,Czech Republic,Goalkeeper,,188,1991,2007,152,0,185,0,5963,https://en.wikipedia.org/wiki/Pavel_Srn%C3%AD%C4%8Dek
+Q344989,Peter Beardsley,1961-01-18,,Hexham,,England,AM/FW,,,1983,1997,276,108,324,119,102030,https://en.wikipedia.org/wiki/Peter_Beardsley
+Q20643534,Peter Cartwright,1957-08-23,,Newcastle upon Tyne,,,,,,1979,1983,65,3,,,,https://en.wikipedia.org/wiki/Peter_Cartwright_(footballer)
+Q7173389,Peter Cormack,1974-06-08,,Liverpool,,,,,,1992,1994,0,0,,,,"https://en.wikipedia.org/wiki/Peter_Cormack_(footballer,_born_1974)"
+Q7174177,Peter Garland,1971-01-20,,Croydon,,,,,,1992,1992,2,0,,,,https://en.wikipedia.org/wiki/Peter_Garland_(footballer)
+Q7174469,Peter Haddock,1961-12-09,,Newcastle upon Tyne,,,,,,1979,1986,57,0,,,503607,https://en.wikipedia.org/wiki/Peter_Haddock
+Q7174916,Peter Jackson,1961-04-06,,Bradford,,,,,,1986,1988,60,3,,,481133,"https://en.wikipedia.org/wiki/Peter_Jackson_(footballer,_born_1961)"
+Q7175009,Peter Johnson,1958-10-05,,Harrogate,,,,,,1980,1982,16,0,,,,"https://en.wikipedia.org/wiki/Peter_Johnson_(footballer,_born_1958)"
+Q7175124,Peter Keen,1976-11-16,,Middlesbrough,,,,,,1995,1999,0,0,,,,https://en.wikipedia.org/wiki/Peter_Keen_(footballer)
+Q342904,Peter Løvenkrands,1980-01-29,,Hørsholm,Denmark,Denmark,Attack - Centre-Forward,left,179,2009,2012,75,22,85,29,9620,https://en.wikipedia.org/wiki/Peter_L%C3%B8venkrands
+Q7175830,Peter McWilliam,1879-09-21,1951-10-01,Inverness,,Scotland,HB,,,,,,,242,12,,https://en.wikipedia.org/wiki/Peter_McWilliam
+Q7175933,Peter Mooney,1897-03-22,,Newcastle upon Tyne,,,,,,1919,1927,121,3,,,,https://en.wikipedia.org/wiki/Peter_Mooney_(footballer)
+Q7176120,Peter Noble,1944-08-19,2017-05-06,Newcastle upon Tyne,,,,,,1964,1968,25,7,,,607190,https://en.wikipedia.org/wiki/Peter_Noble_(footballer)
+Q940208,Peter Ramage,1983-11-22,,Whitley Bay,,,,,,2004,2008,51,0,,,28801,https://en.wikipedia.org/wiki/Peter_Ramage
+Q7177056,Peter Spooner,1910-08-30,1987-01-01,Hepscott,,,,,,1929,1930,0,0,,,,https://en.wikipedia.org/wiki/Peter_Spooner
+Q467383,Peter Withe,1951-08-30,,Liverpool,,England,FW,,,1978,1980,76,25,83,27,130312,https://en.wikipedia.org/wiki/Peter_Withe
+Q17022640,Peter Wright,1982-08-15,,Preston,,,,,,2000,2001,0,0,,,,"https://en.wikipedia.org/wiki/Peter_Wright_(footballer,_born_1982)"
+Q7181645,Phil Airey,1991-11-14,,Amble,,,,,,2011,2012,0,0,,,62037,https://en.wikipedia.org/wiki/Phil_Airey
+Q7181768,Phil Cave,1987-05-12,,Newcastle upon Tyne,,,,,,2003,2007,0,0,,,64359,https://en.wikipedia.org/wiki/Phil_Cave
+Q563065,Philippe Albert,1967-08-10,,Bouillon,,Belgium,CB,,,1994,1999,96,8,135,12,27972,https://en.wikipedia.org/wiki/Philippe_Albert
+Q1779415,Pop Robson,1945-11-11,,Sunderland,,,FW,,,1962,1971,206,82,244,97,176830,https://en.wikipedia.org/wiki/Pop_Robson
+Q7239353,Preben Arentoft,1942-11-01,,Copenhagen,,Denmark,,,,1969,1971,50,2,,,298893,https://en.wikipedia.org/wiki/Preben_Arentoft
+Q67934899,Q67934899,1996-01-01,,,,,,,,,,,,,,,
+Q2129282,Ralf Keidel,1977-03-06,,Würzburg,,Germany,,,,1997,1999,0,0,,,371,https://en.wikipedia.org/wiki/Ralf_Keidel
+Q1611999,Ralph Aitken,1863-02-16,1928-01-10,Kilbarchan,,Scotland,,,,1886,1887,,,,,,https://en.wikipedia.org/wiki/Ralph_Aitken
+Q10379822,Ralph Birkett,1913-01-09,2002-07-08,Dartmouth,,,,,,1938,1939,24,3,,,,https://en.wikipedia.org/wiki/Ralph_Birkett
+Q7287312,Ralph Callachan,1955-04-29,,Edinburgh,,,,,,1977,1978,9,0,,,518852,https://en.wikipedia.org/wiki/Ralph_Callachan
+Q7287941,Ralph Pake,,,Tynemouth,,,,,,1935,1936,0,0,,,,https://en.wikipedia.org/wiki/Ralph_Pake
+Q7288085,Ralph Shields,1892-02-18,1944-11-21,Newbiggin,,,,,,1913,1914,0,0,,,,https://en.wikipedia.org/wiki/Ralph_Shields
+Q725913,Ray Bowden,1909-09-13,1998-09-23,Looe,,England,,,,1937,1939,48,6,,,324222,https://en.wikipedia.org/wiki/Ray_Bowden
+Q1748700,Ray Clarke,1952-09-25,,London Borough of Hackney,,,,,,1980,1981,14,2,,,188518,https://en.wikipedia.org/wiki/Ray_Clarke_(English_footballer)
+Q47537258,Ray Ellison,1950-12-31,,Newcastle upon Tyne,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Ray_Ellison
+Q20664899,Ray Finnigan,1947-01-22,,Wallsend,,,,,,1965,1966,0,0,,,,https://en.wikipedia.org/wiki/Ray_Finnigan
+Q7297640,Ray Hudson,1955-03-24,,Gateshead,,England,,,,1974,1977,20,1,,,134357,https://en.wikipedia.org/wiki/Ray_Hudson
+Q7297931,Ray Parkin,1911-01-28,1971-07-18,Crook,,,,,,1926,1928,0,0,,,,https://en.wikipedia.org/wiki/Ray_Parkin_(footballer)
+Q10393314,Ray Ranson,1960-06-12,,St Helens,,,,,,1988,1993,83,1,,,176930,https://en.wikipedia.org/wiki/Ray_Ranson
+Q7307759,Reg Davies,1929-05-27,2009-02-09,Cymmer,,Wales,FW,,,1951,1958,157,49,171,50,481813,"https://en.wikipedia.org/wiki/Reg_Davies_(footballer,_born_1929)"
+Q7307805,Reg Keating,1904-05-14,1961-10-13,Halton,,,,,,1926,1927,0,0,,,,https://en.wikipedia.org/wiki/Reg_Keating
+Q7308679,Reginald Evans,1939-03-18,,Consett,,,,,,1956,1959,4,0,,,,https://en.wikipedia.org/wiki/Reginald_Evans
+Q16181389,Remie Streete,1994-11-02,,Aylesbury,,,,,,2011,2015,0,0,,,198587,https://en.wikipedia.org/wiki/Remie_Streete
+Q3934760,Richard Appleby,1975-09-18,,Middlesbrough,England,,Midfield - Central Midfield,,,1993,1995,0,0,,,277693,https://en.wikipedia.org/wiki/Ritchie_Appleby
+Q22087191,Richard McGough,1892-01-01,1917-04-18,Carlisle,,,,,,1914,1915,2,0,,,,https://en.wikipedia.org/wiki/Richard_McGough
+Q775268,Richard Offiong,1983-12-17,,South Shields,England,,Attack - Centre-Forward,right,185,2002,2004,0,0,,,20902,https://en.wikipedia.org/wiki/Richard_Offiong
+Q1139564,Rob Elliot,1986-04-30,,Chatham,Ireland,Republic of Ireland,Goalkeeper,left,190,2011,2020,55,0,68,0,39037,https://en.wikipedia.org/wiki/Rob_Elliot
+Q465004,Rob Lee,1966-02-01,,West Ham,,England,RM/CM/AM,,,1992,2002,303,44,381,56,14183,https://en.wikipedia.org/wiki/Rob_Lee
+Q2658719,Rob McDonald,1959-01-22,,Kingston upon Hull,,,,,,1988,1989,10,1,,,151450,https://en.wikipedia.org/wiki/Rob_McDonald
+Q3434207,Rob McKinnon,1966-07-31,,Glasgow,,Scotland,,,,1985,1986,1,0,,,684025,https://en.wikipedia.org/wiki/Rob_McKinnon
+Q7340889,Robbie Elliott,1973-12-25,,Gosforth,,,LB/LM,,,1991,2006,142,11,188,11,3577,https://en.wikipedia.org/wiki/Robbie_Elliott
+Q7342162,Robert Blanthorne,1884-01-08,1965-01-01,Birkenhead,,,,,,1908,1911,1,0,,,,https://en.wikipedia.org/wiki/Robert_Blanthorne
+Q7342945,Robert Clark,1903-02-06,,Newburn,,,,,,1923,1928,77,16,,,,"https://en.wikipedia.org/wiki/Robert_Clark_(footballer,_born_1903)"
+Q27958143,Robert McDermid,,,,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Robert_McDermid
+Q7347568,Robert McLean,1884-04-26,1936-10-24,Bonhill,,,,,,1905,1906,0,0,,,,https://en.wikipedia.org/wiki/Robert_McLean_(footballer)
+tm43171,Robert Middleby,1975-08-09,,"Newcastle, New South Wales",Australia,,Defender - Right-Back,,,,,,,,,43171,
+Q3938427,Robert Smyth McColl,1876-04-18,1958-11-30,Glasgow,,Scotland,,,,1902,1905,,,,,,https://en.wikipedia.org/wiki/Robert_Smyth_McColl
+Q7352553,Robin Hulbert,1980-03-14,,Plymouth,England,,Midfield - Defensive Midfield,left,175,1998,1998,0,0,,,20972,https://en.wikipedia.org/wiki/Robin_Hulbert
+Q7356469,Roddie MacKenzie,1901-05-22,,Inverness,,,,,,1922,1935,238,6,,,,https://en.wikipedia.org/wiki/Roddie_MacKenzie
+Q7358423,Roger Jones,1946-11-08,,Upton upon Severn,,,,,,1976,1977,5,0,,,,"https://en.wikipedia.org/wiki/Roger_Jones_(footballer,_born_1946)"
+Q7360535,Rolando Aarons,1995-11-16,,Kingston,Jamaica,England,Attack - Left Winger,left,178,2014,,,,,,258188,https://en.wikipedia.org/wiki/Rolando_Aarons
+Q1320256,Romain Amalfitano,1989-08-27,,Nice,France,,Midfield - Central Midfield,right,175,2012,2014,0,0,,,137841,https://en.wikipedia.org/wiki/Romain_Amalfitano
+Q7363509,Ron Batty,1925-10-05,1971-01-01,Lanchester,,,LB,,,1945,1958,161,1,184,1,,https://en.wikipedia.org/wiki/Ron_Batty
+Q7363852,Ron Greener,1934-01-31,2015-10-19,Easington,,,,,,1952,1955,3,0,,,,https://en.wikipedia.org/wiki/Ron_Greener
+Q7363860,Ron Guthrie,1944-04-19,,Burradon,,,,,,1963,1973,56,2,,,,https://en.wikipedia.org/wiki/Ron_Guthrie
+Q7363880,Ron Harbertson,1929-12-23,2025-08-01,Redcar,,,,,,1949,1950,0,0,,,,https://en.wikipedia.org/wiki/Ron_Harbertson
+Q7364143,Ron McGarry,1937-12-05,,Whitehaven,,,FW,,,1963,1967,132,46,132,46,,https://en.wikipedia.org/wiki/Ron_McGarry
+Q7365150,Ronald Orr,1880-08-06,1924-03-21,Kilwinning,,Scotland,FW,,,1901,1908,160,61,180,69,,https://en.wikipedia.org/wiki/Ronald_Orr
+Q16013522,Ronnie Sales,1920-09-19,1995-08-01,South Shields,,,,,,1942,1947,,,,,,https://en.wikipedia.org/wiki/Ronnie_Sales
+Q1619186,Ronnie Simpson,1930-10-11,2004-04-19,Glasgow,,Scotland,GK,,,1951,1960,262,0,295,0,245232,https://en.wikipedia.org/wiki/Ronnie_Simpson
+Q7365996,Ronnie Starling,1909-10-11,1991-12-17,Pelaw,,,,,,1930,1932,51,8,,,,https://en.wikipedia.org/wiki/Ronnie_Starling
+Q381460,Ronny Johnsen,1969-06-10,,Sandefjord,Norway,Norway,Defender - Centre-Back,right,190,2004,2005,3,0,,,3578,https://en.wikipedia.org/wiki/Ronny_Johnsen
+Q713494,Roy Aitken,1958-11-24,,Irvine,,Scotland,,,,1990,1991,54,1,,,116142,https://en.wikipedia.org/wiki/Roy_Aitken
+Q585392,Roy Bentley,1924-05-17,2018-04-20,Bristol,,England,,,,1946,1948,48,22,,,222914,https://en.wikipedia.org/wiki/Roy_Bentley
+Q2756563,Ruel Fox,1968-01-14,,Ipswich,Montserrat,,Midfield - Central Midfield,right,168,1994,1995,58,12,,,104904,https://en.wikipedia.org/wiki/Ruel_Fox
+Q1042757,Ryan Donaldson,1991-05-01,,Newcastle upon Tyne,England,,Attack - Right Winger,right,193,2008,2012,6,0,,,61569,https://en.wikipedia.org/wiki/Ryan_Donaldson
+Q44527,Ryan Fraser,1994-02-24,,Aberdeen,Scotland,Scotland,Attack - Left Winger,right,163,2020,2024,53,2,,,146795,https://en.wikipedia.org/wiki/Ryan_Fraser
+Q7384315,Ryan McGuffie,1980-07-22,,Dumfries,,,,,,2001,2002,0,0,,,36721,https://en.wikipedia.org/wiki/Ryan_McGuffie
+Q529034,Ryan Taylor,1984-08-19,,Liverpool,England,England,Defender - Right-Back,right,179,2009,2015,92,6,110,10,33785,"https://en.wikipedia.org/wiki/Ryan_Taylor_(footballer,_born_1984)"
+Q716134,Rémy Cabella,1990-03-08,,Ajaccio,France,France,Midfield - Attacking Midfield,right,172,2014,2016,31,1,,,113707,https://en.wikipedia.org/wiki/R%C3%A9my_Cabella
+Q357613,Salomón Rondón,1989-09-16,,Caracas,Venezuela,Venezuela,Attack - Centre-Forward,right,189,2018,2019,32,11,,,80197,https://en.wikipedia.org/wiki/Salom%C3%B3n_Rond%C3%B3n
+Q7408309,Sam Weaver,1909-02-08,1985-04-15,Pilsley,,,,,,1929,1936,204,43,,,,https://en.wikipedia.org/wiki/Sam_Weaver
+Q326236,Sammy Ameobi,1992-05-01,,Newcastle upon Tyne,England,Nigeria,Attack - Left Winger,left,190,2010,2017,,,,,92381,https://en.wikipedia.org/wiki/Sammy_Ameobi
+Q5680942,Samuel Adjei,1992-01-18,,Eksjö,Ghana,,Midfield - Left Midfield,both,182,2011,2012,0,0,,,100669,https://en.wikipedia.org/wiki/Samuel_Adjei
+Q43402334,Sandro Tonali,2000-05-08,,Lodi,Italy,Italy,Midfield - Central Midfield,right,181,2023,2026,79,5,110,10,397033,https://en.wikipedia.org/wiki/Sandro_Tonali
+Q7417355,Sandy MacFarlane,1878-01-01,1945-12-22,Airdrie,,Scotland,,,,1898,1901,84,17,,,,https://en.wikipedia.org/wiki/Sandy_MacFarlane
+Q7417382,Sandy Mutch,1884-12-09,1967-09-16,Inverurie,,,,,,1922,1924,36,0,,,,https://en.wikipedia.org/wiki/Sandy_Mutch
+Q2567460,Santiago Muñez,1982-04-22,,Tijuana,,,,,,,,,,,,,
+Q1370355,Scott Duncan,1888-11-02,1976-10-03,Dumbarton,,,,,,1908,1913,81,12,,,1336316,https://en.wikipedia.org/wiki/Scott_Duncan_(footballer)
+Q213989,Scott Parker,1980-10-13,,Lambeth,England,England,Midfield - Central Midfield,right,180,2005,2007,55,4,73,6,3785,https://en.wikipedia.org/wiki/Scott_Parker
+Q7437226,Scott Sellars,1965-11-27,,Sheffield,,,,,,1993,1995,75,8,,,175888,https://en.wikipedia.org/wiki/Scott_Sellars
+Q7437273,Scott Sloan,1967-12-14,,Wallsend,,,,,,1990,1991,16,1,,,,https://en.wikipedia.org/wiki/Scott_Sloan_(footballer)
+Q28542599,Sean Longstaff,1997-10-30,,North Shields,England,England,Midfield - Central Midfield,right,187,2018,2025,171,10,211,16,346707,https://en.wikipedia.org/wiki/Sean_Longstaff
+Q132177951,Sean Neave,2007-05-27,,Newcastle upon Tyne,England,,Attack - Centre-Forward,,184,,,,,,,1071818,https://en.wikipedia.org/wiki/Sean_Neave
+Q129887028,Sean Steur,2008-01-11,,Purmerend,,Netherlands,,,,2026,,,,,,1111063,https://en.wikipedia.org/wiki/Sean_Steur
+Q299244,Seydou Doumbia,1987-12-31,,Abidjan,,Ivory Coast,,,,2016,2016,3,0,,,75287,https://en.wikipedia.org/wiki/Seydou_Doumbia
+Q318103,Shaka Hislop,1969-02-22,,London Borough of Hackney,Trinidad and Tobago,Trinidad and Tobago,Goalkeeper,right,193,1995,1998,53,0,71,0,4175,https://en.wikipedia.org/wiki/Shaka_Hislop
+Q969467,Shane Ferguson,1991-07-12,,Derry,Northern Ireland,Northern Ireland,Midfield - Left Midfield,left,175,2009,2016,23,0,,,62052,https://en.wikipedia.org/wiki/Shane_Ferguson
+Q215812,Shay Given,1976-04-20,,Lifford,Ireland,Republic of Ireland,Goalkeeper,right,185,1997,2009,354,0,462,0,3146,https://en.wikipedia.org/wiki/Shay_Given
+Q381488,Shefki Kuqi,1976-11-10,,Vushtrri,Finland,Finland,Attack - Centre-Forward,right,188,2011,2011,6,0,,,12398,https://en.wikipedia.org/wiki/Shefki_Kuqi
+Q313085,Shola Ameobi,1981-10-12,,Zaria,,Nigeria,FW,,,2000,2014,312,53,397,79,3276,https://en.wikipedia.org/wiki/Shola_Ameobi
+Q349332,Siem de Jong,1989-01-28,,Aigle,Netherlands,Netherlands,Midfield - Attacking Midfield,right,185,2014,2017,22,0,,,45509,https://en.wikipedia.org/wiki/Siem_de_Jong
+Q2712083,Silvio Marić,1975-03-20,,Zagreb,,Croatia,,,,1998,2000,23,2,,,9842,https://en.wikipedia.org/wiki/Silvio_Mari%C4%87
+Q7518249,Simon Beaton,1888-01-01,1959-01-01,Inverness,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Simon_Beaton
+Q7519793,Simon Smith,1962-09-16,,Newton Aycliffe,,,,,,1978,1982,0,0,,,,https://en.wikipedia.org/wiki/Simon_Smith_(footballer)
+Q214734,Sol Campbell,1974-09-18,,Plaistow,England,England,Defender - Centre-Back,,,2010,2011,7,0,,,3198,https://en.wikipedia.org/wiki/Sol_Campbell
+Q2462277,Stan Anderson,1933-02-27,2018-06-10,Horden,,England,,,,1963,1965,81,13,,,291527,https://en.wikipedia.org/wiki/Stan_Anderson
+Q26998229,Stan Dixon,1894-05-26,1979-08-13,Easington,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Stan_Dixon
+Q27063442,Stan Hardy,1890-01-01,,Newcastle upon Tyne,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Stan_Hardy
+Q10556188,Stan Keery,1931-09-09,2013-03-07,Derby,,,,,,1953,1957,19,1,,,,https://en.wikipedia.org/wiki/Stan_Keery
+Q4576690,Stan Seymour,1895-05-16,1978-12-24,Kelloe,,England,LW,,,1920,1929,242,,266,84,,https://en.wikipedia.org/wiki/Stan_Seymour
+Q7599429,Stanley Allan,1886-12-28,1919-05-04,Wallsend,,,,,,1908,1910,15,5,,,,"https://en.wikipedia.org/wiki/Jack_Allan_(footballer,_born_1886)"
+Q7608767,Stephen Brennan,1983-03-20,,Dublin,,,,,,2001,2005,0,0,,,,
+Q342308,Stephen Carr,1976-08-29,,Dublin,,Republic of Ireland,RB,,,2004,2008,78,1,107,1,4046,https://en.wikipedia.org/wiki/Stephen_Carr
+Q7609323,Stephen Glass,1976-05-23,,Dundee,,Scotland,,,,1998,2001,42,7,,,12696,https://en.wikipedia.org/wiki/Stephen_Glass_(footballer)
+Q7609365,Stephen Grindlay,1982-03-13,,Alexandria,,,,,,2000,2001,0,0,,,43798,https://en.wikipedia.org/wiki/Stephen_Grindlay
+Q113916,Stephen Ireland,1986-08-22,,Cork,Ireland,Republic of Ireland,Midfield - Attacking Midfield,right,173,2011,2011,2,0,,,34838,https://en.wikipedia.org/wiki/Stephen_Ireland
+Q7612158,Steve Carney,1957-09-22,2013-05-06,Wallsend,,,CB,,,1979,1985,134,1,149,1,,https://en.wikipedia.org/wiki/Steve_Carney
+Q2719418,Steve Guppy,1969-03-29,,Winchester,England,England,Midfield - Left Midfield,left,181,1994,1994,0,0,,,9497,https://en.wikipedia.org/wiki/Steve_Guppy
+Q7612762,Steve Hardwick,1956-09-06,2024-09-16,Mansfield,,England,GK,,,1977,1983,92,0,101,0,466663,https://en.wikipedia.org/wiki/Steve_Hardwick
+Q312117,Steve Harper,1975-03-14,,Easington,,,GK,,,1993,2013,157,0,157,0,3562,https://en.wikipedia.org/wiki/Steve_Harper
+Q923715,Steve Howey,1971-10-26,,Sunderland,,England,MF/CB,,,1989,2000,191,6,238,7,3138,https://en.wikipedia.org/wiki/Steve_Howey_(footballer)
+Q2347391,Steve Watson,1974-04-01,,North Shields,,England,RB/RM/FW,,,1990,1998,208,12,263,14,3309,https://en.wikipedia.org/wiki/Steve_Watson
+Q369507,Steven Caldwell,1980-09-12,,Stirling,Scotland,Scotland,Defender - Centre-Back,right,183,1997,2004,28,1,,,3462,https://en.wikipedia.org/wiki/Steven_Caldwell
+Q311951,Steven Taylor,1986-01-23,,Greenwich,,England,CB,,,2003,2016,,,258,15,17273,https://en.wikipedia.org/wiki/Steven_Taylor_(footballer)
+Q7615726,Stewart Barrowclough,1951-10-29,,Barnsley,,,RW,,,,,,,274,24,253799,https://en.wikipedia.org/wiki/Stewart_Barrowclough
+Q20643115,Stewart Fellows,1948-10-09,,Stockton-on-Tees,,,,,,1966,1967,0,0,,,,https://en.wikipedia.org/wiki/Stewart_Fellows
+Q7626268,Stuart Alderson,1948-08-15,,Bishop Auckland,,,,,,1966,1967,3,0,,,,https://en.wikipedia.org/wiki/Stuart_Alderson
+Q7626332,Stuart Boam,1948-01-28,2025-11-04,Kirkby-in-Ashfield,,,,,,1979,1981,69,1,,,,https://en.wikipedia.org/wiki/Stuart_Boam
+Q4531303,Stuart Elliott,1977-08-27,,Hendon,,,,,,1996,2000,0,0,,,92574,"https://en.wikipedia.org/wiki/Stuart_Elliott_(footballer,_born_1977)"
+tm165334,Stuart Findlay,1995-09-14,,Rutherglen,Scotland,,Defender - Centre-Back,left,191,,,,,,,165334,
+Q10379521,Stuart Green,1981-06-15,,Whitehaven,England,,Attack - Right Winger,right,178,1999,2002,0,0,,,36865,https://en.wikipedia.org/wiki/Stuart_Green
+Q356418,Stuart Pearce,1962-04-24,,Hammersmith,England,England,Defender - Left-Back,,,1997,1999,37,0,,,101317,https://en.wikipedia.org/wiki/Stuart_Pearce
+Q125669,Stéphane Guivarc'h,1970-09-06,,Concarneau,,France,,,,1998,1998,4,1,,,102753,https://en.wikipedia.org/wiki/St%C3%A9phane_Guivarc%27h
+Q56183905,Sven Norman Botman,2000-01-12,,Badhoevedorp,Netherlands,Netherlands,Defender - Centre-Back,left,193,2022,,92,4,113,4,361093,https://en.wikipedia.org/wiki/Sven_Botman
+Q316695,Sylvain Distin,1977-12-16,,Bagnolet,France,France,Defender - Centre-Back,left,192,2001,2002,28,0,,,3356,https://en.wikipedia.org/wiki/Sylvain_Distin
+Q29454,Sylvain Marveaux,1986-04-15,,Vannes,France,France,Midfield - Attacking Midfield,left,172,2011,2016,40,1,,,39909,https://en.wikipedia.org/wiki/Sylvain_Marveaux
+Q318539,Sébastien Bassong,1986-07-09,,14th arrondissement of Paris,Cameroon,Cameroon,Defender - Centre-Back,left,187,2008,2009,30,0,,,33951,https://en.wikipedia.org/wiki/S%C3%A9bastien_Bassong
+Q195689,Tamás Kádár,1990-03-14,,Veszprém,Hungary,Hungary,Defender - Centre-Back,left,188,2008,2012,13,0,,,64313,https://en.wikipedia.org/wiki/Tam%C3%A1s_K%C3%A1d%C3%A1r
+Q7693014,Ted Birnie,1878-08-25,1935-12-21,Sunderland,,,,,,1898,1903,19,0,,,,https://en.wikipedia.org/wiki/Ted_Birnie
+Q10422869,Ted Richardson,1902-07-04,,Easington,,,,,,1922,1923,2,0,,,,https://en.wikipedia.org/wiki/Ted_Richardson
+Q7693674,Ted Robledo,1928-07-26,1970-12-06,Iquique,,,LB,,,1949,1953,37,0,47,0,753937,https://en.wikipedia.org/wiki/Ted_Robledo
+Q353086,Temur Ketsbaia,1968-03-18,,Gali,,Soviet Union,,,,1997,2000,78,8,,,28978,https://en.wikipedia.org/wiki/Temur_Ketsbaia
+wptemuri-ketsbaia,Temuri Ketsbaia,,,,,,MF,,,1997,2000,,,109,14,,
+Q7704515,Terry Hibbitt,1947-12-01,1994-08-05,Bradford,,,LW,,,1971,1981,228,12,262,14,253807,https://en.wikipedia.org/wiki/Terry_Hibbitt
+Q17916914,Terry Johnson,1949-08-30,,Benton,,,,,,1969,1971,0,0,,,,https://en.wikipedia.org/wiki/Terry_Johnson_(footballer)
+Q536896,Terry McDermott,1951-12-08,,Kirkby,,England,MF,,,1973,1984,130,18,160,24,130322,https://en.wikipedia.org/wiki/Terry_McDermott
+Q18216987,Terry Melling,1940-01-24,2021-03-21,Haverton Hill,,,,,,1965,1966,0,0,,,,https://en.wikipedia.org/wiki/Terry_Melling
+Q18388703,Terry Stoddart,1931-11-28,2014-01-01,Newcastle upon Tyne,,,,,,1949,1954,0,0,,,,https://en.wikipedia.org/wiki/Terry_Stoddart
+Q7705154,Terry Wilson,1969-02-08,,Broxburn,,Scotland,,,,1992,1992,2,0,,,224053,"https://en.wikipedia.org/wiki/Terry_Wilson_(footballer,_born_1969)"
+Q60618177,Thomas Bamlett,1880-01-01,1913-10-09,,,,,,,,,,,,,,
+Q72613658,Thomas Blyth,1876-10-16,1949-12-16,Seaham,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Thomas_Blyth_(footballer)
+Q7794075,Thomas Snowden,,,England,,,,,,1909,1910,0,0,,,,https://en.wikipedia.org/wiki/Thomas_Snowden_(footballer)
+Q10517781,Thomas Urwin,1896-02-05,1968-05-07,Haswell,,England,,,,1924,1930,188,23,,,,https://en.wikipedia.org/wiki/Tom_Urwin_(footballer)
+Q296979,Tim Krul,1988-04-03,,The Hague,Netherlands,Netherlands,Goalkeeper,left,193,2006,2017,160,0,185,0,33027,https://en.wikipedia.org/wiki/Tim_Krul
+Q107930811,Tino Livramento,2002-11-12,,Croydon,England,England,Defender - Right-Back,right,182,2023,,80,1,106,1,503981,https://en.wikipedia.org/wiki/Tino_Livramento
+Q125538,Titus Bramble,1981-07-31,,Ipswich,,United Kingdom,CB,,,2002,2007,105,3,157,7,3130,https://en.wikipedia.org/wiki/Titus_Bramble
+tm484390,Tom Allan,1999-09-23,,Newcastle upon Tyne,England,,Attack - Right Winger,right,173,,,,,,,484390,
+Q16015764,Tom Cahill,1931-06-04,2003-01-27,Glasgow,,,,,,1951,1955,4,0,,,,"https://en.wikipedia.org/wiki/Tom_Cahill_(footballer,_born_1931)"
+Q22281180,Tom Cairns,1896-01-01,1917-10-13,Chopwell,,,,,,1914,1915,1,0,,,,https://en.wikipedia.org/wiki/Tom_Cairns
+Q4216025,Tom Curry,1894-09-01,1958-02-06,South Shields,,England,,,,1919,1929,221,5,,,,https://en.wikipedia.org/wiki/Tom_Curry_(footballer)
+tm13308,Tom English,1983-12-25,,,,,Midfield - Left Midfield,left,,,,,,,,13308,
+Q20643944,Tom Feeney,1910-08-26,1973-03-05,Grangetown,,,,,,1931,1932,4,1,,,,https://en.wikipedia.org/wiki/Tom_Feeney_(footballer)
+Q27443369,Tom Heardman,1995-09-12,,Gosforth,,,,,,,,,,,,257527,https://en.wikipedia.org/wiki/Tom_Heardman
+Q22018713,Tom Hughes,1892-01-01,1915-05-23,Wallsend,,,,,,1912,1912,2,0,,,,https://en.wikipedia.org/wiki/Tom_Hughes_(footballer)
+Q7816288,Tom Hutchinson,1872-06-20,1933-01-01,Glasgow,,,,,,1893,1894,,,,,,https://en.wikipedia.org/wiki/Tom_Hutchinson_(Scottish_footballer)
+Q7816905,Tom Mitchell,1899-09-30,1984-11-22,Spennymoor,,,,,,1920,1926,60,5,,,,https://en.wikipedia.org/wiki/Tom_Mitchell_(English_footballer)
+Q7816920,Tom Mooney,1910-10-31,1981-12-15,Glasgow,,,,,,1936,1944,76,17,,,,https://en.wikipedia.org/wiki/Tom_Mooney_(footballer)
+Q19975001,Tom Niblo,1877-09-24,1933-12-01,Dunfermline,,Scotland,,,,1898,1908,60,5,,,,https://en.wikipedia.org/wiki/Tom_Niblo
+Q27909523,Tom Nixon,1931-03-25,2003-11-01,Backworth,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Tom_Nixon_(footballer,_born_1931)"
+Q6161523,Tom Phillipson,1898-10-31,1965-11-19,Ryton,,,,,,1919,1921,,,,,,https://en.wikipedia.org/wiki/Tom_Phillipson
+Q22019325,Tom Rowlandson,1880-02-22,1916-09-15,Newton Morrell,,,,,,1905,1905,1,0,,,,https://en.wikipedia.org/wiki/Tom_Rowlandson
+Q55642395,Tom Russell,1909-11-23,1975-02-01,Cowdenbeath,,,,,,,,,,,,,"https://en.wikipedia.org/wiki/Tom_Russell_(footballer,_born_1909)"
+Q18394696,Tom Sinclair,1880-01-01,1968-01-01,Dunkeld,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Tom_Sinclair_(footballer)
+Q7817842,Tom Tippett,1904-07-10,1997-01-01,Gateshead,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Tom_Tippett
+Q7819197,Tommy Ball,1900-02-11,1923-11-11,Chester-le-Street,,,,,,1919,1920,0,0,,,,https://en.wikipedia.org/wiki/Tommy_Ball
+Q19281754,Tommy Brown,1906-01-01,,Sunderland,,,,,,1925,1926,0,0,,,,"https://en.wikipedia.org/wiki/Tommy_Brown_(footballer,_born_1906)"
+Q3992889,Tommy Casey,1930-03-11,2009-01-13,Comber,,Northern Ireland,HB,,,1952,1958,116,8,116,8,247042,https://en.wikipedia.org/wiki/Tommy_Casey
+Q3992891,Tommy Cassidy,1950-11-18,2024-08-01,Belfast,,Northern Ireland,MF,,,1970,1980,180,22,180,22,141106,https://en.wikipedia.org/wiki/Tommy_Cassidy
+Q2938333,Tommy Craig,1950-11-21,,Glasgow,,Scotland,LM,,,1974,1977,124,22,124,22,498208,https://en.wikipedia.org/wiki/Tommy_Craig
+Q20807304,Tommy Davidson,1873-04-30,1949-04-16,West Calder,,,,,,1901,1902,38,0,,,,https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)
+Q10396959,Tommy Gaynor,1963-01-29,,Limerick,,,,,,1990,1991,4,1,,,177756,https://en.wikipedia.org/wiki/Tommy_Gaynor
+wptommy-ghee,Tommy Ghee,,,,,,WF,,,1897,1902,,,144,2,,
+Q7819440,Tommy Gibb,1944-12-13,,Bathgate,,Scotland,MF,,,1968,1975,199,12,199,12,631762,https://en.wikipedia.org/wiki/Tommy_Gibb
+Q22018554,Tommy Goodwill,1894-09-07,1916-07-01,Seaton Delaval,,,,,,1913,1915,52,4,,,,https://en.wikipedia.org/wiki/Tommy_Goodwill
+Q7819486,Tommy Hall,1891-09-04,,Newburn,,,,,,1913,1920,54,15,,,,"https://en.wikipedia.org/wiki/Tommy_Hall_(footballer,_born_1891)"
+Q7819607,Tommy Lang,1906-04-03,1988-05-12,Larkhall,,,,,,1926,1934,215,53,,,,"https://en.wikipedia.org/wiki/Tommy_Lang_(footballer,_born_1906)"
+Q10525846,Tommy Lowes,1891-01-01,1993-01-01,Walker,,,,,,1910,1914,16,4,,,,https://en.wikipedia.org/wiki/Tommy_Lowes
+Q7819675,Tommy McDonald,1895-09-25,1969-01-01,Inverness,,Scotland,IF,,,1921,1931,341,100,367,113,,"https://en.wikipedia.org/wiki/Tommy_McDonald_(footballer,_born_1895)"
+Q7819725,Tommy Mulgrew,1929-04-13,2016-01-12,Motherwell,,,,,,1952,1954,14,1,,,,https://en.wikipedia.org/wiki/Tommy_Mulgrew
+Q10382956,Tommy Pearson,1913-03-06,1999-03-02,Edinburgh,,Scotland,LW,,,1933,1947,212,46,212,46,,https://en.wikipedia.org/wiki/Tommy_Pearson
+Q7819814,Tommy Robson,1944-07-31,2020-10-08,Gateshead,,England,,,,1966,1969,48,11,,,,https://en.wikipedia.org/wiki/Tommy_Robson
+Q7819924,Tommy Thompson,1928-11-10,2015-09-15,Fence Houses,,,,,,1947,1950,20,6,,,,"https://en.wikipedia.org/wiki/Tommy_Thompson_(footballer,_born_1928)"
+Q16016312,Tommy Varty,1921-12-02,2004-04-01,Newcastle upon Tyne,,,,,,1939,1942,0,0,,,,https://en.wikipedia.org/wiki/Tommy_Varty
+Q7819972,Tommy Walker,1923-11-14,2005-06-13,Cramlington,,,RW,,,1941,,,,184,35,,"https://en.wikipedia.org/wiki/Tommy_Walker_(footballer,_born_1923)"
+Q3531369,Tommy Wright,1963-09-28,,Ballyclare,,Northern Ireland,,,,1988,1999,76,0,,,206780,"https://en.wikipedia.org/wiki/Tommy_Wright_(footballer,_born_1963)"
+Q3993212,Tony Caig,1974-04-11,,Cleator Moor,England,England,Goalkeeper,,183,2003,2006,0,0,,,3563,https://en.wikipedia.org/wiki/Tony_Caig
+Q7822147,Tony Cunningham,1957-11-12,,Kingston,,,,,,1985,1987,47,4,,,481972,https://en.wikipedia.org/wiki/Tony_Cunningham_(footballer)
+Q7822486,Tony Green,1946-10-13,,Glasgow,,Scotland,,,,1971,1973,33,3,,,328238,https://en.wikipedia.org/wiki/Tony_Green_(footballer)
+Q612434,Tony Leach,1903-09-23,1970-09-01,Sheffield,,England,,,,1934,1936,51,2,,,,https://en.wikipedia.org/wiki/Tony_Leach
+Q7822822,Tony Lormor,1970-10-29,,Ashington,England,,Attack - Centre-Forward,,183,1987,1990,8,3,,,868612,https://en.wikipedia.org/wiki/Tony_Lormor
+Q7823446,Tony Smith,1957-02-20,,Sunderland,,,,,,1975,1979,2,0,,,,"https://en.wikipedia.org/wiki/Tony_Smith_(footballer,_born_1957)"
+Q7823674,Tony Whitson,1885-01-01,1945-01-01,Cape Town,,,DF,,,1906,1919,124,0,146,0,,https://en.wikipedia.org/wiki/Tony_Whitson
+tm1053908,Travis Hernes,2005-11-04,,Heradsbygda,Norway,,Midfield - Central Midfield,right,179,,,,,,,1053908,
+tm1011152,Trevan Sanusi,2007-04-25,,,,,Attack - Left Winger,right,,,,,,,,1011152,
+Q7839216,Trevor Hockey,1943-05-01,1987-04-02,Keighley,,Wales,,,,1963,1965,52,3,,,177311,https://en.wikipedia.org/wiki/Trevor_Hockey
+Q1450945,Valentino Lazaro,1996-03-24,,Graz,Austria,Austria,Defender - Right-Back,right,181,2020,2020,6,0,,,186368,https://en.wikipedia.org/wiki/Valentino_Lazaro
+Q7924835,Vic Keeble,1930-06-25,2018-01-30,Colchester,,,FW,,,1952,1957,104,56,121,69,,https://en.wikipedia.org/wiki/Vic_Keeble
+Q99845037,Victor Fernández,1998-05-02,,Sant Cugat del Vallès,Spain,Spain,Attack - Left Winger,right,174,2017,2020,,,,,415205,"https://en.wikipedia.org/wiki/Victor_Fern%C3%A1ndez_(footballer,_born_1998)"
+Q4011265,Victor Nogueira,1959-07-17,,Maputo,,United States,,,,,,,,,,,https://en.wikipedia.org/wiki/Victor_Nogueira
+Q7937410,Viv Busby,1949-06-19,2024-05-08,Slough,,,,,,1971,1972,4,2,,,223292,https://en.wikipedia.org/wiki/Viv_Busby
+Q316923,Vurnon Anita,1989-04-04,,Willemstad,Curacao,Curaçao,Midfield - Defensive Midfield,right,169,2012,2017,,,155,3,30670,https://en.wikipedia.org/wiki/Vurnon_Anita
+Q3112461,Warren Barton,1969-03-19,,Stoke Newington,England,England,Defender - Right-Back,right,177,1995,2002,164,4,220,5,13238,https://en.wikipedia.org/wiki/Warren_Barton
+Q7976226,Wayne Fereday,1963-06-16,,Warley,,,,,,1989,1990,33,0,,,244119,https://en.wikipedia.org/wiki/Wayne_Fereday
+Q7976545,Wayne Quinn,1976-11-19,,Truro,,,,,,2001,2004,15,0,,,15836,https://en.wikipedia.org/wiki/Wayne_Quinn
+Q370688,Wayne Routledge,1985-01-07,,Sidcup,England,England,Attack - Left Winger,right,170,2010,2011,34,3,,,14066,https://en.wikipedia.org/wiki/Wayne_Routledge
+Q7983751,Wes Saunders,1963-02-23,,Sunderland,,,,,,1981,1985,79,0,,,480739,https://en.wikipedia.org/wiki/Wes_Saunders
+Q7983982,Wesley Ngo Baheng,1989-09-23,,Le Blanc-Mesnil,France,,Attack - Centre-Forward,right,193,2007,2010,0,0,,,69035,https://en.wikipedia.org/wiki/Wesley_Ngo_Baheng
+Q8001649,Wilf Bott,1907-04-25,1992-07-01,Featherstone,,,,,,1934,1936,37,11,,,,https://en.wikipedia.org/wiki/Wilf_Bott
+Q16005821,Wilf Innerd,1878-01-01,1967-06-24,Newcastle upon Tyne,,,,,,1900,1905,3,0,,,,https://en.wikipedia.org/wiki/Wilf_Innerd
+Q8001668,Wilf Low,1884-12-08,1933-04-30,Aberdeen,,Scotland,CB,,,1917,,,,367,8,,https://en.wikipedia.org/wiki/Wilf_Low
+Q8001690,Wilf Toman,1874-01-01,1917-05-02,Bishop Auckland,,,,,,1906,1907,0,0,,,,https://en.wikipedia.org/wiki/Wilf_Toman
+Q2577792,William Agnew,1879-12-16,1936-08-19,Kilmarnock,,Scotland,,,,1902,1904,,,,,,https://en.wikipedia.org/wiki/William_Agnew_(footballer)
+Q658644,William Aitken,1894-02-02,1973-08-09,Peterhead,,Scotland,FW,,,1920,1924,104,10,110,10,,https://en.wikipedia.org/wiki/Billy_Aitken_(footballer)
+Q8005834,William Bradley,1893-03-01,,Wardley,,,GK,,,,,,,143,0,,https://en.wikipedia.org/wiki/William_Bradley_(footballer)
+Q2445379,William Chalmers,1907-07-24,1980-07-16,Bellshill,,Scotland,,,,1928,1931,42,13,,,1171318,https://en.wikipedia.org/wiki/Billy_Chalmers
+Q111464601,William Osula,2003-08-04,,Aarhus,Denmark,Denmark,Attack - Centre-Forward,right,191,2024,,38,8,,,609556,https://en.wikipedia.org/wiki/William_Osula
+Q20712614,William Stewart,1876-02-29,1951-04-30,Glasgow,,Scotland,,,,1901,1903,37,5,,,,"https://en.wikipedia.org/wiki/William_Stewart_(footballer,_born_1875)"
+Q16228921,William Wilson,,,South Shields,,,,,,1900,1903,4,0,,,,https://en.wikipedia.org/wiki/William_Wilson_(defender)
+Q8021446,Willie Coulson,1951-01-14,,Benwell,,,,,,,,,,,,,https://en.wikipedia.org/wiki/Willie_Coulson
+Q4020022,Willie Gibson,1898-07-21,1992-01-01,Larkhall,,,,,,1923,1929,124,2,,,1244919,"https://en.wikipedia.org/wiki/Willie_Gibson_(footballer,_born_1898)"
+Q8021538,Willie Graham,1866-01-01,1937-01-01,Ayr,,,,,,1893,1896,88,10,,,,"https://en.wikipedia.org/wiki/Willie_Graham_(footballer,_born_1866)"
+Q19874531,Willie Imrie,1908-03-04,1944-12-26,Methil,,Scotland,RW,,,1933,1938,125,24,128,24,427304,https://en.wikipedia.org/wiki/Willie_Imrie
+Q8021666,Willie McCall,1920-11-14,1985-06-01,Glasgow,,,,,,1947,1948,16,4,,,,"https://en.wikipedia.org/wiki/Willie_McCall_(footballer,_born_1920)"
+Q8021676,Willie McFaul,1943-10-01,2025-10-04,Coleraine,,Northern Ireland,GK,,,1966,1975,290,0,290,0,305955,https://en.wikipedia.org/wiki/Iam_McFaul
+Q20877224,Willie Penman,1939-08-07,2017-12-26,East Wemyss,,Scotland,,,,1962,1966,63,18,,,,"https://en.wikipedia.org/wiki/Willie_Penman_(footballer,_born_1939)"
+wpwillie-wardrope,Willie Wardrope,,,,,,FW,,,1895,1900,,,145,45,,
+wpwillie-wilson,Willie Wilson,,,,,,GK,,,1925,1929,,,134,0,,
+Q8023252,Wilson Wood,1943-01-25,2017-06-13,Whitburn,,,,,,1960,1961,0,0,,,306789,https://en.wikipedia.org/wiki/Wilson_Wood_(footballer)
+Q8040064,Wyn Davies,1942-03-20,2025-07-17,Caernarfon,,Wales,FW,,,1966,1971,181,40,216,53,176359,https://en.wikipedia.org/wiki/Wyn_Davies
+Q350466,Xisco,1986-06-26,,Palma de Mallorca,Spain,,Attack - Centre-Forward,right,188,2008,2013,9,1,,,34564,"https://en.wikipedia.org/wiki/Xisco_(footballer,_born_1986)"
+Q115399505,Yankuba Minteh,2004-07-22,,Bakau,The Gambia,The Gambia,Attack - Right Winger,left,180,2023,2024,0,0,,,1012534,https://en.wikipedia.org/wiki/Yankuba_Minteh
+Q28445552,Yasin Ben El-Mhanni,1995-10-26,,Chelsea,,,,,,,,,,,,404764,https://en.wikipedia.org/wiki/Yasin_Ben_El-Mhanni
+Q31775,Yoan Gouffran,1986-05-25,,Villeneuve-Saint-Georges,,France,FW/LW,,,2013,,,,127,19,23825,https://en.wikipedia.org/wiki/Yoan_Gouffran
+Q28101965,Yoane Wissa,1996-09-03,,Épinay-sous-Sénart,DR Congo,Democratic Republic of the Congo,Attack - Centre-Forward,right,176,2025,,,,,,388165,https://en.wikipedia.org/wiki/Yoane_Wissa
+Q1910,Yohan Cabaye,1986-01-14,,Tourcoing,France,France,Midfield - Central Midfield,right,173,2011,2014,79,17,93,18,29434,https://en.wikipedia.org/wiki/Yohan_Cabaye
+Q15401668,Yoshinori Muto,1992-07-15,,Setagaya,Japan,Japan,Attack - Centre-Forward,right,179,2018,2021,25,1,,,230541,https://en.wikipedia.org/wiki/Yoshinori_Muto
+Q8062286,Yven Moyo,1992-03-15,,Orléans,,Republic of the Congo,,,,2010,2013,0,0,,,127064,https://en.wikipedia.org/wiki/Yven_Moyo
+Q318722,Zurab Khizanishvili,1981-10-06,,Tbilisi,Georgia,Georgia,Defender - Centre-Back,right,186,2009,2009,7,0,,,9621,https://en.wikipedia.org/wiki/Zurab_Khizanishvili
+Q17505907,Ľubomír Šatka,1995-12-02,,Ilava,Slovakia,Slovakia,Defender - Centre-Back,right,188,2014,2017,0,0,,,168408,https://en.wikipedia.org/wiki/%C4%BDubom%C3%ADr_%C5%A0atka
+tm21380,,,,,,,,,,,,,,,,21380,
+tm30918,,,,,,,,,,,,,,,,30918,

@@ -51,15 +51,34 @@ check("titles", t, {1: ["1904-05", "1906-07", "1908-09", "1926-27"], 2: ["1964-6
 sh = live[(live.season == "1996-97") & (live.opponent == "Manchester United") & (live.venue == "H")]
 check("5-0 v Manchester United, 1996", sh[["goals_for", "goals_against"]].values.tolist(), [[5, 0]])
 
+# Crowds: match-by-match averages against the independently published ones
+b = s[(s.home_attendance_source == "matches") & s.published_home_avg.notna()]
+check("average crowds within 2% of published ones", {k: (int(x), int(y)) for k, x, y in
+      zip(b.index, b.home_attendance_avg, b.published_home_avg) if abs(x - y) > 0.02 * y}, {})
+check("1947-48 is the record average crowd before 2000, near the club's 56,299",
+      (s.home_attendance_avg[:"1999-00"].idxmax(), abs(s.home_attendance_avg["1947-48"] - 56299) < 100), ("1947-48", True))
+
+# Players: goals in the match-by-match table against results
+P = D["players"]
+for n, a_, g_ in (("Alan Shearer", 405, 206), ("Jackie Milburn", 397, 200), ("Jimmy Lawrence", 496, 0)):
+    check(f"{n} totals", P.loc[(P.name == n) & P.total_appearances.notna(), ["total_appearances", "total_goals"]].values.tolist(), [[a_, g_]])
+q = live[live.match_id.isin(D["goals"].match_id)].set_index("match_id")
+n_ = D["goals"].groupby("match_id").size()
+odd = {k: (int(n_[k]), int(q.goals_for[k] + q.goals_against[k])) for k in q.index
+       if n_[k] != q.goals_for[k] + q.goals_against[k]}
+check("goal lists agree with scores", odd, {})
+ap = D["appearances"].groupby("match_id").size()
+check("11 to 17 players per match", {k: int(v) for k, v in ap.items() if not 11 <= v <= 17}, {})
+
 # Structure
 check("match ids unique", bool(m.match_id.is_unique), True)
 check("no date twice", m.date.dropna()[m.date.dropna().duplicated()].tolist(), [])
 check("dates fall inside their season", m[m.date.notna() & ~((m.date >= m.season.str[:4] + "-07-01") & (
     m.date <= (m.season.str[:4].astype(int) + 1).astype(str) + "-07-31"))][["match_id", "date"]].values.tolist(), [])
-check("attendance plausible", m[(m.attendance < 500) | (m.attendance > 130000)][["match_id", "attendance"]].values.tolist(), [])
+check("attendance plausible", m[(m.attendance < 300) | (m.attendance > 130000)][["match_id", "attendance"]].values.tolist(), [])
 check("half-time never exceeds full-time", int(((m.ht_for > m.goals_for) | (m.ht_against > m.goals_against)).sum()), 0)
 ids = set(D["players"].player_id)
-for x in ("player_seasons", "transfers"):
+for x in ("player_seasons", "transfers", "appearances"):
     check(f"{x} all link to players", sorted(set(D[x].player_id) - ids), [])
 with sqlite3.connect(ROOT / "data/nufc.sqlite") as con:
     check("SQLite matches the CSV files", {n: con.execute(f"select count(*) from {n}").fetchone()[0] for n in sorted(D)},

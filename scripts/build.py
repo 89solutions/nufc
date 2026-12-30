@@ -2,6 +2,9 @@
 import pathlib, re, sqlite3
 import pandas as pd, pyreadr
 
+import players, wiki
+from wiki import num, season
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW, REF, OUT = ROOT / "raw", ROOT / "reference", ROOT / "data"
 NU = "Newcastle United"
@@ -24,7 +27,13 @@ ALIASES = {
     "Sunderland AFC": "Sunderland", "Swansea": "Swansea City", "Swindon": "Swindon Town",
     "Tottenham": "Tottenham Hotspur", "West Brom": "West Bromwich Albion", "West Ham": "West Ham United",
     "Wigan": "Wigan Athletic", "Wolves": "Wolverhampton Wanderers",
+    # Clubs' old names
+    "Woolwich Arsenal": "Arsenal", "Ardwick": "Manchester City", "Newton Heath": "Manchester United",
+    "Leicester Fosse": "Leicester City", "Burslem Port Vale": "Port Vale", "Walsall Town Swifts": "Walsall",
     # Europe
+    "FK Dubnica": "Dubnica", "Croatia Zagreb": "Dinamo Zagreb", "AS Monaco": "Monaco", "Royal Antwerp": "Antwerp",
+    "Stevenage": "Stevenage Borough", "Scunthorpe": "Scunthorpe United",
+    "Brighton and Hove Albion": "Brighton & Hove Albion", "Deportivo de La Coruña": "Deportivo La Coruña",
     "Dinamo Kiev": "Dynamo Kyiv", "Zeljeznicar Sarajevo": "Željezničar", "Internazionale": "Inter Milan",
     "Inter": "Inter Milan", "Leverkusen": "Bayer Leverkusen", "Bayer 04 Leverkusen": "Bayer Leverkusen",
     "PSV": "PSV Eindhoven", "Paris S-G": "Paris Saint-Germain", "Dortmund": "Borussia Dortmund",
@@ -42,15 +51,6 @@ def canon(name):
     short = re.sub(r"^(FC|AFC) | (FC|AFC)$", "", name)
     # "AFC Wimbledon" is a different club from "Wimbledon"
     return name if name == "AFC Wimbledon" else ALIASES.get(short, short)
-
-
-def season(start):
-    return f"{int(start)}-{(int(start) + 1) % 100:02d}"
-
-
-def num(x):
-    x = pd.to_numeric(str(x).replace(",", ""), errors="coerce")
-    return None if pd.isna(x) else int(x)
 
 
 def rds(path):
@@ -74,6 +74,14 @@ def of_sides(d, h="home", a="visitor", name=NU):
 
 
 # ---------------------------------------------------------------- matches
+def fd(path):
+    """A football-data.co.uk season. The mirror uses ISO dates, the site itself dd/mm/yyyy."""
+    d = pd.read_csv(path, encoding="utf-8-sig")
+    if d["Date"].str.contains("/").any():
+        d["Date"] = pd.to_datetime(d["Date"], format="%d/%m/%Y").dt.strftime("%Y-%m-%d")
+    return d
+
+
 def league_rows():
     e = pd.read_csv(RAW / "eng/england.csv", low_memory=False)
     for r, home, opp in of_sides(e):
@@ -88,11 +96,9 @@ def league_rows():
         y = int(p.stem[:2]); y += 1900 if y > 50 else 2000
         if y in have:
             continue
-        for r, home, opp in of_sides(pd.read_csv(p), "HomeTeam", "AwayTeam", "Newcastle"):
+        for r, home, opp in of_sides(fd(p), "HomeTeam", "AwayTeam", "Newcastle"):
             yield row(date=r["Date"], season=season(y), competition="League", tier=1, opponent=opp, home=home,
                       hg=r["FTHG"], ag=r["FTAG"], source="football-data")
-    for m in openfootball(RAW / "of/2026-27.txt"):
-        yield row(**m, season="2026-27", competition="League", tier=1, source="openfootball")
     for r, home, opp in of_sides(pd.read_csv(RAW / "eng/englandplayoffs.csv")):
         old = r["division"] == "test match"
         yield row(date=r["Date"], season=season(r["Season"]),
@@ -169,6 +175,21 @@ def cup_rows():
     for name, comp in (("of/2024-25-eflcup.txt", "League Cup"), ("of/2024-25-facup.txt", "FA Cup")):
         for m in openfootball(RAW / name):
             yield row(**m, season="2024-25", competition=comp, source="openfootball")
+    # Smaller cups and early FA Cup qualifying ties, which only Wikipedia's season articles have
+    for m in wiki.matches():
+        comp, date = m["head"], m["date"] or ""
+        qualifying = comp == "FA Cup" and ("1895-10" < date < "1895-12-31" or "1897-10" < date < "1897-12-31")
+        if comp in ("Anglo-Italian Cup", "Charity Shield", "Zenith Data Systems Cup") or qualifying:
+            m.update(competition=comp, source="wikipedia", round="Qualifying" if qualifying else None)
+            yield row(**m)
+    for m in wiki.matches():
+        if m["season"] < "2025-26" or m["head"] not in ("FA Cup", "EFL Cup"):
+            continue
+        r = m["round"]
+        m.update(competition="FA Cup" if m.pop("head") == "FA Cup" else "League Cup", source="wikipedia",
+                 leg=1 if "first leg" in r else 2 if "second leg" in r else None,
+                 round=rnd(re.sub(r" (first|second) leg", "", r), None))
+        yield row(**m)
 
 
 def europe_rows():
@@ -189,11 +210,14 @@ def europe_rows():
         yield m
     for m in openfootball(RAW / "of/2025-26-cl.txt"):
         yield row(**m, season="2025-26", competition="Champions League", source="openfootball")
-    for t in pd.read_csv(REF / "european_ties_undated.csv").fillna("").to_dict("records"):
+    dates = wiki.eleven_dates()
+    for t in pd.read_csv(REF / "european_ties.csv").fillna("").to_dict("records"):
         comp = t["competition"].replace("UEFA ", "") if t["competition"] != "UEFA Cup" else "UEFA Cup"
         for leg, home in (("home_leg", True), ("away_leg", False)):
             f, a = (int(x) for x in t[leg].split("-"))
-            yield row(date=None, season=t["season"], competition=comp, round=t["round"], opponent=t["opponent"],
+            hits = [d for d, h, o, score in dates.get(t["season"], []) if h == home and score == (f, a)
+                    and wiki.words(t["opponent"]) & wiki.words(o)]
+            yield row(date=hits[0] if len(hits) == 1 else None, season=t["season"], competition=comp, round=t["round"], opponent=t["opponent"],
                       home=home, hg=f if home else a, ag=a if home else f, source="wikipedia",
                       note=t["note"] or None)
 
@@ -264,6 +288,15 @@ def build_matches():
     m["enriched_from"] = ""
     m = m.astype({c: "object" for c in COLS if c not in ("void",)})
 
+    for c in pd.read_csv(REF / "corrections.csv").to_dict("records"):
+        i = m.index[(m["date"] == c["date"]) & (m["opponent"] == c["opponent"])]
+        assert len(i) == 1, c
+        for k in ("goals_for", "goals_against", "extra_time", "shootout"):
+            m.at[i[0], k] = None if pd.isna(c[k]) else c[k]
+        m.at[i[0], "note"] = "Corrected: " + c["why"]
+        if isinstance(c["new_date"], str):
+            m.at[i[0], "date"] = c["new_date"]
+
     index = {(s, v, o): i for i, s, v, o, c in
              zip(m.index, m["season"], m["venue"], m["opponent"], m["competition"]) if c == "League"}
     by_date = {d: i for i, d in m["date"].items() if d}
@@ -286,9 +319,11 @@ def build_matches():
     pairs = {"shots": "S", "sot": "ST", "corners": "C", "fouls": "F", "yellows": "Y", "reds": "R"}
     for p in sorted((RAW / "fd").glob("*.csv")):
         y = int(p.stem[:2]); y += 1900 if y > 50 else 2000
-        for r, home, opp in of_sides(pd.read_csv(p), "HomeTeam", "AwayTeam", "Newcastle"):
+        for r, home, opp in of_sides(fd(p), "HomeTeam", "AwayTeam", "Newcastle"):
             h, a = ("H", "A") if home else ("A", "H")
             v = {"ht_for": r[f"HT{h}G"], "ht_against": r[f"HT{a}G"], "referee": r["Referee"]}
+            if "HxG" in r:
+                v["xg_for"], v["xg_against"] = r[h + "xG"], r[a + "xG"]
             for k, s in pairs.items():
                 v[f"{k}_for"], v[f"{k}_against"] = r[h + s], r[a + s]
             enrich(index[(season(y), "H" if home else "A", canon(opp))], "football-data",
@@ -314,9 +349,41 @@ def build_matches():
             else:
                 problems.append(("fbref", c["date"], c["opponent"], "no such match", None, None))
 
+    # Crowds still blank: Transfermarkt (since 2012), then Wikipedia's season articles. A match is found by date, or
+    # by opponent, venue and score within the season, and is only filled in if the score agrees.
+    by_tie = {}
+    for i, s, o in zip(m.index, m["season"], m["opponent"]):
+        by_tie.setdefault((s, o), []).append(i)
+    for r in players.tm_games().to_dict("records"):
+        i, home = by_date.get(r["date"]), r["home_club_id"] == 762
+        if i is None:
+            problems.append(("transfermarkt", r["date"], r["away_club_name" if home else "home_club_name"],
+                             "no such match", None, None))
+        elif pd.isna(m.at[i, "attendance"]) and pd.isna(m.at[i, "shootout"]):  # it adds shoot-out goals to scores
+            s = (r["home_club_goals"], r["away_club_goals"])
+            enrich(i, "transfermarkt", s if home else s[::-1],
+                   {"attendance": num(r["attendance"]), "ground": r["stadium"], "referee": r["referee"]})
+    for w in wiki.matches():
+        s = (w["hg"], w["ag"]) if w["home"] else (w["ag"], w["hg"])
+        i = by_date.get(w["date"])
+        if i is None or m.at[i, "opponent"] != canon(w["opponent"]):
+            c = [j for j in by_tie.get((w["season"], canon(w["opponent"])), [])
+                 if m.at[j, "venue"] in ("N", "H" if w["home"] else "A")
+                 and (m.at[j, "goals_for"], m.at[j, "goals_against"]) == s]
+            i = c[0] if len(c) == 1 else None
+        if i is None:
+            problems.append(("wikipedia", w["date"], w["opponent"], "no such match: " + w["head"], None, s))
+            continue
+        old = m.at[i, "attendance"]
+        if w["attendance"] and not pd.isna(old) and abs(old - w["attendance"]) > 0.05 * old:
+            problems.append(("wikipedia", m.at[i, "date"], m.at[i, "opponent"], "attendance", old, w["attendance"]))
+        if any(pd.isna(m.at[i, k]) and w[k] for k in ("attendance", "ground", "referee")):
+            enrich(i, "wikipedia", s, {k: w[k] for k in ("attendance", "ground", "referee")})
+
     # League Cup finals and similar single-game neutral ties
     m.loc[(m["round"] == "Final") & m["competition"].isin(["League Cup", "FA Cup"]), "venue"] = "N"
     m.loc[(m["round"] == "Semi-final") & (m["competition"] == "FA Cup"), "venue"] = "N"
+    m.loc[m["competition"] == "Charity Shield", "venue"] = "N"
     m["result"] = ["W" if f > a else "L" if f < a else "D" for f, a in zip(m["goals_for"], m["goals_against"])]
     m["_o"] = m["date"].fillna(m["season"].str[:4] + "-09-99")
     m = m.sort_values(["_o"], kind="stable").reset_index(drop=True)
@@ -359,84 +426,34 @@ def table(y, g):
 
 
 def build_seasons(m):
-    rows = []
+    rows, gate, scorer = [], wiki.gates(), wiki.top_scorers()
     good = m[m["void"] == 0]
     for y, tier, g in full_tables():
         t = table(y, g); n = t.loc[NU]; s = season(y)
         home = good[(good.season == s) & (good.competition == "League") & (good.venue == "H")]["attendance"].dropna()
-        full = len(home) >= 0.9 * (len(t) - 1)  # an average over a handful of games would mislead
+        # Early crowds are round estimates, so averages before 1993 are the published ones wherever they exist
+        full = len(home) >= 0.9 * (len(t) - 1) and (y >= 1993 or s not in gate)
         rows.append(dict(season=s, tier=tier, played=n.w + n.d + n.l, won=n.w, drawn=n.d, lost=n.l, goals_for=n.f,
                          goals_against=n.a, points=n.pts, position=n.pos, teams=len(t),
-                         home_attendance_avg=round(home.mean()) if full else None,
+                         home_attendance_avg=round(home.mean()) if full else gate.get(s, (None,))[0],
+                         home_attendance_source="matches" if full else "published" if s in gate else None,
+                         published_home_avg=gate.get(s, (None, None))[0],
+                         published_away_avg=gate.get(s, (None, None))[1],
                          home_attendance_max=home.max() if full else None,
-                         home_attendance_min=home.min() if full else None, home_games_with_attendance=len(home)))
+                         home_attendance_min=home.min() if full else None, home_games_with_attendance=len(home),
+                         top_scorer=scorer.get(s, (None, None))[0],
+                         top_scorer_goals=scorer.get(s, (None, None))[1]))
     d = pd.DataFrame(rows).sort_values("season").reset_index(drop=True)
     rank = {f"Round {i}": i for i in range(1, 6)} | {"Quarter-final": 6, "Semi-final": 7, "Final": 8}
     for comp, col in (("FA Cup", "fa_cup_reached"), ("League Cup", "league_cup_reached")):
         c = good[(good.competition == comp)]
         best = {s: max(g["round"], key=lambda r: rank.get(r, 0)) for s, g in c.groupby("season")}
         d[col] = d["season"].map(best)
-    ints = [c for c in d if c.startswith("home_") or c in ("tier", "played", "won", "drawn", "lost", "goals_for",
+    ints = [c for c in d if (c.startswith("home_") and c != "home_attendance_source") or
+            c.startswith("published_") or c in ("top_scorer_goals", "tier", "played", "won", "drawn", "lost", "goals_for",
             "goals_against", "points", "position", "teams")]
     d[ints] = d[ints].astype("Int64")
     return d
-
-
-# ---------------------------------------------------------------- players, transfers, shots
-def build_players(m):
-    p = pd.read_csv(RAW / "tm/player_profiles.csv", low_memory=False)
-    s = pd.read_csv(RAW / "tm/player_performances.csv", low_memory=False)
-    s = s[s["team_id"] == 762].copy()
-    t = pd.read_csv(RAW / "tm/transfer_history.csv", low_memory=False)
-    t = t[(t["from_team_id"] == 762) | (t["to_team_id"] == 762)].copy()
-
-    def yr(x):
-        a = int(x[:2]); return season(a + (1900 if a > 50 else 2000))
-    s["season"] = s["season_name"].map(yr)
-    s = s.rename(columns={"competition_name": "competition", "nb_in_group": "squad", "nb_on_pitch": "appearances",
-                          "subed_in": "sub_on", "subed_out": "sub_off", "direct_red_cards": "red_cards"})
-    # The source's minutes_played is really minutes per goal for outfield players, so it is dropped.
-    s = s[["player_id", "season", "competition", "squad", "appearances", "goals", "assists", "own_goals", "sub_on",
-           "sub_off", "yellow_cards", "second_yellow_cards", "red_cards", "penalty_goals", "goals_conceded",
-           "clean_sheets"]].sort_values(["season", "competition", "player_id"])
-    s = s.astype({c: "Int64" for c in s.columns[3:]})
-
-    t["season"] = t["season_name"].map(yr)
-    t["direction"] = ["in" if x == 762 else "out" for x in t["to_team_id"]]
-    t["other_club"] = [f if d == "in" else o for d, f, o in zip(t["direction"], t["from_team_name"], t["to_team_name"])]
-    t = t.rename(columns={"transfer_date": "date", "transfer_type": "type", "value_at_transfer": "market_value_eur",
-                          "transfer_fee": "fee_eur"})
-    t = t[["player_id", "date", "season", "direction", "other_club", "type", "fee_eur", "market_value_eur"]]
-    t = t.sort_values(["date", "player_id"]).drop_duplicates()
-
-    ids = set(s["player_id"]) | set(t["player_id"])
-    p = p[p["player_id"].isin(ids)].copy()
-    # A few ids in the transfer history have no profile. Keep them, unnamed, so every link resolves.
-    p = pd.concat([p, pd.DataFrame({"player_id": sorted(ids - set(p["player_id"]))})], ignore_index=True)
-    p["name"] = p["player_name"].str.replace(r" \(\d+\)$", "", regex=True)
-    tot = s.groupby("player_id").agg(recorded_appearances=("appearances", "sum"), recorded_goals=("goals", "sum"),
-                                     first_season=("season", "min"), last_season=("season", "max"))
-    p = p.merge(tot, how="left", left_on="player_id", right_index=True)
-    p["height_cm"] = p["height"].where(p["height"] > 0)
-    p = p.rename(columns={"country_of_birth": "birth_country", "place_of_birth": "birth_place"})
-    p = p[["player_id", "name", "date_of_birth", "birth_place", "birth_country", "citizenship", "position", "foot",
-           "height_cm", "first_season", "last_season", "recorded_appearances", "recorded_goals"]]
-    p["foot"] = p["foot"].replace("N/A", None)
-    for c in ("height_cm", "recorded_appearances", "recorded_goals"):
-        p[c] = p[c].astype("Int64")
-    names = p.set_index("player_id")["name"]
-    s.insert(1, "player", s["player_id"].map(names))
-    t.insert(1, "player", t["player_id"].map(names))
-
-    # How complete is each season? 11 starters + substitutes used, against appearances recorded.
-    lg = {"Premier League", "Championship", "First Division", "Second Division", "First Division (- 91/92)"}
-    got = s[s["competition"].isin(lg)].groupby("season")["appearances"].sum()
-    games = m[(m.competition == "League") & (m.void == 0)].groupby("season").size()
-    c = pd.DataFrame({"league_matches": games, "appearances_recorded": got}).loc["1985-86":].reset_index()
-    c["appearances_recorded"] = c["appearances_recorded"].fillna(0).astype(int)
-    c["per_match"] = (c["appearances_recorded"] / c["league_matches"]).round(1)
-    c["complete"] = (c["per_match"] >= 11).astype(int)
-    return p.sort_values("name"), s, t, c
 
 
 def build_shots():
@@ -468,9 +485,8 @@ def head_to_head(m):
 def main():
     OUT.mkdir(exist_ok=True)
     matches, issues = build_matches()
-    players, ps, transfers, cov = build_players(matches)
     tables = {"matches": matches, "seasons": build_seasons(matches), "head_to_head": head_to_head(matches),
-              "players": players, "player_seasons": ps, "player_coverage": cov, "transfers": transfers,
+              **players.build(matches),
               "shots": build_shots()}
     for name in ("managers", "honours", "club_records"):
         tables[name] = pd.read_csv(REF / f"{name}.csv", dtype=str if name != "managers" else None)
@@ -484,6 +500,8 @@ def main():
         con.execute("create index ix_match_date on matches(date)")
         con.execute("create unique index ix_player on players(player_id)")
         con.execute("create index ix_ps on player_seasons(player_id)")
+        con.execute("create index ix_app on appearances(player_id, match_id)")
+        con.execute("create index ix_goal on goals(match_id)")
     con.close()
     issues.to_csv(REF / "source_disagreements.csv", index=False)
     for name, d in tables.items():
