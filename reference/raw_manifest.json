@@ -1,0 +1,265 @@
+{
+ "fetched": "2026-12-30",
+ "files": {
+  "eng/champs.csv": {
+   "url": "https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/champs.csv",
+   "bytes": 797540,
+   "sha256": "ab554db1a8b9bdb3788dd99077b6b6d754d64f09e84cb506bc3442cc323cbaea"
+  },
+  "eng/england.csv": {
+   "url": "https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/england.csv",
+   "bytes": 15398744,
+   "sha256": "4169e4ba8e4e828650c007ac19e0fd751acb098cea38d9be81dafdaf0a7fb1db"
+  },
+  "eng/england1939.rda": {
+   "url": "https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data/england1939.rda",
+   "bytes": 1994,
+   "sha256": "4eaf81533d14c1574010ac00f1c05ff5a5f3a1b9f2aa37b409317ac9e5b9268d"
+  },
+  "eng/englandplayoffs.csv": {
+   "url": "https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/englandplayoffs.csv",
+   "bytes": 82846,
+   "sha256": "d62c3e2d5c8d55b3c8a43efc12b8aee4554b54e6835651813754efc66574fbef"
+  },
+  "eng/facup.csv": {
+   "url": "https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/facup.csv",
+   "bytes": 1761766,
+   "sha256": "a931572683fc3f7925cb86da965133b560f9c74d8de608d9b7ef274f24226424"
+  },
+  "eng/leaguecup.csv": {
+   "url": "https://raw.githubusercontent.com/jalapic/engsoccerdata/master/data-raw/leaguecup.csv",
+   "bytes": 679078,
+   "sha256": "5aae4ee01f9e97117d199108c7abd09951a91809cb4ec7f21ce94e1b88762655"
+  },
+  "fbref/efl_cup.rds": {
+   "url": "https://github.com/JaseZiv/worldfootballR_data/releases/download/match_results_cups/efl_cup_match_results.rds",
+   "bytes": 336319,
+   "sha256": "71ada6c1f246d64d2f585288b558a691cc0bd03a6be7d4f5eaf89e7eeca5e089"
+  },
+  "fbref/fa_cup.rds": {
+   "url": "https://github.com/JaseZiv/worldfootballR_data/releases/download/match_results_cups/fa_cup_match_results.rds",
+   "bytes": 502859,
+   "sha256": "8a14b00e2073781cd49caa3fb847b7b375a66c14ffb89562d006023827ce6971"
+  },
+  "fbref/league.rds": {
+   "url": "https://github.com/JaseZiv/worldfootballR_data/releases/download/match_results/ENG_match_results.rds",
+   "bytes": 26880680,
+   "sha256": "67589941369a34349c8e6ad79729bb904bb8f49d853e0664cd3099adb5bcb9d1"
+  },
+  "fbref/uefa_champions_league.rds": {
+   "url": "https://github.com/JaseZiv/worldfootballR_data/releases/download/match_results_cups/uefa_champions_league_match_results.rds",
+   "bytes": 1447889,
+   "sha256": "05b372d46af0da5c33c301008eff267da07bfc2a5b1e60167aa5114dcbcf33da"
+  },
+  "fbref/uefa_europa_league.rds": {
+   "url": "https://github.com/JaseZiv/worldfootballR_data/releases/download/match_results_cups/uefa_europa_league_match_results.rds",
+   "bytes": 2159523,
+   "sha256": "89802d7fb4cb600479e21c5bb1edbb303354873e1491aa1c0a371e4092a953b4"
+  },
+  "fd/0001.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-0001.csv",
+   "bytes": 31022,
+   "sha256": "3780c47c0d0dee6cddf64ede2d15c5290ad6ecae18999c8a26cc64293268a541"
+  },
+  "fd/0102.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-0102.csv",
+   "bytes": 31441,
+   "sha256": "acd2ee73fb1ed68a1502fc6df723f7029127f9415ff3a0cf65252d96ef9cf12b"
+  },
+  "fd/0203.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-0203.csv",
+   "bytes": 29836,
+   "sha256": "9260047ee8f2adec96ceae9442c920576cc9d509e56a423598b154f2342d9d5b"
+  },
+  "fd/0304.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-0304.csv",
+   "bytes": 29745,
+   "sha256": "f08d49503ef3aa44e48ad721c502901e305c54e4c16525493de6ac2bb6aa7d96"
+  },
+  "fd/0405.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-0405.csv",
+   "bytes": 30099,
+   "sha256": "4feaf3db433617c3db8e0f754248ba93add8b1dfc79e65b9216d36b2ff2cb5f7"
+  },
+  "fd/0506.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-0506.csv",
+   "bytes": 29736,
+   "sha256": "0d468055ac12ff6bea0dbefde086fae0dbe5ae9248f9a50d1dc16246d2877229"
+  },
+  "fd/0607.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-0607.csv",
+   "bytes": 29823,
+   "sha256": "e515d14d310b43db81b150d99f916dfc72a4a195f8bbf9d393770e6b4d4c9401"
+  },
+  "fd/0708.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-0708.csv",
+   "bytes": 29654,
+   "sha256": "2a843b2f5523c89f1f4588fdc28e5928828097b3c82a5dced9ea360cc89cb6ea"
+  },
+  "fd/0809.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-0809.csv",
+   "bytes": 29339,
+   "sha256": "e20b7a0a37e279072ddf8ebfb5644fa4c33dbfe08f0ee32a6b5d4dc0f9835cb0"
+  },
+  "fd/0910.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-0910.csv",
+   "bytes": 29349,
+   "sha256": "5389973ea38564d42c8c24b0d32f54c2c2c4a5f48746c108e6f5770ae02565ca"
+  },
+  "fd/1011.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-1011.csv",
+   "bytes": 29485,
+   "sha256": "bb0d7f764f3bfe40df111d0b5147e60c0a47971cd74153e2c402055b5d87fe85"
+  },
+  "fd/1112.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-1112.csv",
+   "bytes": 29053,
+   "sha256": "4f35683bb672c0e4b00478e05474b10601693d1791490c7ada7d2cc266efd644"
+  },
+  "fd/1213.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-1213.csv",
+   "bytes": 29212,
+   "sha256": "79cc32ff3a8baa38d3554f19f0ef871d9095aa96f6b1e9bd689191bc0618a0d2"
+  },
+  "fd/1314.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-1314.csv",
+   "bytes": 29553,
+   "sha256": "ca968765e0af6b54cf2a45db7314f953552c64b760eb9b9a096ed2d856caa518"
+  },
+  "fd/1415.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-1415.csv",
+   "bytes": 29548,
+   "sha256": "753d29740e76aa0ccd14bd9e1f55b716eb2887af05035b5764991d218d062fbc"
+  },
+  "fd/1516.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-1516.csv",
+   "bytes": 30009,
+   "sha256": "f8af30050e1856844dbd7dda92bd5cf67576a38d181d552efbf729b49e773ac5"
+  },
+  "fd/1617.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-1617.csv",
+   "bytes": 29951,
+   "sha256": "a56a505526a155fe4fc847e7bbcdfb0eea55b540037b8365938ea8bec2c973a0"
+  },
+  "fd/1718.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-1718.csv",
+   "bytes": 29834,
+   "sha256": "9f31132a858450c276605306e207384a9e20d1b5b9ccd73c34998ad3309a6823"
+  },
+  "fd/1819.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-1819.csv",
+   "bytes": 29776,
+   "sha256": "3b3505f2b99e70ea064834a327349a9fb555bfa269414f1c943805653af806ce"
+  },
+  "fd/1920.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-1920.csv",
+   "bytes": 30162,
+   "sha256": "385cfe508f2977dd57cead1cd53b6ca6e9c4fcdbfc2673926d018624682216fa"
+  },
+  "fd/2021.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-2021.csv",
+   "bytes": 29950,
+   "sha256": "336e0266ee200ac7c7e3ff3e0501e38c23b53bb43d2b7b4cfa8ed1b5efefbbdb"
+  },
+  "fd/2122.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-2122.csv",
+   "bytes": 29612,
+   "sha256": "7ad72ed0b473a7a4c595ab5fad1c352c55b24890d860f052fd5af15176c5caa6"
+  },
+  "fd/2223.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-2223.csv",
+   "bytes": 30104,
+   "sha256": "58beefdfc6a95fb3a0ee0d7b86cde03b0cd3bc4acebe453f19cb54ead92f4dc8"
+  },
+  "fd/2324.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-2324.csv",
+   "bytes": 30383,
+   "sha256": "f64a0999d037a8d1bcd0346f5d7532bbc3d2ec3434f9a46591713ea23c47aa15"
+  },
+  "fd/2425.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-2425.csv",
+   "bytes": 30316,
+   "sha256": "386369240ce88153da2ba231c6f356003eca395845b754e216b46bed62f69076"
+  },
+  "fd/2526.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-2526.csv",
+   "bytes": 30115,
+   "sha256": "06efa0bfb5309a0b8132731a1d97fe6f4f1db25138a486db3e62d376f0f9805e"
+  },
+  "fd/9394.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-9394.csv",
+   "bytes": 24121,
+   "sha256": "09acb71dc6e381944826b5e40e3817b0fc680c7b4daee64a3986f497f9fb446a"
+  },
+  "fd/9495.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-9495.csv",
+   "bytes": 24415,
+   "sha256": "d47670fd91a727b49adc4fc03af5dbf1ec770097f075bf80a5f87f74d4c3ff1c"
+  },
+  "fd/9596.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-9596.csv",
+   "bytes": 21225,
+   "sha256": "a0c9ca7f98d9bedc64404616810c94ec91edfcf80ac3e607e53542b3a9ce5f96"
+  },
+  "fd/9697.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-9697.csv",
+   "bytes": 21491,
+   "sha256": "eb64e2f6dbce674fe4df14f661602b104809bbb2c8c8621d322f68449481814d"
+  },
+  "fd/9798.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-9798.csv",
+   "bytes": 21187,
+   "sha256": "572afdf42325713d1266fe4a1b125320a1960f03eeddd145dd016106e71f22f8"
+  },
+  "fd/9899.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-9899.csv",
+   "bytes": 21415,
+   "sha256": "9e57649a2aca676d198e1479bd3107ef5da589a7b9cf501a90eaa56fa48f75f6"
+  },
+  "fd/9900.csv": {
+   "url": "https://raw.githubusercontent.com/RezaGooner/english-premier-league-match-dataset/HEAD/RawData/season-9900.csv",
+   "bytes": 21225,
+   "sha256": "a9f753a134241af3f9d1369b5d515d32378f5173f0fb142baba60c061aa95070"
+  },
+  "of/2024-25-eflcup.txt": {
+   "url": "https://raw.githubusercontent.com/openfootball/england/HEAD/2024-25/eflcup.txt",
+   "bytes": 7438,
+   "sha256": "e0514dc8d5d9dceee39fc37452b7d6eaab1a19bdd33a976184875863f1e1fc36"
+  },
+  "of/2024-25-facup.txt": {
+   "url": "https://raw.githubusercontent.com/openfootball/england/HEAD/2024-25/facup.txt",
+   "bytes": 10145,
+   "sha256": "4d36f0935e01c1cd5186b70a7e8887ecb819a0fb11eb9fb195099da5f441086a"
+  },
+  "of/2025-26-cl.txt": {
+   "url": "https://raw.githubusercontent.com/openfootball/champions-league/HEAD/2025-26/cl.txt",
+   "bytes": 15265,
+   "sha256": "2b1877308587ff1004c21b8e961b9050b8754f968244e0635eb005040fd9d5cb"
+  },
+  "of/2026-27.txt": {
+   "url": "https://raw.githubusercontent.com/openfootball/england/HEAD/2026-27/1-premierleague.txt",
+   "bytes": 22970,
+   "sha256": "4ac909b3d483b71345a06e7649744b2d9a2b3ab68cbdad1866d12372fbebc03a"
+  },
+  "tm/player_performances.csv": {
+   "url": "https://media.githubusercontent.com/media/salimt/football-datasets/main/datalake/transfermarkt/player_performances/player_performances.csv",
+   "bytes": 157647289,
+   "sha256": "21eda6556654478fe986de8972d3b94aea6551ebcd74d5eb153b65edb53d132b"
+  },
+  "tm/player_profiles.csv": {
+   "url": "https://raw.githubusercontent.com/salimt/football-datasets/main/datalake/transfermarkt/player_profiles/player_profiles.csv",
+   "bytes": 26380409,
+   "sha256": "7ef9afbacf97577d099f21a0ef0ea0d46381bd4806a119f095b9562762a20096"
+  },
+  "tm/transfer_history.csv": {
+   "url": "https://media.githubusercontent.com/media/salimt/football-datasets/main/datalake/transfermarkt/transfer_history/transfer_history.csv",
+   "bytes": 81069349,
+   "sha256": "5c602e631654e2f25a646d88a47bf7070e386f993103c2605aef91976ed0be65"
+  },
+  "understat/shots.rds": {
+   "url": "https://github.com/JaseZiv/worldfootballR_data/releases/download/understat_shots/EPL_shot_data.rds",
+   "bytes": 29646577,
+   "sha256": "c51e6661029a2b0f2b770bd9fc0a54da1913b303d6c6c908d11008f5c526ab60"
+  }
+ }
+}
